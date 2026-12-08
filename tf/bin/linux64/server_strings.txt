@@ -180,6 +180,7 @@
  = { <proto text format> }". To set fields within it, use syntax like "
  @CAI_Pathfinder
  ACEntitySpawnManager
+ AFear
  AGameRulesCreation
  Aenv_zoom
  BackUp() can only be called after Next().
@@ -268,6 +269,7 @@
 !! Got team change request for player not in match %s\n
 !! Match player %s not present but marked connected\n
 !! Missing playermodel on Player Class
+!! Missing printname on Player Class
 !! Missing selectcmd on Player Class
 !! NewMatchForLobby responded negatively, this match will likely not be acknowledged by the system.\n
 !! NewMatchForLobby responded negatively.  We haven't launched the match yet, so just shutting down.\n
@@ -432,6 +434,7 @@
 "team_object_array"
 #%s_chapter
 #<light_dynamic at [%d %d %d] has invalid exponent value (%d must be between %d and %d).\n
+#=maps\%s.bsp
 #@DT_TEWorldDecal
 #Accept_All_Messages
 #Cannot_Be_Spectator
@@ -709,7 +712,6 @@
 #TF_Competitive_Rank_7
 #TF_Competitive_Rank_8
 #TF_Competitive_Rank_9
-#TF_Gas
 #TF_HALLOWEEN_BOSS_ANNOUNCE_TAG
 #TF_HALLOWEEN_BOSS_LOST_AGGRO
 #TF_HALLOWEEN_BOSS_WARN_VICTIM
@@ -1039,11 +1041,13 @@ $var3
 %d (%d/%d)
 %d Connections 
 %d areas added to selection\n
+%d areas chopped into %d\n
 %d areas simplified - %d remain\n
 %d bots were already allocated some how before CPopulationManager::AllocateBots was called\n
 %d collisions in %.2f ms (%u dots)\n
 %d of %d animations resident\n
 %d overlapping areas selected\n
+%d queries, %d misses (%d free) suc spec = %d wasted spec=%d\n
 %d,%.2f %.2f %.2f
 %d-%s
 %d.%d.%d
@@ -1155,6 +1159,7 @@ $var3
 %s couldn't create ScriptScope!\n
 %s current org: %f %f
 %s directly referenced wave %s (should use game_sounds.txt system instead)\n
+%s doesn't like %s\n\n
 %s doing %s with initiator %s.\n
 %s encoding %s %d format %s %d %s\n
 %s equipped with %s, proficiency is %s\n
@@ -1283,7 +1288,6 @@ $var3
 %sLock acquired: %s:%d\n
 %sRecent NPC speech:\n
 %s\%s
-%s\Settings
 %s\maps\%s.nav
 %s\maps\%s_xyz.txt
 %s\n   origin %f %f %f\n   angles %f %f %f\n
@@ -1469,7 +1473,6 @@ $var3
 (%s)%s
 (%zu) Descend: %s, (%s), %s\n
 (%zu) readdir failed to find '%s' in '%s'\n
-(@GAMEOVER_ALLY
 (CFuncOccluder
 (Invalid NextBotComponent)
 (Invalid match group)
@@ -1751,7 +1754,6 @@ $var3
 // Choreo version 1\n
 //========== Copyright 
 //=========================================================\n// An spawner on the server is getting ready to\n// prespawn an entity. It calls this function, sending us\n// the entity that it's preparing to spawn. \n//=========================================================\n\nfunction __ExecutePreSpawn( entity ) \n{\n\t__EntityMakerResult <- {}\n\tif ( "PreSpawnInstance" in this )\n\t{\n\t\tlocal overrides = PreSpawnInstance( entity.GetClassname(), entity.GetName() );\n\t\tlocal type = typeof( overrides );\n\t\tif ( type == "table" )\n\t\t{\n\t\t\tforeach( key, value in overrides )\n\t\t\t{\n\t\t\t\tswitch ( typeof( value ) )\n\t\t\t\t{\n\t\t\t\tcase "string":\n\t\t\t\t\t{\n\t\t\t\t\t\tentity.__KeyValueFromString( key, value );\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\tcase "integer":\n\t\t\t\t\t{\n\t\t\t\t\t\tentity.__KeyValueFromInt( key, value );\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\tcase "float":\n\t\t\t\tcase "bool":\n\t\t\t\t\t{\n\t\t\t\t\t\tentity.__KeyValueFromFloat( key, value.tofloat() );\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\t\t\n\t\t\t\tcase "Vector":\n\t\t\t\t\t{\n\t\t\t\t\t\tentity.__KeyValueFromVector( key, value );\n\t\t\t\t\t\tbreak\n\t\t\t\t\t}\n\t\t\t\t\t\n\t\t\t\tdefault:\n\t\t\t\t\t{\n\t\t\t\t\t\tprintl( "Cannot use " + typeof( value ) + " as a key" );\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\t\n\t\tif ( type == "bool" )\n\t\t{\n\t\t\treturn overrides;\n\t\t}\n\t}\n};\n\nfunction __FinishSpawn()\n{\n\t__EntityMakerResult <- null;\n}\n
-/DWeapon_RocketPack.BoostersExtend
 /EMSA1(
 /cfg/%s
 /data/src/game/server/../server/NextBot/Path/NextBotPath.h
@@ -1913,6 +1915,7 @@ $var3
 07B6882CAAEFA84F9554FF8428BD88E246D2782AE2
 08-23
 08-25
+0@UU
 0YEhS|
 0x%016llX
 0xDEADBEEF
@@ -3852,6 +3855,7 @@ $var3
 15CTFRuneTempCrit
 15CTFRuneTempUber
 15CTFShotgun_Pyro
+15CTFTankBossBody
 15CTFWeaponSapper
 15CTFWearableItem
 15CTeamRoundTimer
@@ -4103,6 +4107,7 @@ $var3
 16IPlayerAnimState
 16IPositionWatcher
 16IProgressionDesc
+16IRecipientFilter
 16IServerBenchmark
 16ITFQuestModifier
 16IVPhysicsWatcher
@@ -4791,7 +4796,6 @@ $var3
 19IVoiceGameMgrHelper
 1C97BEFC54BD7A8B65ACF89F81D4D4ADC565FA45
 1E589A8595423412134FAA2DBDEC95C8D8675E58
-1d>N>
 2) Blue : %i
 2) Green: %i
 2) Red  : %i
@@ -5601,7 +5605,6 @@ $var3
 2Fort
 2Fort Invasion
 2koth_abbey
-3%s set to unnamed schedule!\n
 30.0f
 300.0f
 300.f
@@ -5922,9 +5925,6 @@ $var3
 49CMsgAMGetUserGameStatsResponse_Achievement_Blocks
 49CMsgGC_GameServer_ListResponse_GameServerIdentity
 49CMsgRequestItemPurgatory_FinalizePurchaseResponse
-4@CSoundEmitterSystem
-4A%d areas chopped into %d\n
-4BPlaying vehicle sound: %s\n
 4CGib
 4CSun
 4D20CTFPlayerClassShared
@@ -5949,7 +5949,6 @@ $var3
 5CItem
 5CSHA1
 5CSave
-5CTFGrenadeLauncher
 5CTeam
 5CWave
 5EEEFCA380D02919DC2C6558BB6D8A5D
@@ -6022,11 +6021,12 @@ $var3
 7INotify
 7IScorer
 7IVision
+8%s set to unnamed schedule!\n
 800.0f
 8000
 8000000000000000000000000000069D5BB915BCD46EFB1AD5F173ABDF
-816IRecipientFilter
 850.0f
+8Anb_player_stop
 8BehaviorI10CSimpleBotE
 8BehaviorI12CBotNPCDecoyE
 8BehaviorI12CEyeballBossE
@@ -6140,7 +6140,6 @@ $var3
 9CTFWrench
 9CUpgrades
 9ChasePath
-9Damage %.0f, energy %.0f\n
 9DustTrail
 9IEconTool
 9IHasOwner
@@ -6148,9 +6147,7 @@ $var3
 9IRegistry
 9TAutoListI17CFuncPasstimeGoalE
 9TAutoListI23CPasstimeBallControllerE
-9Weapon_DragonsFury.PressureBuildStop
 9event %s "%s"\n
-9gPV
 9v9 Casual Match
 9v9 Ladder Match
 : IV length 
@@ -6176,8 +6173,7 @@ $var3
 : this object doesn't support resynchronization
 : this object requires an IV
 : unexpected channel name "
-:bot_npc_decoy
-:taunt06
+;%s\Settings
 ;Setting hinge friction to %f\n
 ;sprites/flamelet1
 <!-- DMXVersion
@@ -6190,29 +6186,26 @@ $var3
 <ChangeClass.Touch
 <NULL>
 <bot id> <command string...>.  Sends specified command on behalf of specified bot
-<effects/repair_claw_trail_blue.vmt
 <img src="
 <logical entity>
-<m_vecAngles[0]
 <no file>
 <null>
+<physfollower_t
 <pre>
 <self>
 <teleporter_direction
 <unnamed>
 ============================================\n
 ========================================\n
-=CTFPointManager
-=G@V\Jclears debug overlays
 =IEffects001
 =NextBot/NextBotInterface.cpp
 =a\v6C
-=nb_player_stop
+=nailtrails_medic_blue_crit
 =waterripple
 >%f %f %f %f %f %f %f %f %f %f %f %f %f %f %f %f
+>333?
 >Barmor_piercing
 >CAI_SentenceBase
->SprayCan.Paint
 >Stopping scripted schedule
 >handle_test
 >pda_panel
@@ -6220,45 +6213,46 @@ $var3
 ?&UjC
 ?333333
 ?33s?
+?<UNKNOWN STATE>
 ???AI_Response bogus index
 ???\f???????\n???\r?\t?\v
-?CAI_GoalEntity
 ?CAnimationLayer
+?CAreaPortal
+?CEnvEntityMaker
+?CSpriteTrail
 ?CTFBotActionPoint
-?CVGuiScreen
 ?Catmull-Rom Spline
 ?Clear memory of server side hints displayed to the player.
 ?DT_BaseObjectUpgrade
-?DT_TETFBlood
 ?Eligible
-?HLTVDirector001
 ?InvertibleRSAFunction: computational error during private key operation
 ?Ladder.StepRight
-?Looking forward while jumping a gap
 ?TASK_INVALID
 ?TargetCDAudio - Track %d out of range\n
-?UUUUUUU@19CCombatCharVisCache
+?UUUUUU
 ?Weapon_Slap.OpenHand
-?add_head_on_kill
 ?body_pitch
+?effects/repair_claw_trail_blue.vmt
 ?ff&?ff&?ff&?
 ?fffff
 ?functionName
 ?fuse_mult
-?template_t
-@%s doesn't like %s\n\n
+?merasmus_dazed_explosion
+?models/
+?player_escort_score
+@333
+@<a href=<br>VEngineCvar004
 @@CAI_BlendedMotor
+@CAI_Path
 @CGameRules
 @CTFWeaponBaseMelee
-@CTesla
 @Changing collision rules within a callback is likely to cause crashes!\n
+@ICTFGrenadeLauncher
 @Incorrect parameters. Format: <category id>\n
-@NavEntMoveTo
 @OCBaseEntityList::AddNonNetworkableEntity: no free slots!\n
 @Scorch
 @models/buildables/dispenser.mdl
 @models/buildables/sentry1_blueprint.mdl
-@player_escort_score
 @rd_rules_state_changed
 A Hiding Spot is off of the Nav Mesh at setpos %.0f %.0f %.0f\n
 A Medic is healing me
@@ -6273,7 +6267,6 @@ A.I. Disabled...\n
 A5fSXbf7
 A9FB57DBA1EEA9BC3E660A909D838D718C397AA3B561A6F7901E0E82974856A7
 A9FB57DBA1EEA9BC3E660A909D838D726E3BF623D52620282013481D1F6E5377
-A@nav_show_nodes
 AADD9DB8DBE9C48B3FD4E6AE33C9FC07CB308DB3B3C9D20ED6639CCA70330870553E5C414CA92619418661197FAC10471DB1D381085DDADDB58796829CA90069
 AADD9DB8DBE9C48B3FD4E6AE33C9FC07CB308DB3B3C9D20ED6639CCA703308717D4D9B009BC66842AECDA12AE6A380E62881FF2F2D82C68528AA6056583A48F3
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
@@ -8343,7 +8336,6 @@ ASCII
 ASCII//TRANSLIT
 AState: Enabled
 AUTO_JUMP
-AUpdateExtraWearables
 AVOID 
 AVelocity: %.2f %.2f %.2f
 AWARDED
@@ -8873,18 +8865,16 @@ Average
 Average interval between boss spawns, in seconds
 Average interval between zombie mob spawns, in seconds
 AwardAchievement
-B!! Missing printname on Player Class
 B(knNcable/cable.vmt
 B-Spline
 B3312FA7E23EE7E4988E056BE3F82D19181D9C6EFE8141120314088F5013875AC656398D8A2ED19D2A85C8EDD3EC2AEF
-B333333
 B4050A850C04B3ABF54132565044B0B7D7BFD8BA270B39432355FFB4
 B4E134D3FB59EB8BAB57274904664D5AF50388BA
+B@CSoundEmitterSystem
 BADFUNCTIONPOINTER
 BBaseCombatCharacter.AmmoPickup
-BCTFProjectile_EnergyBall
+BCPointHurt
 BCan't find soundscape: %s\n
-BDT_TEBeamRing
 BECOME_SPECTATOR_ON_DEATH
 BEHAVIOR
 BER decode error
@@ -8907,7 +8897,6 @@ BORING
 BOTH
 BParseFromBuffer
 BParseFromString
-BPlace
 BPostDataLoaded
 BPostDefinitionsLoaded
 BRouteWorkItemCompleted called for a job that could not be found!\n
@@ -9073,6 +9062,7 @@ Bodygroup!\n
 Bogus constraint %s (attaches %s to ENTITY NOT FOUND:%s)\n
 Bogus constraint %s (attaches ENTITY NOT FOUND:%s to %s)\n
 Bogus constraint on ragdoll %s\n
+Bogus object in Ragdoll Prop's ragdoll list!\n
 Bogus pmove player movetype %i on (%i) 0=cl 1=sv\n
 Bogus route move type!
 Bogus teleport notification!!\n
@@ -9223,6 +9213,7 @@ ByteQueue: size specified for UndoLazyPut is too large
 C14CAI_Pathfinder
 C302F41D932A36CDA7A3462F9E9E916B5BE8F1029AC4ACC1
 C302F41D932A36CDA7A3463093D18DB78FCE476DE1A86297
+C@T\tI
 CAISound
 CAI_AccelDecay
 CAI_AllySpeechManager
@@ -9250,6 +9241,7 @@ CAI_FearBehavior
 CAI_FollowBehavior
 CAI_FollowGoal
 CAI_FreePass
+CAI_GoalEntity
 CAI_Hint
 CAI_InterestTarget_t
 CAI_LeadBehavior
@@ -9262,7 +9254,6 @@ CAI_MoveProbe
 CAI_Navigator
 CAI_Navigator::ClearGoal()\n
 CAI_Navigator::StopMoving( %d )\n
-CAI_Path
 CAI_PlayerAlly
 CAI_ProxTester
 CAI_RadialLinkController
@@ -9290,7 +9281,6 @@ CAchievementMgr::Steam_OnUserStatsStored: result = %i\n
 CAchievementZone
 CAmbientGeneric
 CAnchorList
-CAreaPortal
 CArenaLogic
 CAssaultPoint
 CAttributeContainer
@@ -9430,7 +9420,6 @@ CBaseVPhysicsTrigger
 CBaseViewModel
 CBeam
 CBlood
-CBogus object in Ragdoll Prop's ragdoll list!\n
 CBoneFollower
 CBoneFollowerManager
 CBonusDuckPreRemoveThink
@@ -9538,7 +9527,6 @@ CEnvEffectsScript
 CEnvEffectsScript with no script!\n
 CEnvEffectsScript:  failed to load %s\n
 CEnvEffectsScript: Unknown entry type '%s'\n
-CEnvEntityMaker
 CEnvExplosion
 CEnvFade
 CEnvFireSensor
@@ -10110,7 +10098,6 @@ CPointCommentaryNode
 CPointDevShotCamera
 CPointGamestatsCounter
 CPointGamestatsCounter::InputIncrement:  No stat name specified for point_gamestats_counter @%f, %f, %f [ent index %d]\n
-CPointHurt
 CPointNavInterface
 CPointPlayerMoveConstraint
 CPointPopulatorInterface
@@ -10233,7 +10220,6 @@ CSpellPickup
 CSpotlightEnd
 CSprite
 CSpriteOriented
-CSpriteTrail
 CSquadSpawner: %3.2f: <<<< Spawning Squad >>>>\n
 CSquadSpawner::Spawn
 CSteamJet
@@ -10291,6 +10277,7 @@ CTETFExplosion
 CTETFParticleEffect
 CTEWorldDecal
 CTFAmmoPack
+CTFAutobalance
 CTFBall_Ornament
 CTFBaseBoss
 CTFBaseProjectile
@@ -10440,12 +10427,14 @@ CTFPlayerDestructionLogic
 CTFPlayerInfo
 CTFPlayerResource
 CTFPlayertPathCost::operator()
+CTFPointManager
 CTFPointWeaponMimic
 CTFPowerup
 CTFPowerupBottle
 CTFProjectile_Arrow
 CTFProjectile_BallOfFire
 CTFProjectile_Cleaver
+CTFProjectile_EnergyBall
 CTFProjectile_EnergyRing
 CTFProjectile_Flare
 CTFProjectile_FlareThink
@@ -10563,6 +10552,7 @@ CTeamplayRules
 CTeleportVortex
 CTemplateNPCMaker
 CTemplatesHook
+CTesla
 CTestAreaAgainstThreats::Inspect
 CTestTraceline
 CTest_ProxyToggle_Networkable
@@ -10658,6 +10648,7 @@ CUtlLinkedList overflow! (exhausted memory allocator)\n
 CUtlMultiList overflow! (exhausted index range)\n
 CUtlMultiList overflow! (exhausted memory allocator)\n
 CUtlRBTree overflow!\n
+CVGuiScreen
 CVProfNode::EnterScope()
 CVProfNode::ExitScope()
 CVProfNode::GetSubNode(char const*, int, char const*, int)
@@ -10667,7 +10658,6 @@ CVProfNode::Reset()
 CVProfNode::Resume()
 CVProfile::FindOrCreateCounter(char const*, CounterGroup_t)
 CVProfile::OutputReport(int, char const*, int)
-CVU5?<unconnected>
 CVoiceGameMgr::ClientCommand: VModEnable (%d)\n
 CVoiceGameMgr::ClientCommand: cmd %s from invalid client (%d)\n
 CVoiceGameMgr::ClientCommand: invalid index (%d)\n
@@ -10677,6 +10667,7 @@ CVoteControllerSystem
 CWC_UpdateIgnoreList
 CWarData
 CWaterBullet
+CWaterLODControl
 CWave::ActiveWaveUpdate
 CWave::Update
 CWaveSpawnPopulator::Update
@@ -10962,7 +10953,7 @@ CloseAreaportalThink
 CloseCaption
 Closer than
 ClosestPoint
-Cmodels/items/car_battery01.mdl
+Cmodels/roller_vehicledriver.mdl
 Coal Pit
 Code forced %s(%s), to be the target of scripted sequence %s, but it can't play it.\n
 Cofactor
@@ -11118,7 +11109,6 @@ Creating new commit record for SObject: %s\n
 Creating objective tracker def %d for quest def %d on item %llu for user %s\n
 Creating tracker for quest %d on item %llu for user %s with %ds0 %ds1 %ds2\n
 Creation Time
-Crecalculate_holidays
 CreditToTeam
 Credits: %d\n
 CreditsMsg
@@ -11176,7 +11166,6 @@ D35E472036BC4FB7E13C785ED201E065F98FCFA6F6F40DEF4F92B9EC7893EC28FCD412B1F1B32E27
 D6031998D1B3BBFEBF59CC9BBFF9AEE1
 D7C134AA264366862A18302575D0FB98D116BC4B6DDEBCA3A5A7939F
 D7C134AA264366862A18302575D1D787B09F075797DA89F57EC8C0FF
-D@Weapon_Sapper.Timer
 DAMAGE FILTER:%s
 DAMAGING 
 DB7C2ABF62E35E668076BEAD2088
@@ -11184,9 +11173,6 @@ DB7C2ABF62E35E668076BEAD208B
 DB7C2ABF62E35E7628DFAC6561C5
 DBG_PATHMATCH
 DCAI_NetworkManager
-DCWaterLODControl
-DDT_TFWeaponFireAxe
-DDemoCharge.HitWorld
 DEFAULT_WRITE_PATH
 DEF_TYPE_HEADER_ONLY
 DEF_TYPE_PAINTKIT_DEFINITION
@@ -11425,6 +11411,7 @@ DT_TEBeamEnts
 DT_TEBeamFollow
 DT_TEBeamLaser
 DT_TEBeamPoints
+DT_TEBeamRing
 DT_TEBeamRingPoint
 DT_TEBeamSpline
 DT_TEBloodSprite
@@ -11460,6 +11447,7 @@ DT_TESmoke
 DT_TESparks
 DT_TESprite
 DT_TESpriteSpray
+DT_TETFBlood
 DT_TETFExplosion
 DT_TETFParticleEffect
 DT_TFBaseBoss
@@ -11578,6 +11566,7 @@ DT_TFWeaponBuilder
 DT_TFWeaponCleaver
 DT_TFWeaponClub
 DT_TFWeaponDataNonLocal
+DT_TFWeaponFireAxe
 DT_TFWeaponFists
 DT_TFWeaponInvis
 DT_TFWeaponJar
@@ -11658,6 +11647,7 @@ D_FR
 D_HT
 D_LI
 D_NU
+Damage %.0f, energy %.0f\n
 Damage multiplier for close-in flamethrower damage.
 DamageDelay
 DamageDodged
@@ -11679,6 +11669,7 @@ Dangling pointer to physics entity!!!\n
 Darkmarsh
 Data manager 'used' memory incorrect\n
 DataMap
+Dclears debug overlays
 DeGroot Keep
 Dead end link: %s\n
 DeadHead
@@ -11748,6 +11739,7 @@ DemoCharge.ChargeCritOn
 DemoCharge.Charging
 DemoCharge.HitFlesh
 DemoCharge.HitFleshRange
+DemoCharge.HitWorld
 Demolition
 Demoman.CritDeath
 Demoman.Incoming0%i
@@ -11781,7 +11773,6 @@ Devastation
 Devilcross
 Devshots: Loading point_devshot_camera positions from %s. \n
 Devshots: No point_devshot_camera in %s. Moving to next map.\n
-Dgesture_melee_cheer
 Did not create any objective trackers for quest %d on item %llu for user %s with %ds0 %ds1 %ds2\n
 Didn't find particle function %s\n
 Didn't find version header.  Expected lump type TFSTATS_LUMP_VERSION, got lump type %d.  Skipping file.\n
@@ -11863,7 +11854,6 @@ DistanceLimitThink
 DistanceTotal
 Distillery
 Divide by Zero
-Dm_fHeight
 DmeParticleChild
 DmeParticleOperator
 DmeParticleSystemDefinition
@@ -11986,6 +11976,7 @@ Dynamic Light
 Dynamic Link Error: (%s) unable to form between nodes %d and %d\n
 Dynamic prop %s: no sequence named:%s\n
 Dynamite
+E#TF_Gas
 E2NcUkG2
 E87579C11079F43DD824993C2CEE5ED3
 E95E4A5F737059DC60DF5991D45029409E60FC09
@@ -12197,7 +12188,6 @@ Editing:\n%s\n%s
 Eff: %s, Move: %s\n
 Eiffel tower
 ElectroThinkContext
-Em_vecStart
 Embargo
 Emerge
 EmitAmbientSound:  '%s' emitted as '%s' (ent %i)\n
@@ -12205,7 +12195,6 @@ EmitAmbientSound:  Raw wave emitted '%s' (ent %i)\n
 EmitSound:  '%s' emitted as '%s' (ent %i)\n
 EmitSound:  Raw wave emitted '%s' (ent %i)\n
 Emitsound
-Emodels/stickygib.mdl
 Emote
 Empty %s (%s) at %.2f, %.2f, %.2f\n
 Enable Medieval Mode auto-roleplaying.\n
@@ -12323,8 +12312,6 @@ EscortFlagCarrier
 EscortSquadLeader
 EstimateLength
 Eternaween
-Etf/bot/behavior/medic/tf_bot_medic_heal.cpp
-Etf_bot_escort_range
 Event %s was missing tag %s for wav %s\n
 EventChangeAttributes
 EventID
@@ -12355,6 +12342,7 @@ Existing commit record for SObject is more up to date: %s\n
 Exit animation %s failed to cache target points properly!\n
 Expected "
 Expected %s found %s ( raw '%s' )! (prev: %s)\n
+Expected integerInteger out of rExpect a decimalExpected double.Expected identifExpected string.
 Expected result speed: %f
 Expecting ',', didn't find it!
 Expecting '[', didn't find it!
@@ -12414,7 +12402,6 @@ FALSE
 FATAL
 FButtons
 FCFuncTankTrain
-FCTFAutobalance
 FCTakeDamageInfo
 FCVAR_NEVER_AS_STRING
 FContents
@@ -12561,7 +12548,6 @@ Failed!
 Falling back to item schema from local file.\n
 Farmageddon
 FastHexToBuffer() wants non-negative integers, not 
-Fear
 Fear: Couldn't find hint node\n
 February
 FeedbackSize
@@ -12676,6 +12662,7 @@ First vlid account item slot must be less than or equal to the last valid accoun
 FirstSpawnOutput
 FirstSpawnWarningSound
 FixedRespawnWaveTime
+Fjord
 Flag flag exists - Attacking the enemy flag defenders
 Flag kill
 Flag this bot for update
@@ -12796,6 +12783,7 @@ Frostcliff
 Frostwatch
 Frosty
 Frozen
+Fscripts/talker/response_rules.txt
 Fulgur
 Full body scale for minibosses.
 FullRound
@@ -12803,9 +12791,8 @@ FuncTrackChange.Blocking
 FuncTrackTrain '%s' has no target.\n
 FuncTrain '%s' has no target.\n
 Further than
-G<UNKNOWN STATE>
-G@T\tJ
 GAMEEVENTSMANAGER002
+GAMEOVER_ALLY
 GAMEROOT
 GC is requesting us to reserve %d slots.\n
 GC refreshed lobby for match ID [ %llu ]\n
@@ -12845,7 +12832,6 @@ GO_LADDER_UP
 GO_NORTH
 GO_SOUTH
 GO_WEST
-GObstructing nav
 GR_NUM_ROUND_STATES
 GR_STATE_BETWEEN_RNDS
 GR_STATE_BONUS
@@ -13208,6 +13194,7 @@ Global Entity %s (%s) not in table!!!\n
 Global entity found %s, wrong class %s [expects class %s]\n
 Globalname: %s\n
 Glorified Toaster with Legs
+Gm_vecAngles[0]
 Go get it!
 Goal: %s %s
 Goal: None
@@ -13314,6 +13301,7 @@ HL1: World: Alien Blood
 HL1: World: Blinking Light
 HL1: World: Human Blood
 HL1: World: Machinery
+HLTVDirector001
 HMAC(
 HMAC: can only be used with a block-based hash function
 HOLD_FIRE_UNTIL_FULL_RELOAD
@@ -13663,7 +13651,7 @@ I've finished my leave panic sequence
 I've finished my spawn sequence
 I've fully materialized
 I've picked up the flag! Running it in...
-I333
+I@CPostFrameNavigationHook
 IEngineSoundServer003
 IEngineerBuildTeleportEntrance
 IGNORED due to being marked "Don't save".\n
@@ -14799,7 +14787,6 @@ Items in Collection %s: Have a gap in rarity tiers
 ItemsGameFile
 IteratedHashBase: input data exceeds maximum allowed by hash function 
 IvanTheSpaceBiker
-JDduelinitiatorclass:%s,dueltargetclass:%s
 January
 Jar.Explode
 JarCollisionThink
@@ -14821,7 +14808,6 @@ Jump stuck\n
 JumpAcrossGap
 Jumps directly to the given Mann Vs Machine wave number
 June
-K@<a href=<br>VEngineCvar004
 KABOOM!
 Kaboom!
 Kaching! Give the player some cash for game modes with upgrades, ie. MvM
@@ -14871,8 +14857,6 @@ Kochanek-Bartels Early
 Kochanek-Bartels Late
 Kong King
 Krampus
-L<15CTFTankBossBody
-L=merasmus_dazed_explosion
 L?1001
 LARGE_CENTERED_HULL
 LARGE_HULL
@@ -14941,6 +14925,7 @@ Lava Pit
 Layer %s: Weight: %.2f, Cycle: %.2f
 Laying sticky bombs!
 Lazarus
+Lead
 Lead behavior - bad transition?
 Lead goal entity activated for an NPC that doesn't have the lead behavior\n
 Leader didn't speak due to Nag timer.\n
@@ -14999,6 +14984,7 @@ Log2Base
 Log2WindowSize
 LogoTimeMsg
 Looking for someone to heal
+Looking forward while jumping a gap
 Looking toward enemy invasion areas
 Looking toward my precise build location
 Looking toward potentially visible area near known but hidden threat
@@ -16302,6 +16288,7 @@ N9__gnu_cxx18stdio_sync_filebufIcSt11char_traitsIcEEE
 N9__gnu_cxx18stdio_sync_filebufIwSt11char_traitsIwEEE
 N9__gnu_cxx24__concurrence_lock_errorE
 N9__gnu_cxx26__concurrence_unlock_errorE
+N@WeaponGrapplingHook.Shoot
 NAV IGNORE
 NAV failed to save, saved backup copy to '%s'\n
 NAV_MESH_AVOID
@@ -16435,6 +16422,7 @@ Nav mesh cannot be mutated after load\n
 NavAreaFilter
 NavEndArea: Out of memory\n
 NavEntDestroyEntity
+NavEntMoveTo
 NavEntWait
 NavMesh Visibility List Lengths:  min = %d, avg = %d, max = %d\n
 NavPlace.db
@@ -16698,6 +16686,7 @@ Object has an owner that's not engineer.
 Object is NODRAW
 Object is NULL
 Obsolete / Unused
+Obstructing nav
 Obstruction %f\n
 October
 Octopus.StepCommon
@@ -16878,6 +16867,7 @@ Out of ammo
 Out of scope
 OutColor
 Outburst
+Outpost
 Output help for script functions, optionally with a search string
 OutputBuffer
 OutputStringPointer
@@ -16912,7 +16902,6 @@ Owner NOT disguised as the player
 Owner disguised as the player
 P11CBaseEntity
 P8?2
-P?%d queries, %d misses (%d free) suc spec = %d wasted spec=%d\n
 P@CParticlePerformanceMonitor
 PACTFObjectiveResource
 PARTICLE SYSTEM: Unable to load manifest file '%s'\n
@@ -17096,6 +17085,7 @@ Perfect
 Performance Warning: large friction system (%d objects)!!!\n
 PeriodicSpawn
 Perks
+Permafrost
 Phoenix
 PhysObjectHeader_t
 Physics object pointer unexpectedly non-null before restore. Should be creating physics object in CreatePhysics()?\n
@@ -17113,6 +17103,7 @@ Pier
 Pipeline
 Pit of Death
 PitchShift
+Place
 Placed %d areas on the ground\n
 Placed npc_generic in solid!!! (%s)\n
 Places the selected corner of the currently marked Area on the ground.
@@ -17251,6 +17242,7 @@ Playing king of the hill mode?
 Playing medieval mode?
 Playing non-looping vehicle sound: %s\n
 Playing powerup mode? Not compatible with MvM
+Playing vehicle sound: %s\n
 Plays a sound from this entity.
 Please wait for broadcast to start ...
 PluginHelpersCheck001
@@ -18173,6 +18165,7 @@ Save/Restore overflow!\n
 SaveRestoreBlockHeader_t
 SavedConvar
 Saves the current Navigation Mesh to disk.
+Sawtooth
 Saxton Hale
 Saxxy.TurnGold
 SayText
@@ -18652,6 +18645,7 @@ Sequence: (%3d) %s
 SerializeDMX: Unable to open file "%s"\n
 Server Animation
 Server benchmark: Can't create bot.
+Server game time: %f\n
 Server has been empty for %d seconds on this map, cycling map as per mp_mapcycle_empty_timeout_seconds\n
 Server identity account id, used to authenticate with the TF2 Game Coordinator.
 Server identity token, used to authenticate with the TF2 Game Coordinator.
@@ -19003,6 +18997,7 @@ Sniper.Incoming0%i
 SniperAttack
 SniperLurk
 SnowVille
+Snowbank
 Snowfall
 Snowplow
 Snowtower
@@ -19085,6 +19080,7 @@ SplitContext:  warning, ignoring context '%s', missing colon separator!\n
 Spookeyridge
 SpotlightLength
 SpotlightWidth
+SprayCan.Paint
 Sprite Spray
 Spy.Incoming0%i
 Spy.MVM_Chuckle
@@ -20469,6 +20465,7 @@ Tactical: Cover Medium
 Tactical: Enemy Disadvantage
 Tactical: Pinch
 Tactical: Spawn
+TacticalMonitor
 Tags : 
 Take away money from a player for reasons such as ie. spending.
 Takes a sound name
@@ -20893,7 +20890,6 @@ UTIL_ParticleEffect:  Disabled\n
 UTIL_ShowMessageAll
 UTIL_TranslateSoundName
 UUU?RobotBehavior
-UUU@
 UUUUUU
 UberAttackEnemySentry
 Un-invisible a spy.
@@ -21004,6 +21000,7 @@ UpdateAllClientData
 UpdateCollisionBoundsThink
 UpdateConnectedPlayers ======================================\n
 UpdateDelayedThreatNotices
+UpdateExtraWearables
 UpdateModelScaleThink
 UpdateRadar
 UpdateSkin
@@ -21376,6 +21373,7 @@ Weapon_DragonsFury.BonusDamageHit
 Weapon_DragonsFury.BonusDamagePain
 Weapon_DragonsFury.Nearmiss
 Weapon_DragonsFury.PressureBuild
+Weapon_DragonsFury.PressureBuildStop
 Weapon_DragonsFury.Single
 Weapon_DragonsFury.SingleCrit
 Weapon_DumpsterRocket.Reload
@@ -21400,6 +21398,7 @@ Weapon_Quick_Fix.Healing
 Weapon_RPG.Reload
 Weapon_RPG.SingleCrit
 Weapon_RocketPack.BoostersCharge
+Weapon_RocketPack.BoostersExtend
 Weapon_RocketPack.BoostersFire
 Weapon_RocketPack.BoostersNotReady
 Weapon_RocketPack.BoostersReady
@@ -21407,6 +21406,7 @@ Weapon_RocketPack.BoostersRetract
 Weapon_RocketPack.BoostersShutdown
 Weapon_RocketPack.Land
 Weapon_Sapper.Plant
+Weapon_Sapper.Timer
 Weapon_Slap.BackHand
 Weapon_Slap.BackHandHitWorld
 Weapon_Slap.OpenHandHitWorld
@@ -21657,9 +21657,6 @@ Zrange
 \%03o
 \U%08x
 \f@start %f %f %f
-\fBWeaponGrapplingHook.Shoot
-\fFTacticalMonitor
-\fI@CPostFrameNavigationHook
 \n    Actual    : 
 \n    Field type: 
 \n  Field       : 
@@ -21831,7 +21828,6 @@ Zrange
 \t\t\tAnimation:\t%s\t(Priority %d)\n
 \t\t\tResponse %d: %s\n
 \x%02x
-]Gmodels/
 _CGCReplicateConVars
 _DisableUpdateTarget
 _EnableUpdateTarget
@@ -22008,8 +22004,8 @@ _txnal_cow_string_c_str(void const*)
 _txnal_logic_error_get_msg(void*)
 _txnal_runtime_error_get_msg(void*)
 _txnal_sso_string_c_str(void const*)
+`@19CCombatCharVisCache
 a trigger_changelevel doesn't have a map
-aDServer game time: %f\n
 aaaaaaaazzzzzzzz
 abcdefghijklmnopqrrqponmlkjihgfedcba
 abcdefghijklmnopqrstuvwxyzyxwvutsrqponmlkjihgfedcba
@@ -22449,7 +22445,6 @@ bag of sugar
 ball_spawn_countdown
 banana
 banid %d "%s"\n
-bank
 base_boss
 base_gcmessages.proto
 base_item_name
@@ -22627,6 +22622,7 @@ bot_nav_useoffsetpaths
 bot_nav_wpdeceldistance
 bot_nav_wpdistance
 bot_npc_archer
+bot_npc_decoy
 bot_proxy
 bot_radio_waves
 bot_randomnames
@@ -22687,11 +22683,17 @@ busyactor
 by_cappers
 by_entindex
 bytes. 
+c?add_head_on_kill
 c_breadmonster_sapper.mdl
+c_breadmonster_sapper_festivized.mdl
 c_p2rec.mdl
+c_p2rec_festivized.mdl
 c_sapper.mdl
+c_sapper_festivized.mdl
 c_sapper_xmas.mdl
+c_sapper_xmas_festivized.mdl
 c_sd_sapper.mdl
+c_sd_sapper_festivized.mdl
 cable/cable_lit.vmt
 cable/chain.vmt
 cable/rope.vmt
@@ -23033,6 +23035,7 @@ cp_mercenarypark
 cp_mojave
 cp_mossrock
 cp_mountainlab
+cp_outpost
 cp_overgrown
 cp_premuda
 cp_process_final
@@ -23549,6 +23552,7 @@ duckstreaks active
 duel_minigame
 duel_status
 duel_wins
+duelinitiatorclass:%s,dueltargetclass:%s
 dump_all_caches
 dump_entity_sizes
 dump_globals
@@ -23992,6 +23996,7 @@ featured
 feign_death
 ffF@Sentry built
 fff?
+fff?fff?
 fff@CTFBaseRocket
 ffffff
 fflush
@@ -24139,6 +24144,10 @@ fluid
 fluidSmokeExpl_ring_mvm
 flwaitSentence
 flwaitSound
+fmod
+fmod@GLIBC_2.2.5
+fmodf
+fmodf@GLIBC_2.2.5
 fogColor
 fogEnable
 fogEnd
@@ -24415,6 +24424,7 @@ generic
 generic_actor
 german
 gesture_height
+gesture_melee_cheer
 gesture_melee_go
 gesture_rightleft
 gesture_updown
@@ -26515,9 +26525,11 @@ koth_brazil
 koth_cachoeira
 koth_camp_saxton
 koth_cascade
+koth_databank_snowy
 koth_demolition
 koth_dryfield
 koth_dusker
+koth_fjord
 koth_harvest_final
 koth_highpass
 koth_king
@@ -28126,6 +28138,7 @@ m_fHalloweenEffectDuration
 m_fHalloweenEffectStartTime
 m_fHaloScale
 m_fHeadYaw
+m_fHeight
 m_fIgnoreFronts
 m_fInitHUD
 m_fInitalized
@@ -30890,6 +30903,7 @@ m_vecSpecifiedSurroundingMinsPreScaled
 m_vecSprayDir
 m_vecSpread
 m_vecStandoffGoalPosition
+m_vecStart
 m_vecStartCurvePos
 m_vecStartPoint
 m_vecStart[0]
@@ -30989,7 +31003,6 @@ maps/graphs
 maps/graphs/%s%s.ain
 maps/workshop
 maps/workshop/
-maps\%s.bsp
 maps\embed.nav
 maps\workshop\
 mapspawn
@@ -31326,7 +31339,7 @@ models/brokentile/tilebroken_03b
 models/brokentile/tilebroken_03c
 models/brokentile/tilebroken_03d
 models/buggy.mdl
-models/buildables/%s%s
+models/buildables/%s%s%s
 models/buildables/dispenser_blueprint.mdl
 models/buildables/dispenser_light.mdl
 models/buildables/dispenser_lvl2.mdl
@@ -31374,6 +31387,8 @@ models/items/ammopack_medium_bday.mdl
 models/items/ammopack_small.mdl
 models/items/ammopack_small_bday.mdl
 models/items/banana/plate_banana.mdl
+models/items/banana/plate_banana_festivized.mdl
+models/items/car_battery01.mdl
 models/items/crystal_ball_pickup.mdl
 models/items/crystal_ball_pickup_major.mdl
 models/items/currencypack_large.mdl
@@ -31386,7 +31401,9 @@ models/items/medkit_medium_bday.mdl
 models/items/medkit_small.mdl
 models/items/medkit_small_bday.mdl
 models/items/plate.mdl
+models/items/plate_festivized.mdl
 models/items/plate_robo_sandwich.mdl
+models/items/plate_robo_sandwich_festivized.mdl
 models/items/plate_sandwich_xmas.mdl
 models/items/target_duck.mdl
 models/items/tf_gift.mdl
@@ -31516,8 +31533,8 @@ models/props_vehicles/train_enginecar.mdl
 models/props_viaduct_event/coffin_simple_closed.mdl
 models/props_well/computer_cart01.mdl
 models/props_well/hand_truck01.mdl
-models/roller_vehicledriver.mdl
 models/soldier_statue/soldier_statue.mdl
+models/stickygib.mdl
 models/vgui/12v12_badge.mdl
 models/vgui/competitive_badge.mdl
 models/weapons/c_models/c_balloon_default.mdl
@@ -31534,16 +31551,20 @@ models/weapons/c_models/c_bread/c_bread_pretzel.mdl
 models/weapons/c_models/c_bread/c_bread_ration.mdl
 models/weapons/c_models/c_bread/c_bread_russianblack.mdl
 models/weapons/c_models/c_breadmonster/c_breadmonster.mdl
+models/weapons/c_models/c_breadmonster/c_breadmonster_festivizer_projectile.mdl
 models/weapons/c_models/c_breadmonster/c_breadmonster_milk.mdl
+models/weapons/c_models/c_breadmonster/c_breadmonster_milk_festivizer_projectile.mdl
 models/weapons/c_models/c_buffbanner/c_buffbanner.mdl
 models/weapons/c_models/c_buffpack/c_buffpack.mdl
 models/weapons/c_models/c_gascan/c_gascan.mdl
+models/weapons/c_models/c_gascan/c_gascan_festivizer_projectile.mdl
 models/weapons/c_models/c_grapple_proj/c_grapple_proj.mdl
 models/weapons/c_models/c_proto_backpack/c_proto_backpack.mdl
 models/weapons/c_models/c_xms_festive_ornament.mdl
 models/weapons/c_models/c_xms_urinejar.mdl
 models/weapons/c_models/stattrack.mdl
 models/weapons/c_models/urinejar.mdl
+models/weapons/c_models/urinejar_festivizer_projectile.mdl
 models/weapons/shells/shell_cigarrette.mdl
 models/weapons/v_models/v_baseball.mdl
 models/weapons/w_bullet.mdl
@@ -31570,18 +31591,23 @@ models/workshop/player/items/scout/hw2013_boston_bandy_mask/hw2013_boston_bandy_
 models/workshop/weapons/c_models/c_battalion_buffbanner/c_battalion_buffbanner.mdl
 models/workshop/weapons/c_models/c_battalion_buffpack/c_battalion_buffpack.mdl
 models/workshop/weapons/c_models/c_buffalo_steak/plate_buffalo_steak.mdl
+models/workshop/weapons/c_models/c_buffalo_steak/plate_buffalo_steak_festivized.mdl
 models/workshop/weapons/c_models/c_caber/c_caber.mdl
 models/workshop/weapons/c_models/c_caber/c_caber_exploded.mdl
 models/workshop/weapons/c_models/c_chocolate/plate_chocolate.mdl
+models/workshop/weapons/c_models/c_chocolate/plate_chocolate_festivized.mdl
 models/workshop/weapons/c_models/c_crusaders_crossbow/c_crusaders_crossbow_xmas_proj.mdl
 models/workshop/weapons/c_models/c_fishcake/plate_fishcake.mdl
+models/workshop/weapons/c_models/c_fishcake/plate_fishcake_festivized.mdl
 models/workshop/weapons/c_models/c_kingmaker_sticky/w_kingmaker_stickybomb.mdl
 models/workshop/weapons/c_models/c_madmilk/c_madmilk.mdl
+models/workshop/weapons/c_models/c_madmilk/c_madmilk_festivizer_projectile.mdl
 models/workshop/weapons/c_models/c_paratooper_pack/c_paratrooper_pack.mdl
 models/workshop/weapons/c_models/c_paratooper_pack/c_paratrooper_pack_open.mdl
 models/workshop/weapons/c_models/c_paratooper_pack/c_paratrooper_parachute.mdl
 models/workshop/weapons/c_models/c_quadball/w_quadball_grenade.mdl
 models/workshop_partner/weapons/c_models/c_sd_cleaver/c_sd_cleaver.mdl
+models/workshop_partner/weapons/c_models/c_sd_cleaver/c_sd_cleaver_festivizer_projectile.mdl
 models/workshop_partner/weapons/c_models/c_shogun_warbanner/c_shogun_warbanner.mdl
 models/workshop_partner/weapons/c_models/c_shogun_warpack/c_shogun_warpack.mdl
 models\weapons\c_models\c_engineer_gunslinger.mdl
@@ -31885,7 +31911,6 @@ nTargetWCNodeID
 nWCNodeID
 nWorldObjectHigh
 nailtrails_medic_blue
-nailtrails_medic_blue_crit
 nailtrails_medic_red
 nailtrails_medic_red_crit
 nameable
@@ -32015,6 +32040,7 @@ nav_show_func_nav_prerequisite
 nav_show_light_intensity
 nav_show_node_grid
 nav_show_node_id
+nav_show_nodes
 nav_show_player_counts
 nav_show_potentially_visible
 nav_simplify_selected
@@ -32203,6 +32229,7 @@ numsilver
 nutsnbolts_build
 nutsnbolts_repair
 nutsnbolts_upgrade
+o@<unconnected>
 obj_attachment_sapper
 obj_capture_damage
 obj_child_damage_factor
@@ -32487,12 +32514,14 @@ pl_hasslecastle
 pl_millstone_event
 pl_odyssey
 pl_patagonia
+pl_permafrost
 pl_phoenix
 pl_pier
 pl_precipice_event_final
 pl_redwood
 pl_rumble_event
 pl_rumford_event
+pl_sawtooth
 pl_sludgepit_event
 pl_snowycoast
 pl_spineyard
@@ -32971,6 +33000,7 @@ realloc
 realloc@GLIBC_2.2.5
 really freaking heavy
 realpath@GLIBC_2.3
+recalculate_holidays
 recalculate_truce
 recall
 recentkills
@@ -33133,6 +33163,8 @@ rotation_spin
 rotation_spin yaw
 rotortime
 rotortimevariance
+round
+round@GLIBC_2.2.5
 round_bluespawn
 round_complete
 round_end
@@ -33341,7 +33373,6 @@ scripts/sentences.txt
 scripts/soundscapes_%s.txt
 scripts/soundscapes_manifest.txt
 scripts/surfaceproperties_manifest.txt
-scripts/talker/response_rules.txt
 scripts/vehicles/airboat.txt
 scripts/vehicles/jeep_test.txt
 scripts/voicecommands.txt
@@ -33739,6 +33770,10 @@ spunup_damage_resistance
 spunup_push_force_immunity
 spy_start_disguise_blue
 spy_start_disguise_red
+sqrt
+sqrt@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 squadname
 squirrel
 srcid
@@ -34146,6 +34181,7 @@ taunt success sound offset
 taunt turn acceleration time
 taunt turn speed
 taunt01
+taunt06
 tauntInHell
 taunt_concept
 taunt_flip_land_blue
@@ -34242,6 +34278,7 @@ teleportfollowdistance
 teleportoffset
 temp_directory_path
 template_debug
+template_t
 terminate called after throwing an instance of '
 terminate called recursively\n
 terminate called without an active exception\n
@@ -34261,6 +34298,7 @@ texture_wear_default
 textureframe
 texturename
 texturescale
+tf/bot/behavior/medic/tf_bot_medic_heal.cpp
 tf/bot/behavior/scenario/capture_point/tf_bot_capture_point.cpp
 tf/bot/behavior/scenario/capture_point/tf_bot_defend_point.cpp
 tf/bot/behavior/scenario/payload/tf_bot_payload_block.cpp
@@ -34368,6 +34406,7 @@ tf_bot_engineer_mvm_hint_min_distance_from_bomb
 tf_bot_engineer_mvm_sentry_hint_bomb_backward_range
 tf_bot_engineer_mvm_sentry_hint_bomb_forward_range
 tf_bot_engineer_retaliate_range
+tf_bot_escort_range
 tf_bot_fetch_lost_flag_time
 tf_bot_fire_weapon_allowed
 tf_bot_fire_weapon_min_time
@@ -35678,7 +35717,6 @@ utimensat
 utimensat@GLIBC_2.6
 utimes@GLIBC_2.2.5
 utlstringtoken
-v@Lead
 vLastKnownLocation
 vLastSeenLocation
 vLocationWhenUnreachable
@@ -36128,7 +36166,6 @@ y?Weapon_Hands.Push
 yCBlockCapture
 yDCAI_SpeechFilter
 yDThis should not happen!
-yDphysfollower_t
 yaw "%i"\n
 yaw: %f
 yielding

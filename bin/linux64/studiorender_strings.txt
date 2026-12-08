@@ -226,6 +226,7 @@ $treeswaystrength
 /dev/random
 /dev/urandom
 0123456789
+0123456789ABCDEF
 0123456789abcdef
 0x%016llX
 10ConCommand
@@ -268,7 +269,6 @@ $treeswaystrength
 7IConVar
 8CFmtStrNILi256ELb0EE
 8CFunctor
-;0123456789ABCDEF
 </script>
 << NULL >>\n
 <img src="

@@ -460,7 +460,6 @@ $X360
 9CLanGames
 9IGameList
 :BaseInputDialog
-;loopback
 </script>
 << NULL >>\n
 <a href=
@@ -1646,6 +1645,7 @@ localtime@GLIBC_2.2.5
 location
 logf
 logf@GLIBC_2.27
+loopback
 m_bAutoHideButtons
 m_bAutoHideScrollbar
 m_bTabFitText

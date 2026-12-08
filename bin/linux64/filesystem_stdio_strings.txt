@@ -493,7 +493,6 @@ $X360
 : unexpected channel name "
 :done\n
 :error\n
-;LZMA Decompression failed (%i)\n
 </script>
 << NULL >>\n
 <img src="
@@ -836,6 +835,7 @@ LC_NUMERIC
 LC_PAPER
 LC_TELEPHONE
 LC_TIME
+LZMA Decompression failed (%i)\n
 LZMA Decompression overflowed (%zu > %zu)\n
 LZMA Decompression overflowed (read: %zu > %zu or write: %zu > %zu)\n
 LZMA file handle: failed reading forward to desired seek position\n

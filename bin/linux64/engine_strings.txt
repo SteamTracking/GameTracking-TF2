@@ -2401,6 +2401,7 @@ $vertexcolor
 1897
 1898
 1899
+18:51:37
 18CAsyncWavDataCache
 18CAudioMixerWaveMP3
 18CAudioOutputStream
@@ -2546,7 +2547,6 @@ $vertexcolor
 1997
 1998
 1999
-19:58:06
 19CAreaPortalsUIPanel
 19CAudioSourceMemWave
 19CBudgetHistoryPanel
@@ -2772,6 +2772,7 @@ $vertexcolor
 31CBaseActionPlaySoundStartDialog
 32.0
 32CBaseActionScreenFadeStartDialog
+333333
 33CBaseActionTextMessageStartDialog
 33CSaveRestoreFileSystemPassthrough
 33s?
@@ -2796,6 +2797,7 @@ $vertexcolor
 60 fps (16 2/3 ms)
 65536
 66.666666667
+6@outputavi
 6ConVar
 7CEngine
 7CP4File
@@ -2858,7 +2860,6 @@ $vertexcolor
 9IWaveData
 9SVC_Print
 ;%s %c %d;
-;----- dt_ShowPartialChangeEnts -----
 <!-- DMXVersion
 <-- [%s] Split packet %4i/%4i seq %5i size %4zd mtu %4llu from %s\n
 </script>
@@ -2866,6 +2867,7 @@ $vertexcolor
 <<Unassigned>>
 <a href=
 <directory or VPK filename>  Rebulds sound cache for a given search path.\n
+<error loading %s\n
 <filename.cfg> is required, optionally specify "full" to write out all archived convars.\n
 <img src="
 <no file>
@@ -2875,10 +2877,7 @@ $vertexcolor
 <shouldn't see this>
 <slot:userid:"name">\n
 = %i bits (%i bytes)\n
-=Cheat code "%s" activated!
 =DownloadLists
-=[%8.3f] hitch on %s:%s:%d:%d\n
-=fff?
 >/proc/self/maps
 >333?
 >@Unable to connect to remote client (%s)\n
@@ -2888,24 +2887,24 @@ $vertexcolor
 ???undo
 ?CFogUIPanel
 ?CPluginUIManager
-?Called RequestFile_OLD
 ?ComboBox
 ?Error in bitbuf [%s]: out of range value. Debug in bitbuf_errorhandler.cpp\n
 ?Failed to read demo header.\n
 ?Flagged audio device for restart (%s changed from '%s' to '%s')\n
 ?Need to rebuild map to get bumped lighting on material %s\n
 ?ServerUploadGameStats001
-?UUUUUU
+?[%8.3f] hitch on %s:%s:%d:%d\n
 ?bench_start
 ?cl_soundscape_flush
+?disp_interface.cpp
 ?engine_no_focus_sleep
 ?fff?
 ?gf0Bgf0B
 ?materials/
 ?sv_shutdown canceled.\n
 @<a href=<br>VProcessUtils001
+@Decal textures
 @UUUUUU
-@VFileSystem022
 A Source engine game is required to run mods\n
 A333?
 AABBTree_Ray
@@ -3047,7 +3046,6 @@ Average the next N frames.
 Avg Calls   + Time + NoChild
 B16IChangeFrameList
 BASE_PATH
-BCDemoUIPanel
 BFound %d matching games\n
 BGR565
 BGR888
@@ -3081,6 +3079,7 @@ Bad overlay geometry at %s with material '%s'\n
 Bad overlay normal - %d at (%f, %f, %f) with material '%s'\n
 Bad overlay texture coords - %d at (%f, %f, %f) with material '%s'\n
 Bad overlay vert - %d at (%f, %f, %f) with material '%s'\n
+Bad player slot (%d) from server.\n
 Bad relay password
 Bad server address
 Bad server address (%s)\n
@@ -3320,6 +3319,7 @@ CDemoFile::WriteNetworkDataTables: Haven't opened file yet!\n
 CDemoFile::WriteStringTables: Haven't opened file yet!\n
 CDemoRecorder::RecordStringTables
 CDemoSmootherPanel
+CDemoUIPanel
 CDemoUIPanel2
 CDispCollTree::Cache
 CDmxElement::UnpackIntoStructure: Mismatched attribute type in attribute "%s"!\n
@@ -3413,9 +3413,11 @@ CL_ParseDelta: invalid recv table for ent %d.\n
 CL_ParseEventDelta->fromBuf
 CL_ParsePacketEntities:  Error creating entity %s(%i)\n
 CL_ParsePacketEntities:  buffer read overflow\n
+CL_ParsePacketEntities:  invalid entity header (%d)\n
 CL_PreserveExistingEntity: missing client entity %d.\n
 CL_ProcessPacketEntities: frame window too big (>%i)\n
 CL_ProcessVoiceData
+CL_QueueEvent: delta temp entity with no previous entry.\n
 CL_QueueEvent: missing client receive table for %s.\n
 CL_QueueEvent: missing server class info for %i.\n
 CL_ReadPackets
@@ -3660,6 +3662,7 @@ CalculateCPUUsage
 Call to NULL CStudioHdr::GroupStudioHdr()\n
 Call tree
 CallAssertFailedNotifyFunc
+Called RequestFile_OLD
 Caller: additions to the zip have already been ended
 Caller: can only get memory of a memory zipfile
 Caller: faulty arguments
@@ -3764,6 +3767,7 @@ Changelevel invalid during demo playback\n
 Changing to bugreporter(%s)\n
 Channel %d processing stats for %s (%s)\n
 Channels:\t%d\n
+Cheat code "%s" activated!
 Cheat code "%s" has less than %i code elements!
 Check each new player for Steam blocking compatibility, 1 = message only, 2 >= drop if any member of owning clan blocks,3 >= drop if any player has blocked, 4 >= drop if player has blocked anyone on server
 CheckButton.ArmedBgColor
@@ -4064,7 +4068,7 @@ Customization file '%s' has invalid path.\n
 Customization file '%s' is too big ( >%i bytes).\n
 CvarToggleCheckButton
 CyanRedSlider
-D333?Decal textures
+D333?
 DAS_CheckNewRoomDSP
 DATA_ERROR
 DATA_ERROR_MAGIC
@@ -4148,6 +4152,7 @@ Debug test scripts.
 DebugMenu
 DebugOptions
 DebugTextureInfo001
+Dec  7 2026
 Decal static props test
 Decal_Init()
 Decal_Shutdown()
@@ -4317,6 +4322,7 @@ DispInfo_DrawDebugInformation
 DispInfo_DrawDecals
 DispInfo_DrawDecalsGroup: material is NULL decal %i.\n
 DispInfo_DrawPrimLists
+DispInfo_LinkToParentFaces: invalid face index (%d)
 DispInfo_LoadDisplacements
 DispInfo_LoadDisplacements: invalid tri count (%d)
 DispInfo_LoadDisplacements: invalid vertex count (%d)
@@ -4582,6 +4588,7 @@ Exponential
 ExtraPanelIcon
 FADEINOUT
 FADEINOUT "1"\n
+FATAL ERROR: %s\n
 FCMOV 
 FCVAR_CHEAT cvars reverted to defaults.\n
 FCVAR_CLIENTCMD_CAN_EXECUTE prevented running command: %s\n
@@ -4865,7 +4872,6 @@ GameUI011
 Gap in server data, requesting connection perf data\n
 Generate a report to the console based on budget group.
 Generate a report to the console.
-Gerror loading %s\n
 Get voice input from 'voice_input.wav' rather than from the microphone.
 GetAllManifestFiles:  Unable to load %s\n
 GetAllSoundFilesReferencedInReslists:  Unable to load file %s\n
@@ -4903,6 +4909,7 @@ GraphPanel.FgColor
 Gzip compress logfile and rename to logfilename.log.gz on close.
 HALF-LIFE 2
 HALL Detected \n
+HC----- dt_ShowPartialChangeEnts -----
 HCPrecisionSlider
 HKEY_CURRENT_USER\Software\Valve\Source\Language
 HL2DEMO
@@ -5325,8 +5332,7 @@ L %02i/%02i/%04i - %02i:%02i:%02i: %s
 L%02i%02i
 L2Miss
 L>AnimatingImagePanel
-L>FATAL ERROR: %s\n
-L?Max bytes/sec the host can receive data
+L>VFileSystem022
 L?delta entity: %i\n
 L?fff?33s?H
 LINEAR
@@ -5544,6 +5550,7 @@ Max %i demos in demoloop\n
 Max SourceTV spectator bandwidth rate allowed, 0 == unlimited
 Max bandwidth rate allowed on server, 0 == unlimited
 Max bytes per second when queueing splitpacket chunks
+Max bytes/sec the host can receive data
 Max dropped packets to process. Lower settings prevent lagged players from simulating too far in the past. Setting of 0 disables cap.
 Max fragment bytes per packet
 Max number of command packets sent to server per second
@@ -5795,7 +5802,6 @@ NET_StringCmd::ReadFromBuffer
 NET_Tick
 NET_Tick::ReadFromBuffer
 NEW DSP NODE: size:(%.0f,%.0f) height:(%.0f) dif %.4f : refl %.4f : cobj: %.0f : sky %.0f \n
-NK?UUUUUU
 NOTIFY
 NPCs
 NSt3_V214error_categoryE
@@ -5890,7 +5896,6 @@ Not using save-in-memory path!\n
 Not writing any more minidumps for this tick.\n
 Note: Waiting for the next changelevel to apply the current value.\n
 Note: should use "addip" instead of "banip".\n
-Nov 21 2026
 Null client pointer in ClientDropped!\n
 Num Lock
 Num Lock Toggle
@@ -6170,6 +6175,7 @@ ProcessSignonState
 ProcessStringCmd
 ProcessTick
 ProcessUpdateStringTable
+ProcessUpdateStringTable: invalid table id %d\n
 ProcessUsercmds:  Incorrect reading frame (check sending and receiving code for mismatches)!\n
 ProcessUsercmds:  Overflowed reading usercmd data (check sending and receiving code for mismatches)!\n
 ProcessVoiceData: Voice_AssignChannel failed for client %d!\n
@@ -6866,6 +6872,7 @@ Setup file '%s' doesn't exist in subdirectory '%s'.\nCheck your -game parameter 
 SetupArrayProps_R: array prop '%s' is at index zero.
 SetupClientSendTableHierarchy: missing SendTable '%s' (referenced by '%s').\n
 SetupClientSendTableHierarchy: missing table name for prop '%s'.
+SetupClientSendTableHierarchy: server marked '%s/%s' collapsible but the client RecvProp is not.\n
 Severity not set!\n
 Shader_BuildDynamicLightmaps
 Shader_DrawChains
@@ -7864,6 +7871,7 @@ Warns
 Watch all fields encoded with this table.
 Watch the named variable.
 Watch this entities data table encoding.
+WatchdogHandler called - server exiting.\n
 WaterReflectEntities
 WaveData
 WaveFixupTmpFile( '%s' ) failed to open file for editing\n
@@ -8741,7 +8749,6 @@ disabledfgcolor2_override
 disconnect;
 disconnect\n
 disp_dynamic
-disp_interface.cpp
 displaystring
 divide = %2.5f \n
 dl_iterate_phdr
@@ -8929,6 +8936,10 @@ fmaxf
 fmaxf@GLIBC_2.2.5
 fminf
 fminf@GLIBC_2.2.5
+fmod
+fmod@GLIBC_2.2.5
+fmodf
+fmodf@GLIBC_2.2.5
 fmt 
 fog_color %i %i %i\n
 fog_colorskybox %i %i %i\n
@@ -9833,7 +9844,6 @@ overview_tracks
 overview_zoom
 owner %s\n
 pBSPData->numareas > MAX_MAP_AREAS
-pBWatchdogHandler called - server exiting.\n
 pClass->m_ClassID(%i) >= %i\n
 paintbackground
 paintborder
@@ -10588,6 +10598,10 @@ splineorigin
 sprintf
 sprintf@GLIBC_2.2.5
 sprites/%s
+sqrt
+sqrt@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 src_corner_height
 src_corner_width
 srcds.pid
@@ -11308,12 +11322,10 @@ writeid
 writeip
 writing
 www.
-xV42?
 xdg-open '%s' &
 xload
 xload <savename>\n
 xxtestxx 
-y?outputavi
 yoffset
 zh_CN
 zh_TW

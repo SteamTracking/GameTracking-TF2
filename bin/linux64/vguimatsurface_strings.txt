@@ -303,6 +303,7 @@ $vertexcolor
 0 - top-left
 0.7.2
 0123456789
+0123456789ABCDEF
 0123456789abcdef
 0x%016llX
 1 - resize right
@@ -373,7 +374,6 @@ $vertexcolor
 7IConVar
 8CFmtStrNILi256ELb0EE
 8b  16-May-2010
-;0123456789ABCDEF
 </script>
 << NULL >>\n
 <PF\n%d %d\n-1.000000\n

@@ -977,6 +977,16 @@ sound/items/taunts/scout_boston_breakdance/scout_boston_breakdance_03.mp3 CRC:00
 sound/items/taunts/scout_boston_breakdance/scout_boston_breakdance_04.mp3 CRC:00ea296ed0 size:83489
 sound/items/taunts/scout_boston_breakdance/scout_boston_breakdance_05.mp3 CRC:0094b4bd3a size:82236
 sound/items/taunts/spy_travel_agent/spy.travel_agent_helicopter_loop.wav CRC:002a6f5154 size:274288
+sound/items/taunts/tex_support/keyboard1_clicks.wav CRC:00d772d568 size:16948
+sound/items/taunts/tex_support/keyboard2_clicks.wav CRC:005c2efc35 size:17732
+sound/items/taunts/tex_support/keyboard3_clicks.wav CRC:009b1d0302 size:9868
+sound/items/taunts/tex_support/keyboard4_clicks.wav CRC:00ec808d0b size:12286
+sound/items/taunts/tex_support/keyboard5_clicks.wav CRC:00048b9ec9 size:8320
+sound/items/taunts/tex_support/keyboard6_clicks.wav CRC:00a9d38a71 size:12796
+sound/items/taunts/tex_support/keyboard7_clicks_enter.wav CRC:00ff5ef31c size:18836
+sound/items/taunts/tex_support/keyboard_fast1_1second.wav CRC:0041159fca size:43456
+sound/items/taunts/tex_support/keyboard_fast2_1second.wav CRC:00fe41a51a size:52680
+sound/items/taunts/tex_support/keyboard_fast3_1second.wav CRC:00146eebe7 size:47828
 sound/items/tf_music_upgrade_machine.wav CRC:004d70001b size:5330162
 sound/midi/intruder_alert_midi.midi CRC:007002a059 size:16567
 sound/misc/achievement_earned.wav CRC:00fc970887 size:1785346

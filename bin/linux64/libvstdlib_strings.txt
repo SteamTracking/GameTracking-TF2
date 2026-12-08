@@ -240,7 +240,6 @@ $X360
 6ConVar
 7IConVar
 8CFmtStrNILi256ELb0EE
-;Memory leak: mempool blocks left in memory: %d\n
 </script>
 << NULL >>\n
 <img src="
@@ -399,6 +398,7 @@ MacOS 10.6
 MacOS 10.6.3
 MacOS 10.7
 Matched '%s' -> '%s'\n
+Memory leak: mempool blocks left in memory: %d\n
 N10__cxxabiv115__forced_unwindE
 N10__cxxabiv117__class_type_infoE
 N10__cxxabiv119__foreign_exceptionE

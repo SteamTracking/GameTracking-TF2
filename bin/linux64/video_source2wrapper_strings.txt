@@ -215,6 +215,7 @@ $translucent
 /usr/share/zoneinfo
 /var/db/zoneinfo
 0123456789
+0123456789ABCDEF
 0123456789abcdef
 0x%016llX
 10ConCommand
@@ -247,7 +248,6 @@ $translucent
 6ConVar
 7IConVar
 8CFmtStrNILi256ELb0EE
-;0123456789ABCDEF
 </script>
 << NULL >>\n
 <img src="

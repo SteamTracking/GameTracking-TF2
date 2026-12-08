@@ -1,19 +1,18 @@
 Content Manifest for Depot 441 
 
-Manifest ID / date     : 3768543557605727197 / 11/26/2026 02:49:44 
-Total number of files  : 1198 
-Total number of chunks : 31784 
-Total bytes on disk    : 31747414270 
-Total bytes compressed : 16877618992 
+Manifest ID / date     : 9145395415610957015 / 12/08/2026 19:31:18 
+Total number of files  : 1202 
+Total number of chunks : 32064 
+Total bytes on disk    : 31991168059 
+Total bytes compressed : 17152404032 
 
 
           Size Chunks File SHA                                 Flags Name
           1740      1 e5a60917270ab34f05a5dc4edb1479b357d0aff7     0 bin/basehaptics.txt
-     129796230    126 b82893ecc2c145d24dcc45c5727e83dd9d50cbc6     0 hl2/hl2_misc_000.vpk
-     116673308    112 6f6e7ebc25d270dd5681043e7098fd93a36f5b4f     0 hl2/hl2_misc_001.vpk
-     117386590    114 216477be84239b1624b97dfa3942a95627225bcc     0 hl2/hl2_misc_002.vpk
-     121913705    119 9938213958293222cd8f88f3437852ab67245a45     0 hl2/hl2_misc_003.vpk
-        722779      1 0fa6ac38d360080d7feacb9e1b1b8ba46ed9f465     0 hl2/hl2_misc_dir.vpk
+     115084510    112 cf70c8503b137013d3662246297fef73f4750042     0 hl2/hl2_misc_000.vpk
+     114974948    111 ac2d735012706ec9f4ffad200f5325296534dbaf     0 hl2/hl2_misc_001.vpk
+     114749556    113 deac69676c88d969b805fe0cd406915347cb1736     0 hl2/hl2_misc_002.vpk
+        547653      1 7c1d4966876cf253f03f070f1820d1b69288ef30     0 hl2/hl2_misc_dir.vpk
       20868868     20 e521080d6a40344cfb26b51b58ef0501fd885425     0 hl2/hl2_sound_misc.vpk.sound.cache
      133335825    128 fdd17c317cb72696dd5235977ad900e8e4f0d9bb     0 hl2/hl2_sound_misc_000.vpk
      133272663    128 3b78b8d946eff15ccf04218391c4e60d5f89040b     0 hl2/hl2_sound_misc_001.vpk
@@ -666,7 +665,7 @@ Total bytes compressed : 16877618992
       15926962     16 8fbc2b64f278bf1ca94214eef1a60a55803bc4c5     0 tf/maps/cp_gorge_event.bsp
       60353484     58 3d3ab190e043069e8ed4136c6eb7437125b68111     0 tf/maps/cp_granary.bsp
       47374712     46 75f0f6c190e1e5c8562c5ad6ba2abb1b41bce693     0 tf/maps/cp_gravelpit.bsp
-      37028094     36 9f7c3ef19c31af183d8b192e475c444d405cec8b     0 tf/maps/cp_gravelpit_snowy.bsp
+      34939841     34 8448321fba9aa23c85eca363689bd7ea7cb5d04b     0 tf/maps/cp_gravelpit_snowy.bsp
       24500234     24 5d254a2c83edeab982d309fc46265dfb87fe9689     0 tf/maps/cp_gullywash_final1.bsp
       30418703     31 bdb293c0443e7cce4e97447f907c5667d42c7565     0 tf/maps/cp_hadal.bsp
       48911525     49 30af18956a58885dc2ecbb505092fae39787035b     0 tf/maps/cp_hardwood_final.bsp
@@ -679,6 +678,7 @@ Total bytes compressed : 16877618992
       16196313     16 312d05094b2d35ce98bec3e6c21c63ae5e889f1d     0 tf/maps/cp_mojave.bsp
       39832590     39 cc287895f20598ffa68b8aae8d74511474785627     0 tf/maps/cp_mossrock.bsp
       50152164     48 938a04c7d33dc183a39401abb2e435ea23c17b40     0 tf/maps/cp_mountainlab.bsp
+      34813521     34 5a0f7a3c26ce9fc8cd9630ec64478600109690b8     0 tf/maps/cp_outpost.bsp
       63780147     63 ae1ff001603027df5c80fe8be2a0c500220d9efb     0 tf/maps/cp_overgrown.bsp
       23282263     23 684917d7abcf2f84353bb0860626234a00a05652     0 tf/maps/cp_powerhouse.bsp
       61463964     61 eb8349757a81c995c425c548d0ea694d70cba965     0 tf/maps/cp_premuda.bsp
@@ -731,9 +731,11 @@ Total bytes compressed : 16877618992
       45933736     46 284c3c9caedd021effae550d3338f9c38aa5a5ba     0 tf/maps/koth_cachoeira.bsp
       94126522     92 aa706530714bd3618505846dc8eda55ccaebc244     0 tf/maps/koth_camp_saxton.bsp
       33638009     34 17c8ed9823ecb3f1ee05c33991d17768a9e10133     0 tf/maps/koth_cascade.bsp
+      38928800     38 24abdeacb95ab60416eff2b98373ca55900cca9c     0 tf/maps/koth_databank_snowy.bsp
       25055208     24 0b620c23d82d3a1de68b9580f343548077702085     0 tf/maps/koth_demolition.bsp
       34177748     33 9a18ec363d7f192081123a0ad390dc99cba21644     0 tf/maps/koth_dryfield.bsp
       23764644     24 a7abfdeafe51d7c984d0bfa0502f0f2e556e30fd     0 tf/maps/koth_dusker.bsp
+      33356043     32 8110729a0b1a270225233341770b8b5806fae875     0 tf/maps/koth_fjord.bsp
       13052633     13 1f8e8be52e83e41d07ddfd71d7bf8c7cb88a1049     0 tf/maps/koth_harvest_event.bsp
       26691032     26 85dc09089491db3c60ed8a601a12474280d6e74e     0 tf/maps/koth_harvest_final.bsp
       26385650     26 a2f21b486985d8db41da409e6a271936dd84cb02     0 tf/maps/koth_highpass.bsp
@@ -825,12 +827,14 @@ Total bytes compressed : 16877618992
       20739994     20 ecb832dbc9f13bb3ad1a3a1fc2d254c5a3c4b81e     0 tf/maps/pl_millstone_event.bsp
      131192482    128 5557295081b8e703f89281b7171b9697b5f08a73     0 tf/maps/pl_odyssey.bsp
      133735121    134 5a48b6e4b69b4ca0f5d42927c7c0c624d858cd1e     0 tf/maps/pl_patagonia.bsp
+      53792848     52 71968b12f632835316977a523d97ef5e8dcdffb7     0 tf/maps/pl_permafrost.bsp
       81949624     81 d781e16e0aa74aeadecc867bbf6b88ec60b344bd     0 tf/maps/pl_phoenix.bsp
       39843270     41 3837f011c7030aa7698d8c391712280fb5bf805a     0 tf/maps/pl_pier.bsp
       32264247     33 7ccfbe6ebb4737afd8ce6a5d432d27966b1736ce     0 tf/maps/pl_precipice_event_final.bsp
      100273418     98 fad24b69ac96032d306853fa2b607425a48610ad     0 tf/maps/pl_redwood.bsp
       28015481     28 668e2c67e5c4db5d0b361cfe5318ee805a5dccf5     0 tf/maps/pl_rumble_event.bsp
       66205142     68 1d49628f56efc9489551e18a13f9fa2d1ddbce50     0 tf/maps/pl_rumford_event.bsp
+      62793845     61 0f4f8c3856dee84efcc1cc8e5be548a6e794d530     0 tf/maps/pl_sawtooth.bsp
       31870666     32 540275000bc9b11f8b8e050c9bf218a5a7b7cf0a     0 tf/maps/pl_sludgepit_event.bsp
       39088460     38 a28dd31d708f9a65d0cb0e776a90f5842e5dd161     0 tf/maps/pl_snowycoast.bsp
       77569028     77 01e4837a816ab4839aecaf9c240a6850c89afc36     0 tf/maps/pl_spineyard.bsp
@@ -939,8 +943,8 @@ Total bytes compressed : 16877618992
        3421350      6 24d38d8a9177a12492a0db62b78cc1f6d140cdea     0 tf/resource/tf_bulgarian.txt
        3125284      4 bfead937757fc5a6720fa2766c7b3b16c12989ad     0 tf/resource/tf_czech.txt
        3203738      5 ad5bf3c2e84983f4f7124573e9e11a271858c31a     0 tf/resource/tf_danish.txt
-       3257890      4 94a55ada6aa7d09b97f230fd3f0cc5f585e690d5     0 tf/resource/tf_dutch.txt
-       3121910      4 3b101871ad918cb1f34513d379380c0c8404a91d     0 tf/resource/tf_english.txt
+       3321958      4 17122392c81a33b09d37d67ca1ff2b3e7d9106dd     0 tf/resource/tf_dutch.txt
+       3163936      4 6dabee4f86c63fe0f9c349446ec2ea89f7495a73     0 tf/resource/tf_english.txt
        3179996      5 260263932141fe2657609811cb318825bd4f59d5     0 tf/resource/tf_finnish.txt
        3456200      5 a6fcedd518ad7972498c5db683c39ac498c2df24     0 tf/resource/tf_french.txt
        3446692      5 0b622bf2a4cdaa4480065faadb80c64e1a268d46     0 tf/resource/tf_german.txt
@@ -1021,40 +1025,40 @@ Total bytes compressed : 16877618992
        3242120      5 4d7dd187853b973a2ca09491520027c32d1b39e4     0 tf/resource/tf_ukrainian.txt
              0      0 0000000000000000000000000000000000000000    40 tf/scripts
              0      0 0000000000000000000000000000000000000000    40 tf/scripts/items
-       8256115     10 4619d9a62858cc1211292c217c50561d11cfefff     0 tf/scripts/items/items_game.txt
-           128      1 01af88a24567a7d8a268b425f2c6734051f1eeb7     0 tf/scripts/items/items_game.txt.sig
+       8399706      9 a772997339f2026041026692dd9bfa32b15293fd     0 tf/scripts/items/items_game.txt
+           128      1 caaf42aeccf3c4ef3a208acd612e0c291194c0b8     0 tf/scripts/items/items_game.txt.sig
              0      0 0000000000000000000000000000000000000000    40 tf/scripts/protodefs
        9830030     12 c1e6da656014c8f812bbaeed03d23390ba617388     0 tf/scripts/protodefs/proto_defs.vpd
            128      1 b2d13012fa04f38a1e1b98cdb1a9be81a9c59ccd     0 tf/scripts/protodefs/proto_defs.vpd.sig
-           118      1 32e49b683907957f30d99532b1ad0107a3ecd3d0     0 tf/steam.inf
-     106800068    121 3f23a3aa21657addd8867d11e29e0092997e01ee     0 tf/tf2_misc_000.vpk
-     107163006    113 aa3117ea852c067aa51f8df93c344cac8eb33c3f     0 tf/tf2_misc_001.vpk
-     107148876    103 e4599d865a7da07b625a0b0245bc1e8e320e7bcd     0 tf/tf2_misc_002.vpk
-     107205258    109 0b2682931d09c19f1b2410320df5e176664ed210     0 tf/tf2_misc_003.vpk
-     107210611    103 05b52acf6b3400c5a7065c0c82909bf91d1f9369     0 tf/tf2_misc_004.vpk
-     107172407    103 ffaff6f8a4a32c66fcceba5c549fc23a61b980b5     0 tf/tf2_misc_005.vpk
-     107255133    104 c09b9d23d917f9c93acaa9ed2d234eee49497304     0 tf/tf2_misc_006.vpk
-     107143310    104 9b05986482c64e06ff29405c2d4fea9a66d7effe     0 tf/tf2_misc_007.vpk
-     107124185    103 180395a26a5d4e1ffa3bbcd727cf563f470b68f1     0 tf/tf2_misc_008.vpk
-     107143501    103 0ac1bc835408039eba692973104cbd8089e12e30     0 tf/tf2_misc_009.vpk
+           118      1 c47fea8314e4a9c1469d88ac5c7198ee7b0c07e3     0 tf/steam.inf
+     107013735    118 bd88814966f4845d43101b924274fc70794cf733     0 tf/tf2_misc_000.vpk
+     107199924    115 f52920e55e47e4306f7cb16d6e695f5b53136569     0 tf/tf2_misc_001.vpk
+     112199738    111 c638104b8f346d3ac05b05832d9a73c083522fc7     0 tf/tf2_misc_002.vpk
+     112029312    114 2ad2e4203ce73355881aac439682561bc161d9e1     0 tf/tf2_misc_003.vpk
+     111980012    113 675637b4a802c7ef53b74f3372dc7ca8f9d6e482     0 tf/tf2_misc_004.vpk
+     108980163    106 d7b0b4e576f2bc8098c2ca2f552b856fa79d8370     0 tf/tf2_misc_005.vpk
+     110267084    107 1a7e4831fb6d77b77c9b4bd2d491884056e5ea96     0 tf/tf2_misc_006.vpk
+     110140938    108 1454d193e6db81a09dc11523cb4a5c4c12962291     0 tf/tf2_misc_007.vpk
+     110165839    109 83be961feee0c12c04af1cdf00d45c8b3466a47f     0 tf/tf2_misc_008.vpk
+     110095044    109 d7dea028f06ca48b3f714c0bf97015a08bebd7a6     0 tf/tf2_misc_009.vpk
      107159931    103 493f01f2ba684981e69cef4ce10f818925d107be     0 tf/tf2_misc_010.vpk
-     107128559    103 9059c4c11ba2277f00296574dc681db53d731c9d     0 tf/tf2_misc_011.vpk
-     110393715    111 f909febd798f52a67c455ac1e21bc08e4994223e     0 tf/tf2_misc_012.vpk
-     106744183    110 f3907012084dedf0d34591ce364c97eede098a9a     0 tf/tf2_misc_013.vpk
-     106829958    108 b4fb993079f445fb0b8735156afc79e444613e1f     0 tf/tf2_misc_014.vpk
-     106753531    103 9867628e98169e90df463589d33a8c5ba1f468c0     0 tf/tf2_misc_015.vpk
-     107290060    103 5a369244683d8e3cc48eba45a40983dff0fbdede     0 tf/tf2_misc_016.vpk
-     106674072    106 3848b32697491507fb9e13c82a437d30b759a96d     0 tf/tf2_misc_017.vpk
-     106625699    104 23de5227a2e922960d66376dc4da1676ea9aa7a3     0 tf/tf2_misc_018.vpk
-     106591866    102 0411583fa911ae6a6ff84f6c1285591b6b2ed553     0 tf/tf2_misc_019.vpk
-     106911489    104 f487a6059d3a1a29aad771a56d8322dd141e1672     0 tf/tf2_misc_020.vpk
-     106271766    103 0c171f75d0d3b0701db1c4880be32d1c19c0c22c     0 tf/tf2_misc_021.vpk
-       4098173      4 ee7ae8d74303a4629ab7204071ed64bda0ac16fb     0 tf/tf2_misc_dir.vpk
-      47873247     52 72a52596061ccf2f0724453c298c4a7d0320af05     0 tf/tf2_sound_misc.vpk.sound.cache
+     109981518    107 544863a421e5439edb04b002b0ba40cba43726db     0 tf/tf2_misc_011.vpk
+     110073668    114 30c00078df56807e24fd022b74bab7f06525654d     0 tf/tf2_misc_012.vpk
+     110132749    115 9812b256b9f57a94b3dacf7f5691d24dd69ca7ce     0 tf/tf2_misc_013.vpk
+     109981010    115 ed0a2edd10a0782edb0ce032df9ddd7a086eeac7     0 tf/tf2_misc_014.vpk
+     110002560    108 ee7dcf92338ede9e56606392e6396bdda0ed54cc     0 tf/tf2_misc_015.vpk
+     109945993    109 633c0bd22ac55de3a1c898c521732aebf76836d9     0 tf/tf2_misc_016.vpk
+     109887639    109 0590b1454b22281e4eee6148dc392e2099efb8cf     0 tf/tf2_misc_017.vpk
+     109843027    109 a402b90025bbeceb139fbe13ae0f5e50959d79f5     0 tf/tf2_misc_018.vpk
+     108159383    107 c08b6be76c5f4862b75094f0cc80be5f7e2dfd9e     0 tf/tf2_misc_019.vpk
+     109299452    108 4ee7d98c4edac75c1f637364d0b61cdd98b09fb5     0 tf/tf2_misc_020.vpk
+     109277205    111 742fb2b806d757cdb341f392bc2c3f01f77cc5b2     0 tf/tf2_misc_021.vpk
+       4152920      4 3b143b0e61665174b0d72c95b0db5893c0408c38     0 tf/tf2_misc_dir.vpk
+      47929241     52 2566608953a0d6ac3b60f8cfaf81afb6f177b121     0 tf/tf2_sound_misc.vpk.sound.cache
      106136036    105 b62829c0a0aab66087fbee9a047800e996651645     0 tf/tf2_sound_misc_000.vpk
      111828380    108 93ae1db44e9e4bca921c51ef53e7fef65479398d     0 tf/tf2_sound_misc_001.vpk
      112366106    113 5ef69a8ef6b3ce121257283a2155bd6881cbaf77     0 tf/tf2_sound_misc_002.vpk
-     109408349    108 fd16d850d325bb62521c77c7c69b8b75b2b100d3     0 tf/tf2_sound_misc_003.vpk
+     109649099    108 f6645e07a77206b93467f2cd043cb95cbced5368     0 tf/tf2_sound_misc_003.vpk
      110417076    107 126fce891deb9ded084ab91ce8e0e690c0d1a826     0 tf/tf2_sound_misc_004.vpk
      108006342    104 88f89b6f79ba4c564f4c3b08655b7ba09976311b     0 tf/tf2_sound_misc_005.vpk
      113147373    109 da30598f9e949b2257ab45c66c046f1b9a4b560c     0 tf/tf2_sound_misc_006.vpk
@@ -1063,7 +1067,7 @@ Total bytes compressed : 16877618992
      120923409    124 2f00777945e0c1afe0401e597afcf9c8e616fb14     0 tf/tf2_sound_misc_009.vpk
      120683029    124 9b11cda1fab427dc8344afe6b930f95e6cb9c7c6     0 tf/tf2_sound_misc_010.vpk
      120635542    122 02ef684ecd196b4c49549016e69cbcb20857d236     0 tf/tf2_sound_misc_011.vpk
-        158146      1 452f84299dc4f325911cfcf8d6caef2f0fe18cf5     0 tf/tf2_sound_misc_dir.vpk
+        158552      1 f6753c9f0b8125244f8faf8570fc4a262bab4af5     0 tf/tf2_sound_misc_dir.vpk
        1698002      2 31e0a355fa2ecef3d5e661aea7a904920a84f5eb     0 tf/tf2_sound_vo_english.vpk.sound.cache
      191316071    184 782dedcb509298c254212b5f7cec17edf854248c     0 tf/tf2_sound_vo_english_000.vpk
      133556954    128 3d632393e9f7ddaefca2fe582acfb40cd11a112a     0 tf/tf2_sound_vo_english_001.vpk
@@ -1081,7 +1085,7 @@ Total bytes compressed : 16877618992
      119212751    121 2a1d69d8163177b366da974d0a92e2406cbc5a58     0 tf/tf2_textures_009.vpk
      133600184    130 df324e5f8162c9491c04a950c183537ada777a13     0 tf/tf2_textures_010.vpk
      147358200    141 e3b4c7e0ddc9f1c5eb6efdf810cb3a060e3a6b40     0 tf/tf2_textures_011.vpk
-     119405080    124 e9a729e13b07e1b8fbf88cc8558d2de5330ce305     0 tf/tf2_textures_012.vpk
+     120148856    125 6306dfbaca76372d51d44bb0ca527db577827b09     0 tf/tf2_textures_012.vpk
      127106772    131 e153764c4d37869c9d4857d03b17bf764b2cd68d     0 tf/tf2_textures_013.vpk
      122989900    125 b4011c9b84efcd6863d171938db884a6eb1d0603     0 tf/tf2_textures_014.vpk
      116763591    118 40b52aabb7c58502a6d6ef0e21c1d84bb9856303     0 tf/tf2_textures_015.vpk
@@ -1094,9 +1098,9 @@ Total bytes compressed : 16877618992
      117198096    122 346ed03477b8105154ca8869046bd924c527bfd7     0 tf/tf2_textures_022.vpk
      161826896    166 116401f2fabe98db2c5fe493685542cbaa3fb79c     0 tf/tf2_textures_023.vpk
      111689722    111 b11ac5226d443c23ff58c434ea6a1496281e0b37     0 tf/tf2_textures_024.vpk
-     135247860    137 2d2dbd4f67e4c204184be91df3a24e4af4f349bb     0 tf/tf2_textures_025.vpk
+     118923798    120 877860ecdd6d3e72b77fc92494be0ef1766512a5     0 tf/tf2_textures_025.vpk
      126623040    124 d0f5346069faf6779a51e0d3ba9be51f803607a4     0 tf/tf2_textures_026.vpk
-     116825266    118 938784e6dd17982001537bd1fdb0b968a4f3ae4b     0 tf/tf2_textures_027.vpk
+     138219764    140 510911b73db40cc765d4a119aca35353f9bfbad1     0 tf/tf2_textures_027.vpk
      146498280    147 dcb602ed241bc24d38d01ac0eb3c4a092d1182ae     0 tf/tf2_textures_028.vpk
      134353017    132 662bfe5576f866f01c2ff6a15bfa96749da51741     0 tf/tf2_textures_029.vpk
      122050376    123 86eafc4d1aaad80848ec72c2a74f29d5f4e97c68     0 tf/tf2_textures_030.vpk
@@ -1105,7 +1109,7 @@ Total bytes compressed : 16877618992
      117934150    121 f4bf57cd65521345eda78a0f60ca73a60ad81bea     0 tf/tf2_textures_033.vpk
      115515572    115 c66f8671b168e0c1040df5aabe289f20c4d0f5e4     0 tf/tf2_textures_034.vpk
      112677193    114 4e034dab31568694a536947cdf61a42f10e151f1     0 tf/tf2_textures_035.vpk
-     149426956    152 0bc5959844b7d179a423a4f78cefdbb8d84e4357     0 tf/tf2_textures_036.vpk
+     208101396    209 263dd1fa1ab37a94bfae0385517c2f2b757edab8     0 tf/tf2_textures_036.vpk
      117800868    123 475f482db79d00e3008590de7d36f4f3349856da     0 tf/tf2_textures_037.vpk
      125995732    125 1cbaab0c3db734e0ffaffafebf1e5bde79946e87     0 tf/tf2_textures_038.vpk
      122673408    124 523b1ca81a276ae560e6237d300a570faae7ba38     0 tf/tf2_textures_039.vpk
@@ -1126,24 +1130,24 @@ Total bytes compressed : 16877618992
      125659512    122 b76f9611a5d1f4f32c4f9db90f6fd57bbc94991a     0 tf/tf2_textures_054.vpk
      108465176    111 1d10d1fb381c21aa5904e4385390621c2ec615a2     0 tf/tf2_textures_055.vpk
      119248728    121 4d016b4b86fb959f3dcfb81ccd27b15a938fe768     0 tf/tf2_textures_056.vpk
-     123224110    125 5230006be364da8621963e7e316489d33e97b350     0 tf/tf2_textures_057.vpk
+     124622446    126 833311c08390108cc205c99e4ea5e1bdb9b0120a     0 tf/tf2_textures_057.vpk
      125324265    127 c6814572c448be397e886595ccb7ecb71f927783     0 tf/tf2_textures_058.vpk
      158557328    160 2a1f40a35170dffa54946e9ca25fc3b1e9ed6cfb     0 tf/tf2_textures_059.vpk
      111003784    113 e6ca78b7b61e3e0fb46e4933c0d3be01f30757e2     0 tf/tf2_textures_060.vpk
      138158320    138 5aa8b7bc940fd6dcedeb31b8e06740a6603ce18d     0 tf/tf2_textures_061.vpk
-     107613669    113 32512bfe5662bbee7c67e577e2c6a7254ebac070     0 tf/tf2_textures_062.vpk
+     110411777    116 58f836eb2cc6e51bb8a165f593e70a7b229ad6ac     0 tf/tf2_textures_062.vpk
      113968112    121 918dcc8c70bd27fb12458ebd84d0d5612e95cae9     0 tf/tf2_textures_063.vpk
-     118704704    133 e77bd06f31c50a8900d0bc14103400200664834c     0 tf/tf2_textures_064.vpk
+     120015564    135 88ffee367e6f1ab6dc96076ac4fa3935d06c109d     0 tf/tf2_textures_064.vpk
      117475237    115 d3d8bc279417e4737f24594a02a4bb3c2d55579f     0 tf/tf2_textures_065.vpk
      118682243    124 882c0d05874882ae63d3a5b7fd986cc24784859f     0 tf/tf2_textures_066.vpk
-     116937791    120 7d7dcd9db16f18e9e904d59324fbc9c62a5fb606     0 tf/tf2_textures_067.vpk
+     119550523    124 91975a3ce575135bedb557b480abab6de53bfa36     0 tf/tf2_textures_067.vpk
      140636344    141 3b5c7cc8ffba742d3b4e024535444392ea29b9b9     0 tf/tf2_textures_068.vpk
-     140174381    143 fdc19e9e95b397281572b0368535195eec802f2b     0 tf/tf2_textures_069.vpk
+     142796717    146 1ad3bacf6f62bd7cbdbeeeeb971b10883ab221ca     0 tf/tf2_textures_069.vpk
      137075936    139 7a7f267ca4cff44c5058564bf6b23bf3e6ea73eb     0 tf/tf2_textures_070.vpk
-     114445888    117 a39cdead7e4b8d6215e3bd66510fb8a2e467e9c5     0 tf/tf2_textures_071.vpk
-     153352136    152 5a5edae3af761439a8952adc42c5a5c21fb8167e     0 tf/tf2_textures_072.vpk
-     151684635    154 1b69d0334067f542cabfeae62a335fd69cf838f6     0 tf/tf2_textures_073.vpk
-     116556336    117 d9257df93a9126bd29a93c2a5c3fa8ac95c91abc     0 tf/tf2_textures_074.vpk
+     123002428    129 1af91925d099236c3d4024864d8bfd8f04035fa1     0 tf/tf2_textures_071.vpk
+     159147616    158 8ffc7772b3821e2abac028cc334d06d9ed4d5a83     0 tf/tf2_textures_072.vpk
+     121075272    124 674250b4e2785331929ce77a48ff279d0cc7c3d5     0 tf/tf2_textures_073.vpk
+     151684635    154 fc03fac1df19951080fe254d46dc605a9e721cb2     0 tf/tf2_textures_074.vpk
      119539185    117 f3ff279a7cbca0f651707a9f8fa96fd37a394929     0 tf/tf2_textures_075.vpk
      110235107    108 c17401cb5e83f2718ee81a3451471e12a522c261     0 tf/tf2_textures_076.vpk
      122779505    125 c589363971b414dc4b809466fdb87e66f38e754c     0 tf/tf2_textures_077.vpk
@@ -1153,31 +1157,31 @@ Total bytes compressed : 16877618992
      106425252    105 7c9b7f3f0f3725ce79c8c56c3a3d9b55dd47b418     0 tf/tf2_textures_081.vpk
      115446800    114 b7f8a10aff963ae6f011502e0af0dce27dade27b     0 tf/tf2_textures_082.vpk
      128250544    128 3b2557702ced64efe08fa8e70b4e825f91ec71d2     0 tf/tf2_textures_083.vpk
-     119392908    125 bd9bc1b21d30a8a99cd72e12fbcdec716ca1aa99     0 tf/tf2_textures_084.vpk
+     124541914    126 47d46a3e5b0c13a38d2eee3506f18afaa2f263fe     0 tf/tf2_textures_084.vpk
      134233852    135 8dd0929663e99f3405ecf1418175e5825b73379e     0 tf/tf2_textures_085.vpk
      127478448    128 48c01d568f4be3d1380f0c87d6d707ec6220670e     0 tf/tf2_textures_086.vpk
      118535304    115 215c666fd9fe30f12ab80eb5b44099660686dc88     0 tf/tf2_textures_087.vpk
      109338368    111 f82768f1ea6a638edf8712c27a701cf15d61e7d5     0 tf/tf2_textures_088.vpk
-     124192154    125 67daef8ea05736ad74d3a1196ca36937f7fcc736     0 tf/tf2_textures_089.vpk
+     119449100    131 99bc2ed6f23c14569c73810bad72739e29a6e731     0 tf/tf2_textures_089.vpk
      128384452    129 7b2492d4b43beb43878bef04cebc3d5a55dd230a     0 tf/tf2_textures_090.vpk
      112191996    112 177ce019e86bcd8af1d0737e3cf97c7182ff88dd     0 tf/tf2_textures_091.vpk
      138722813    139 7a0b94707e84a159f71f9f3c4cdcd9722fc1a928     0 tf/tf2_textures_092.vpk
      113677932    119 d48231ff4181c583e64607fd4b30040815de562b     0 tf/tf2_textures_093.vpk
-     117655972    129 f7ca03b79859e9ab740dadd5de7cbe5bb3728f1b     0 tf/tf2_textures_094.vpk
-     117984108    125 f2de285f83d12841abca2efd76215eebc31dee51     0 tf/tf2_textures_095.vpk
-     117071752    128 b6638c0b4f7041ec149f2bff7e33660f51d87717     0 tf/tf2_textures_096.vpk
+     119799340    127 d69e3300a3c645d00b53ed65dad347c25b5a5eac     0 tf/tf2_textures_094.vpk
+     118931192    130 a398e47e1b4293d355b45860bbfb7d7e4581673c     0 tf/tf2_textures_095.vpk
+     117875872    129 0018ccc01b7b4bccac41cbcde34ce03fbd87f002     0 tf/tf2_textures_096.vpk
      114589816    114 b03337715adf00338f7abdb8df21dda15ad78251     0 tf/tf2_textures_097.vpk
      114648320    119 6926348d1aa779dbe90cf13c97d79c2822c4c393     0 tf/tf2_textures_098.vpk
      114450889    120 4a62a7c58b6ad5859ad2109e7de8366197123630     0 tf/tf2_textures_099.vpk
-     114223112    126 dff2949846568cc1dfe2ff2ea7884a137028887f     0 tf/tf2_textures_100.vpk
+     116906096    118 bd78fb43f3bca331663eea3c0dd49cff572e9ec6     0 tf/tf2_textures_100.vpk
      160987548    165 e114ec0acabbe4933784f0ab808c501e70a77aa2     0 tf/tf2_textures_101.vpk
      124459412    124 12b7e9e2c2619c8092c058ff801ad8decf0286bd     0 tf/tf2_textures_102.vpk
-     137203584    137 125c22b355469e5884ac7438518181feae35f726     0 tf/tf2_textures_103.vpk
+     142773076    147 66fef094dcc67164416b6fc71b196413ebec5e44     0 tf/tf2_textures_103.vpk
      140558640    142 4ed16e48b10ecfe352a1823bb18f0cb891668a19     0 tf/tf2_textures_104.vpk
-     142815892    147 b32cb1997623722529f14e05240de7f2d6023f44     0 tf/tf2_textures_105.vpk
+     141748944    142 dd0a24c4043823c0b95a107d2b93ce7a3f6452e8     0 tf/tf2_textures_105.vpk
      121694056    118 bf6f96efbc82b487920a8313d83fea90c41a0a8d     0 tf/tf2_textures_106.vpk
      143587812    143 635ea745d186b5f50cbf245b71a34c0cf7936dea     0 tf/tf2_textures_107.vpk
-       1977299      2 f88f85214a43b89c9222689fbe605296473d79f3     0 tf/tf2_textures_dir.vpk
+       2005875      2 9244dc7080096ab28b8339d06e4d8ad76be90a36     0 tf/tf2_textures_dir.vpk
              0      0 0000000000000000000000000000000000000000    40 tf/workshop
              0      0 0000000000000000000000000000000000000000    40 tf/workshop/content
              0      0 0000000000000000000000000000000000000000    40 tf/workshop/content/models
