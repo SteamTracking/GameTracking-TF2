@@ -1,10 +1,10 @@
 Content Manifest for Depot 441 
 
-Manifest ID / date     : 3933192560618313800 / 12/09/2026 00:25:46 
+Manifest ID / date     : 5971722484467163253 / 12/09/2026 22:08:39 
 Total number of files  : 1202 
-Total number of chunks : 32064 
-Total bytes on disk    : 31991167823 
-Total bytes compressed : 17152404048 
+Total number of chunks : 32042 
+Total bytes on disk    : 31990985750 
+Total bytes compressed : 17152447744 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -939,26 +939,26 @@ Total bytes compressed : 17152404048
          73900      1 5e161a1b33ef39019f6a56cf766ed606a0d6e2a2     0 tf/resource/tf2secondary.ttf
          44180      1 fd41395ea204fe38d9fe5edb3dbc9e0aff902006     0 tf/resource/tfd.ttf
           8420      1 1c27e315977f323fe53bf409838d8cd361088157     0 tf/resource/tflogo.ttf
-       3365570      5 de522d977e8473c872311d85ff6e4535993f3cbb     0 tf/resource/tf_brazilian.txt
-       3421350      6 24d38d8a9177a12492a0db62b78cc1f6d140cdea     0 tf/resource/tf_bulgarian.txt
-       3125284      4 bfead937757fc5a6720fa2766c7b3b16c12989ad     0 tf/resource/tf_czech.txt
-       3203738      5 ad5bf3c2e84983f4f7124573e9e11a271858c31a     0 tf/resource/tf_danish.txt
-       3321958      4 17122392c81a33b09d37d67ca1ff2b3e7d9106dd     0 tf/resource/tf_dutch.txt
+       3357518      4 2b860918c54d80a264ec84d2fb6557fac4575251     0 tf/resource/tf_brazilian.txt
+       3413318      4 b539ca28f56aa919984d15fc67dee8963ed2531b     0 tf/resource/tf_bulgarian.txt
+       3117962      3 2d71418b8e4defa3d6e4dcf754f756eac8466c04     0 tf/resource/tf_czech.txt
+       3196356      4 7571fe399063435908497cf7a9221b4b995ce4f0     0 tf/resource/tf_danish.txt
+       3322928      4 a1b4d8c8f86da8a5e0323699f3f12d40e2cd0efd     0 tf/resource/tf_dutch.txt
        3163700      4 808ae23da6b01c5e18bd3e73c5ce5e9122d741a8     0 tf/resource/tf_english.txt
-       3179996      5 260263932141fe2657609811cb318825bd4f59d5     0 tf/resource/tf_finnish.txt
-       3456200      5 a6fcedd518ad7972498c5db683c39ac498c2df24     0 tf/resource/tf_french.txt
-       3446692      5 0b622bf2a4cdaa4480065faadb80c64e1a268d46     0 tf/resource/tf_german.txt
-       3374634      5 7e56bdd3f6abf1ca28b3545f201929bb704c3c04     0 tf/resource/tf_greek.txt
-       3229202      4 f0b9071cfcc6c2fac3a72b585842aceb73251b94     0 tf/resource/tf_hungarian.txt
-       3463228      5 743476f128432e8826bfe58383d1361bff14d360     0 tf/resource/tf_italian.txt
-       2445276      3 f497c3b4b86a8d6af6c13d29f32d36b4e6d601c7     0 tf/resource/tf_japanese.txt
-       2444928      4 557c7532e9dfef7fe6a3b10e52d3a04fc4b8b378     0 tf/resource/tf_korean.txt
-       2444928      4 557c7532e9dfef7fe6a3b10e52d3a04fc4b8b378     0 tf/resource/tf_koreana.txt
-       3407392      5 918cddc132800710e5a7768070769188a8687e40     0 tf/resource/tf_latam.txt
-       3186508      5 93e75b0bef3803fa2986c81d2d9f7eb1527d7a11     0 tf/resource/tf_norwegian.txt
+       3172884      4 6370d6c90cf0e212ec4f15f9cd84e4d4543296be     0 tf/resource/tf_finnish.txt
+       3448160      4 15dd4c83605c18c1e40abf44b42b4212793333b2     0 tf/resource/tf_french.txt
+       3438402      4 c0121b1ed54f9eec9f23d224fa8e84f574147254     0 tf/resource/tf_german.txt
+       3366472      4 fd1a004172139eb0f54b28fb8f5a436ee35ed3f3     0 tf/resource/tf_greek.txt
+       3221642      4 a63dba3250cfd55f086fa8d58a36ccfc9e2a10da     0 tf/resource/tf_hungarian.txt
+       3455430      4 eeabd206fa53c754106a9942676f61f262dd9355     0 tf/resource/tf_italian.txt
+       2439012      3 85b02f646a68c4222232c882d150cf2f10e51dff     0 tf/resource/tf_japanese.txt
+       2438496      3 c1924540c8d99461f919190e0b10a1f63c80e30f     0 tf/resource/tf_korean.txt
+       2438496      3 c1924540c8d99461f919190e0b10a1f63c80e30f     0 tf/resource/tf_koreana.txt
+       3399300      4 7c3d36ef8c7c07f7175014e8750b71f841042f4a     0 tf/resource/tf_latam.txt
+       3178762      4 c4a82e4e162cdebe90b5a1735e0f7aa14a46d864     0 tf/resource/tf_norwegian.txt
        2097132      2 a63e1d0dd1c4985d845859dcf19e4c598277a868     0 tf/resource/tf_pirate.txt
-       3284458      5 33a7d635b662ebc7ce42dc197d233930752dad3e     0 tf/resource/tf_polish.txt
-       3454384      5 0572f84583342f13ea4d9ac7ade598fec4f5725d     0 tf/resource/tf_portuguese.txt
+       3276998      4 4456289f5baf55bbed3edae3b98d33aca40e0d44     0 tf/resource/tf_polish.txt
+       3455680      4 b1dd21a1ae9b19997c0cfcc9a1b7b57130810302     0 tf/resource/tf_portuguese.txt
         149414      1 ff91c281c9e11a9367e63f74bff7f807caa3bb62     0 tf/resource/tf_proto_obj_defs_brazilian.txt
         151336      1 ba878772f26a5bc1b610363c02a3579641bb560e     0 tf/resource/tf_proto_obj_defs_bulgarian.txt
         148934      1 3605d4c242a8b7cfd3d32268aa38ba35a2d37475     0 tf/resource/tf_proto_obj_defs_czech.txt
@@ -970,7 +970,7 @@ Total bytes compressed : 17152404048
         154530      1 dff32102ef3d1cb8bd839a1a7c22e63b2e88b5b8     0 tf/resource/tf_proto_obj_defs_german.txt
         151700      1 e6c92dd27ff8dfd960eb0ee762da2d45d9f3cf94     0 tf/resource/tf_proto_obj_defs_greek.txt
         148748      1 9663464aaccdf21d69bfdb86ec3253e89cc836de     0 tf/resource/tf_proto_obj_defs_hungarian.txt
-        154204      1 98c7f938f80d082ac01f1514929c49122f5d9ded     0 tf/resource/tf_proto_obj_defs_italian.txt
+        154204      1 c33fdc26eeef42e316b9bee0d440069b20a4a472     0 tf/resource/tf_proto_obj_defs_italian.txt
         122036      1 faf929a1ac596cf1746bfa9ded1c99ab14e45f4c     0 tf/resource/tf_proto_obj_defs_korean.txt
         122036      1 faf929a1ac596cf1746bfa9ded1c99ab14e45f4c     0 tf/resource/tf_proto_obj_defs_koreana.txt
         152210      1 53732b0d2000204e109dacb86b2146120d91f33d     0 tf/resource/tf_proto_obj_defs_latam.txt
@@ -997,7 +997,7 @@ Total bytes compressed : 17152404048
          95440      1 cc6d98f214544b1b06feaea73c62dc82b36b6121     0 tf/resource/tf_quests_german.txt
          92708      1 2503fa78092e3fe470a94abbb5c6ac79cb04af20     0 tf/resource/tf_quests_greek.txt
          90700      1 290b7ca191ae74432205171422b2095b9a8fd183     0 tf/resource/tf_quests_hungarian.txt
-         95952      1 b6915175c44ee6f45e3315a2bdcc8ba9fa5f2f58     0 tf/resource/tf_quests_italian.txt
+         95952      1 f41d79afacf12ecbe5bb756ad8fb8a835cfbae07     0 tf/resource/tf_quests_italian.txt
          64102      1 f892bff98b8d3a34f32289c9b7667169f0535711     0 tf/resource/tf_quests_japanese.txt
          67326      1 7cebcde54586d24179735a88abf247c190795150     0 tf/resource/tf_quests_korean.txt
          67326      1 7cebcde54586d24179735a88abf247c190795150     0 tf/resource/tf_quests_koreana.txt
@@ -1014,30 +1014,30 @@ Total bytes compressed : 17152404048
          87932      1 7b975d754532db3d85bc7e6ca0e43f5ac081c33c     0 tf/resource/tf_quests_thai.txt
          89866      1 b9110cc47a0f791a7b74d0e883ed3236372d358d     0 tf/resource/tf_quests_turkish.txt
          87608      1 4112531740b86d36993a286a74eebe4aaa3d5448     0 tf/resource/tf_quests_ukrainian.txt
-       3348130      4 46222e0d6352be8db4a84c71d03cb5897f69a9fa     0 tf/resource/tf_romanian.txt
-       3216166      5 9561372040f0a02f95f19dfee1677a660117f063     0 tf/resource/tf_russian.txt
-       2120336      4 a45b4884a9ca7792aac443dfdae177e5a0e1f1f3     0 tf/resource/tf_schinese.txt
-       3395774      5 f834ae17742e0064c22c0ab63ef67a10f01c8f3b     0 tf/resource/tf_spanish.txt
-       3175138      5 73084d59b1404207a02589f47448527528ae59f3     0 tf/resource/tf_swedish.txt
-       2160786      4 572c22b342a9db9617b4b3a45ff45dd7c6bb70b2     0 tf/resource/tf_tchinese.txt
-       3009574      3 101b2d4afc0e44e49c7ed76db3b298f36ff41b73     0 tf/resource/tf_thai.txt
-       2978242      4 752b71753b954fe1ca5a77ad6646c3d6e8c294fe     0 tf/resource/tf_turkish.txt
-       3242120      5 4d7dd187853b973a2ca09491520027c32d1b39e4     0 tf/resource/tf_ukrainian.txt
+       3340652      4 493d3803bbe8b00476cdf7a7d62bd59847b98668     0 tf/resource/tf_romanian.txt
+       3208580      4 d06456fa1a20189b521f6cb5c7e2f7497542256d     0 tf/resource/tf_russian.txt
+       2114536      3 76420e0c5eadb7147a6094dae5ce672bf323ad59     0 tf/resource/tf_schinese.txt
+       3387462      4 d89bc94e71863f919d9861e69091ff49cef80dc6     0 tf/resource/tf_spanish.txt
+       3167726      4 b67174bcd520c1b07a318bdb0574efcb23f21562     0 tf/resource/tf_swedish.txt
+       2154886      3 2159d99ef09d6d8ae8270eae6e2a131ee73e6b4f     0 tf/resource/tf_tchinese.txt
+       3002684      3 59103ce431fee5594cb332be5194c698650785b2     0 tf/resource/tf_thai.txt
+       2970940      3 705d87acbbe68038cf1cbc54f690832b3a74cb37     0 tf/resource/tf_turkish.txt
+       3234650      4 81c4cc9a2da6dd2744fac5c26fc281d553e76359     0 tf/resource/tf_ukrainian.txt
              0      0 0000000000000000000000000000000000000000    40 tf/scripts
              0      0 0000000000000000000000000000000000000000    40 tf/scripts/items
-       8399706      9 a772997339f2026041026692dd9bfa32b15293fd     0 tf/scripts/items/items_game.txt
-           128      1 caaf42aeccf3c4ef3a208acd612e0c291194c0b8     0 tf/scripts/items/items_game.txt.sig
+       8399782      9 ab28069b60b048e5b799e14253862282b6089c08     0 tf/scripts/items/items_game.txt
+           128      1 81f22346ede3e31b4cf6ad9873196d8f161dc44b     0 tf/scripts/items/items_game.txt.sig
              0      0 0000000000000000000000000000000000000000    40 tf/scripts/protodefs
        9830030     12 c1e6da656014c8f812bbaeed03d23390ba617388     0 tf/scripts/protodefs/proto_defs.vpd
            128      1 b2d13012fa04f38a1e1b98cdb1a9be81a9c59ccd     0 tf/scripts/protodefs/proto_defs.vpd.sig
-           118      1 543d29695b7114bf5f91e84d8f8905156ef89bcf     0 tf/steam.inf
-     107013735    118 bd88814966f4845d43101b924274fc70794cf733     0 tf/tf2_misc_000.vpk
+           118      1 7216efbd00cf7ddd5ad2169e6a3249bfb31f343b     0 tf/steam.inf
+     107013735    118 64767b050a21e4b22c3f8518e865c65055cbed77     0 tf/tf2_misc_000.vpk
      107199924    115 f52920e55e47e4306f7cb16d6e695f5b53136569     0 tf/tf2_misc_001.vpk
      112199738    111 c638104b8f346d3ac05b05832d9a73c083522fc7     0 tf/tf2_misc_002.vpk
      112029312    114 2ad2e4203ce73355881aac439682561bc161d9e1     0 tf/tf2_misc_003.vpk
      111980012    113 675637b4a802c7ef53b74f3372dc7ca8f9d6e482     0 tf/tf2_misc_004.vpk
      108980163    106 d7b0b4e576f2bc8098c2ca2f552b856fa79d8370     0 tf/tf2_misc_005.vpk
-     110267084    107 1a7e4831fb6d77b77c9b4bd2d491884056e5ea96     0 tf/tf2_misc_006.vpk
+     110265704    107 98a6f8b6411c2c840d821f4844f8a84ee8badf1b     0 tf/tf2_misc_006.vpk
      110140938    108 1454d193e6db81a09dc11523cb4a5c4c12962291     0 tf/tf2_misc_007.vpk
      110165839    109 83be961feee0c12c04af1cdf00d45c8b3466a47f     0 tf/tf2_misc_008.vpk
      110095044    109 d7dea028f06ca48b3f714c0bf97015a08bebd7a6     0 tf/tf2_misc_009.vpk
@@ -1048,12 +1048,12 @@ Total bytes compressed : 17152404048
      109981010    115 ed0a2edd10a0782edb0ce032df9ddd7a086eeac7     0 tf/tf2_misc_014.vpk
      110002560    108 ee7dcf92338ede9e56606392e6396bdda0ed54cc     0 tf/tf2_misc_015.vpk
      109945993    109 633c0bd22ac55de3a1c898c521732aebf76836d9     0 tf/tf2_misc_016.vpk
-     109887639    109 0590b1454b22281e4eee6148dc392e2099efb8cf     0 tf/tf2_misc_017.vpk
+     109888877    109 07a3620fa6f3d3aa514e97119a713b94d2fa6868     0 tf/tf2_misc_017.vpk
      109843027    109 a402b90025bbeceb139fbe13ae0f5e50959d79f5     0 tf/tf2_misc_018.vpk
      108159383    107 c08b6be76c5f4862b75094f0cc80be5f7e2dfd9e     0 tf/tf2_misc_019.vpk
      109299452    108 4ee7d98c4edac75c1f637364d0b61cdd98b09fb5     0 tf/tf2_misc_020.vpk
      109277205    111 742fb2b806d757cdb341f392bc2c3f01f77cc5b2     0 tf/tf2_misc_021.vpk
-       4152920      4 3b143b0e61665174b0d72c95b0db5893c0408c38     0 tf/tf2_misc_dir.vpk
+       4152973      4 22c12d08c69d57bfc08f5d8f82f768e1a75f500c     0 tf/tf2_misc_dir.vpk
       47929241     52 2566608953a0d6ac3b60f8cfaf81afb6f177b121     0 tf/tf2_sound_misc.vpk.sound.cache
      106136036    105 b62829c0a0aab66087fbee9a047800e996651645     0 tf/tf2_sound_misc_000.vpk
      111828380    108 93ae1db44e9e4bca921c51ef53e7fef65479398d     0 tf/tf2_sound_misc_001.vpk
@@ -1109,7 +1109,7 @@ Total bytes compressed : 17152404048
      117934150    121 f4bf57cd65521345eda78a0f60ca73a60ad81bea     0 tf/tf2_textures_033.vpk
      115515572    115 c66f8671b168e0c1040df5aabe289f20c4d0f5e4     0 tf/tf2_textures_034.vpk
      112677193    114 4e034dab31568694a536947cdf61a42f10e151f1     0 tf/tf2_textures_035.vpk
-     208101396    209 263dd1fa1ab37a94bfae0385517c2f2b757edab8     0 tf/tf2_textures_036.vpk
+     208101396    209 7f4db7f42567f88740f13e096d3af0da7b6cc85d     0 tf/tf2_textures_036.vpk
      117800868    123 475f482db79d00e3008590de7d36f4f3349856da     0 tf/tf2_textures_037.vpk
      125995732    125 1cbaab0c3db734e0ffaffafebf1e5bde79946e87     0 tf/tf2_textures_038.vpk
      122673408    124 523b1ca81a276ae560e6237d300a570faae7ba38     0 tf/tf2_textures_039.vpk
@@ -1181,7 +1181,7 @@ Total bytes compressed : 17152404048
      141748944    142 dd0a24c4043823c0b95a107d2b93ce7a3f6452e8     0 tf/tf2_textures_105.vpk
      121694056    118 bf6f96efbc82b487920a8313d83fea90c41a0a8d     0 tf/tf2_textures_106.vpk
      143587812    143 635ea745d186b5f50cbf245b71a34c0cf7936dea     0 tf/tf2_textures_107.vpk
-       2005875      2 9244dc7080096ab28b8339d06e4d8ad76be90a36     0 tf/tf2_textures_dir.vpk
+       2005875      2 ef0acd48441cc40e3a7c3496cc7cf898fbde71a0     0 tf/tf2_textures_dir.vpk
              0      0 0000000000000000000000000000000000000000    40 tf/workshop
              0      0 0000000000000000000000000000000000000000    40 tf/workshop/content
              0      0 0000000000000000000000000000000000000000    40 tf/workshop/content/models

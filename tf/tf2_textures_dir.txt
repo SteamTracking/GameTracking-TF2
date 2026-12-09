@@ -18682,13 +18682,13 @@ materials/models/workshop/player/items/demo/dec25_festive_fleece_style1/dec25_fe
 materials/models/workshop/player/items/demo/dec25_festive_fleece_style2/dec25_festive_fleece_style2_blue_color.vtf CRC:00bf92fe7c size:349784
 materials/models/workshop/player/items/demo/dec25_festive_fleece_style2/dec25_festive_fleece_style2_color.vtf CRC:0046d15a15 size:349784
 materials/models/workshop/player/items/demo/dec25_festive_fleece_style2/dec25_festive_fleece_style2_normal.vtf CRC:00922435d8 size:349784
-materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_1_color.vtf CRC:00fa783188 size:175008
+materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_1_color.vtf CRC:00e1dd0807 size:175008
 materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_1_normal.vtf CRC:000f9ef3c9 size:349784
 materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_1_phongexponent.vtf CRC:0029dea3c3 size:87640
 materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_color.vtf CRC:00f44977e9 size:349784
 materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_normal.vtf CRC:00238f3745 size:349784
 materials/models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath_phongexponent.vtf CRC:001d72e9f2 size:87640
-materials/models/workshop/player/items/demo/dec26_knights_oath_style2/dec26_knights_oath_style2_1_color.vtf CRC:005b860d09 size:175008
+materials/models/workshop/player/items/demo/dec26_knights_oath_style2/dec26_knights_oath_style2_1_color.vtf CRC:008247ffb8 size:175008
 materials/models/workshop/player/items/demo/dec26_knights_oath_style2/dec26_knights_oath_style2_1_normal.vtf CRC:00b3cacefe size:349784
 materials/models/workshop/player/items/demo/dec26_knights_oath_style2/dec26_knights_oath_style2_1_phongexponent.vtf CRC:00cefab452 size:87640
 materials/models/workshop/player/items/demo/dec26_knights_oath_style2/dec26_knights_oath_style2_color.vtf CRC:004927d50c size:349784

@@ -120782,13 +120782,6 @@
 			"item_description"		"#TF_dec26_boston_blitz_Desc"
 			"item_type_name"		"#TF_Wearable_Shoes"
 			"equip_region"		"feet"
-			"visuals"
-			{
-				"player_bodygroups"
-				{
-					"shoes_socks"		"1"
-				}
-			}
 			"image_inventory"		"backpack/workshop/player/items/scout/dec26_boston_blitz/dec26_boston_blitz"
 			"capabilities"
 			{
@@ -120810,6 +120803,10 @@
 						"skin_red"		"0"
 						"skin_blu"		"1"
 						"name"		"#TF_dec26_boston_blitz_style1"
+						"additional_hidden_bodygroups"
+						{
+							"shoes_socks"		"1"
+						}
 					}
 					"1"
 					{
@@ -120824,6 +120821,10 @@
 						"skin_red"		"0"
 						"skin_blu"		"1"
 						"name"		"#TF_dec26_boston_blitz_style3"
+						"additional_hidden_bodygroups"
+						{
+							"shoes_socks"		"1"
+						}
 					}
 				}
 			}

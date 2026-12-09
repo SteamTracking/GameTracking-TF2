@@ -1,10 +1,10 @@
 Content Manifest for Depot 232251 
 
-Manifest ID / date     : 4186865170767675415 / 12/09/2026 00:26:29 
+Manifest ID / date     : 2146350162075238269 / 12/09/2026 22:09:26 
 Total number of files  : 302 
 Total number of chunks : 759 
 Total bytes on disk    : 607446461 
-Total bytes compressed : 416899664 
+Total bytes compressed : 416900048 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -277,10 +277,10 @@ Total bytes compressed : 416899664
              0      0 0000000000000000000000000000000000000000    40 tf
         165016      1 6858053a090b2eb997f7be7e46ebbe22c045a04f     0 tf.exe
              0      0 0000000000000000000000000000000000000000    40 tf/bin
-      14455448     14 7ad55739ec430d2b26ae028764b6171989835f17     0 tf/bin/client.dll
+      14455448     14 49b86abd3a62c8ff0af3d2ea1d33c3b605b676e5     0 tf/bin/client.dll
       11518616     11 ab2ddde234b21115c9b524e0c0a525d2c1c26b95     0 tf/bin/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/bin/x64
-      18683032     18 18ee8431c15235a4199e903e7b2f92044d01bf68     0 tf/bin/x64/client.dll
+      18683032     18 2c46da156ba7205851285112318b7b1e8cc0770c     0 tf/bin/x64/client.dll
       15273112     15 aa8f2efb38bd1afeb040b542db6e333c6cfaf0b5     0 tf/bin/x64/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
