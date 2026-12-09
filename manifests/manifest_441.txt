@@ -1,10 +1,10 @@
 Content Manifest for Depot 441 
 
-Manifest ID / date     : 9145395415610957015 / 12/08/2026 19:31:18 
+Manifest ID / date     : 3933192560618313800 / 12/09/2026 00:25:46 
 Total number of files  : 1202 
 Total number of chunks : 32064 
-Total bytes on disk    : 31991168059 
-Total bytes compressed : 17152404032 
+Total bytes on disk    : 31991167823 
+Total bytes compressed : 17152404048 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -944,7 +944,7 @@ Total bytes compressed : 17152404032
        3125284      4 bfead937757fc5a6720fa2766c7b3b16c12989ad     0 tf/resource/tf_czech.txt
        3203738      5 ad5bf3c2e84983f4f7124573e9e11a271858c31a     0 tf/resource/tf_danish.txt
        3321958      4 17122392c81a33b09d37d67ca1ff2b3e7d9106dd     0 tf/resource/tf_dutch.txt
-       3163936      4 6dabee4f86c63fe0f9c349446ec2ea89f7495a73     0 tf/resource/tf_english.txt
+       3163700      4 808ae23da6b01c5e18bd3e73c5ce5e9122d741a8     0 tf/resource/tf_english.txt
        3179996      5 260263932141fe2657609811cb318825bd4f59d5     0 tf/resource/tf_finnish.txt
        3456200      5 a6fcedd518ad7972498c5db683c39ac498c2df24     0 tf/resource/tf_french.txt
        3446692      5 0b622bf2a4cdaa4480065faadb80c64e1a268d46     0 tf/resource/tf_german.txt
@@ -1030,7 +1030,7 @@ Total bytes compressed : 17152404032
              0      0 0000000000000000000000000000000000000000    40 tf/scripts/protodefs
        9830030     12 c1e6da656014c8f812bbaeed03d23390ba617388     0 tf/scripts/protodefs/proto_defs.vpd
            128      1 b2d13012fa04f38a1e1b98cdb1a9be81a9c59ccd     0 tf/scripts/protodefs/proto_defs.vpd.sig
-           118      1 c47fea8314e4a9c1469d88ac5c7198ee7b0c07e3     0 tf/steam.inf
+           118      1 543d29695b7114bf5f91e84d8f8905156ef89bcf     0 tf/steam.inf
      107013735    118 bd88814966f4845d43101b924274fc70794cf733     0 tf/tf2_misc_000.vpk
      107199924    115 f52920e55e47e4306f7cb16d6e695f5b53136569     0 tf/tf2_misc_001.vpk
      112199738    111 c638104b8f346d3ac05b05832d9a73c083522fc7     0 tf/tf2_misc_002.vpk
