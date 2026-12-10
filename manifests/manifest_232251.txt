@@ -1,10 +1,10 @@
 Content Manifest for Depot 232251 
 
-Manifest ID / date     : 2146350162075238269 / 12/09/2026 22:09:26 
+Manifest ID / date     : 4018788471619184389 / 12/10/2026 22:14:06 
 Total number of files  : 302 
 Total number of chunks : 759 
-Total bytes on disk    : 607446461 
-Total bytes compressed : 416900048 
+Total bytes on disk    : 607447485 
+Total bytes compressed : 416900064 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -277,11 +277,11 @@ Total bytes compressed : 416900048
              0      0 0000000000000000000000000000000000000000    40 tf
         165016      1 6858053a090b2eb997f7be7e46ebbe22c045a04f     0 tf.exe
              0      0 0000000000000000000000000000000000000000    40 tf/bin
-      14455448     14 49b86abd3a62c8ff0af3d2ea1d33c3b605b676e5     0 tf/bin/client.dll
-      11518616     11 ab2ddde234b21115c9b524e0c0a525d2c1c26b95     0 tf/bin/server.dll
+      14455960     14 a86a3d9fe305d29f85e763ddc58f355fc0d92e4b     0 tf/bin/client.dll
+      11518616     11 3cbea263af158a3dcc48708af858f0ddb9bbb251     0 tf/bin/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/bin/x64
-      18683032     18 2c46da156ba7205851285112318b7b1e8cc0770c     0 tf/bin/x64/client.dll
-      15273112     15 aa8f2efb38bd1afeb040b542db6e333c6cfaf0b5     0 tf/bin/x64/server.dll
+      18683544     18 1d1c0e2ff5414ffa86b33a32d6874bee07b5dfb4     0 tf/bin/x64/client.dll
+      15273112     15 2449f1b07fef55ef0cce3bdc5f5672c263c25721     0 tf/bin/x64/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
        5687549      6 ba3df06b936cc8d3eabea3a385c3c7990975c106     0 tf/media/cp_badlands.webm

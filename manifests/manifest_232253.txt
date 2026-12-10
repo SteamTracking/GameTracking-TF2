@@ -1,10 +1,10 @@
 Content Manifest for Depot 232253 
 
-Manifest ID / date     : 1191866273228478051 / 12/09/2026 22:09:41 
+Manifest ID / date     : 4957575921689056916 / 12/10/2026 22:14:22 
 Total number of files  : 105 
 Total number of chunks : 486 
 Total bytes on disk    : 469983575 
-Total bytes compressed : 338675712 
+Total bytes compressed : 338674160 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -83,8 +83,8 @@ Total bytes compressed : 338675712
        1323798      2 dcb306efc9faf450af6604a844b3d7460daf9ae5     0 hl2/media/valve.webm
              0      0 0000000000000000000000000000000000000000    40 tf
           3056      1 21e06ca61ba7babef6a4b6bc37826626043fe713    20 tf.sh
-      49351544     48 7157f96cbbbe70fcf347fb0badadd861f1b99b48     0 tf/bin/linux64/client.so
-      30547456     30 362417b7a90fceced51c2840907be0767be870a0     0 tf/bin/linux64/server.so
+      49351544     48 66f659b62ffda6efd092aa05d9e67d597adefb67     0 tf/bin/linux64/client.so
+      30547456     30 4685c32ab8ddae379e1baa52fd19989119c7e5bb     0 tf/bin/linux64/server.so
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
        5687549      6 ba3df06b936cc8d3eabea3a385c3c7990975c106     0 tf/media/cp_badlands.webm
