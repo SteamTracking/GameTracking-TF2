@@ -2256,6 +2256,8 @@ springDampingCompression
 springconstant
 springdamping
 springdampingcompression
+sqrtf
+sqrtf@GLIBC_2.2.5
 stabilizerConstant
 stabilizerconstant
 startPosition
@@ -2454,6 +2456,8 @@ vfprintf@GLIBC_2.2.5
 virtual thunk to 
 void
 volume
+vphysics: Corrupt collision data\n
+vphysics: Corrupt compact surface\n
 vphysics: Invalid collide map\n
 vphysics:motion
 vphysics:shadow

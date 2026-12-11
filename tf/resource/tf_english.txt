@@ -20709,6 +20709,12 @@ D-pad to move, triggers=faster, A button for next line."
 "TF_dec26_butcher"						"Butcher" // ADD THE
 "TF_dec26_butcher_style1"					"Maniac"
 "TF_dec26_butcher_style2"					"Quack"
+"TF_dec26_MvM_Coastrock"				"MvM Coastrock"
+"TF_dec26_MvM_Sequoia"					"MvM Sequoia"
+"TF_dec26_MvM_SequoiaTrees"				"MvM Sequoia Trees"
+"TF_dec26_MvM_MapleTrees"				"MvM Maple Trees"
+"TF_dec26_MvM_CombatTank"				"MvM Combat Tank"
+"TF_dec26_MvM_MoreTanks"				"MvM More Tanks"
 
 "TF_style_bullets"						"Bullets"
 "TF_style_nobullets"					"No Bullets"

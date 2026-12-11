@@ -5460,6 +5460,9 @@ Lost connection
 Lost connection to server.
 Lowend optimization: if nonzero, spatialize only a fraction of sound channels each frame. 1/2^x of channels will be spatialized per frame.
 Lowered '%s' -> '%s'\n
+Lump %i claims to be compressed but is not recognized as LZMA
+Lump %i failed to decompress
+Lump %i has an invalid LZMA header
 Luxel Value: %d %d %d\n
 MATCHMAKING
 MATSYS_VIDCFG_FLAGS_DISABLE_SPECULAR: %s\n

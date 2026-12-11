@@ -8600,6 +8600,8 @@ materials/backpack/workshop/smissmas_ball.vmt CRC:000cc199d0 size:107
 materials/backpack/workshop/smissmas_ball_large.vmt CRC:00c3b8feb5 size:113
 materials/backpack/workshop/smissmas_festivizers.vmt CRC:00e25f14df size:114
 materials/backpack/workshop/smissmas_festivizers_large.vmt CRC:00857b537e size:120
+materials/backpack/workshop/tf2.vmt CRC:00db8d7760 size:97
+materials/backpack/workshop/tf2_large.vmt CRC:001792504e size:103
 materials/backpack/workshop/weapons/c_models/c_acr_hookblade/c_acr_hookblade.vmt CRC:001323fdd8 size:146
 materials/backpack/workshop/weapons/c_models/c_acr_hookblade/c_acr_hookblade_large.vmt CRC:00b240f0c2 size:152
 materials/backpack/workshop/weapons/c_models/c_amputator/c_amputator.vmt CRC:00dff8f236 size:136
@@ -75366,7 +75368,7 @@ particles/smissmas2022_unusuals.pcf CRC:00433c2585 size:511461
 particles/smissmas2023_unusuals.pcf CRC:0091a479df size:489820
 particles/smissmas2024_unusuals.pcf CRC:0060c7e1d8 size:544009
 particles/smissmas2025_unusuals.pcf CRC:005701bc6a size:397357
-particles/smissmas2026_unusuals.pcf CRC:001c9e7565 size:1259775
+particles/smissmas2026_unusuals.pcf CRC:00b0c8266d size:1260667
 particles/smoke_blackbillow.pcf CRC:00958746a4 size:62587
 particles/smoke_blackbillow_dx80.pcf CRC:00c87d421c size:61314
 particles/smoke_blackbillow_hoodoo.pcf CRC:0029a3bef3 size:4872

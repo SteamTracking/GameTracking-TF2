@@ -1,10 +1,10 @@
 Content Manifest for Depot 232251 
 
-Manifest ID / date     : 4018788471619184389 / 12/10/2026 22:14:06 
+Manifest ID / date     : 8702716862905135084 / 12/11/2026 22:53:22 
 Total number of files  : 302 
 Total number of chunks : 759 
-Total bytes on disk    : 607447485 
-Total bytes compressed : 416900064 
+Total bytes on disk    : 607448509 
+Total bytes compressed : 416900576 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -28,7 +28,7 @@ Total bytes compressed : 416900064
        1614488      2 702536a5b512755315a40409fb5be355ba348998     0 bin/dmxedit.exe
        3870734      4 41ede31d6f33ef943a18e3320766d68844bfd231     0 bin/dxvk_d3d9.dll
        3074712      3 ad1417f219a9c8080ed86ae6fb54b6d1af14215d     0 bin/elementviewer.exe
-       4328088      5 63690b54b07b711712babca8c20c9d4c14ba8047     0 bin/engine.dll
+       4328088      5 cd2ed0231084caab1e3ff2fd19b7a2983feefb01     0 bin/engine.dll
            278      1 380df65a9307733539dda25f494153ae9400bd75     0 bin/Faceposer.bat
        2122392      3 595e3f6e362d702a6cac8eabb307cc0edac06301     0 bin/FileSystemOpenDialog.dll
         695960      1 5bf1179ea9f9687313eec95714a1f4ccd329219b     0 bin/FileSystem_Stdio.dll
@@ -165,7 +165,7 @@ Total bytes compressed : 416900064
         192152      1 c3d8a2860bcefb10952eb275d341ee0049608496     0 bin/video_bink.dll
         193688      1 108162da672ddca9ffecbeab8b7003568b0e03f8     0 bin/video_quicktime.dll
         173720      1 1588b79fa141b055fc04a4b93c9e0bddbaafdfba     0 bin/video_services.dll
-        979096      1 786219b38fc31d506dcb469064357c360fbca8f0     0 bin/vphysics.dll
+        979096      1 f3aac15f6916fba3852054bec4dfdc94b2a08cf5     0 bin/vphysics.dll
         695960      1 87936dfc28dc4dd7bdb8736e8a42ae6c4798e8e7     0 bin/vpk.exe
         163480      1 b7e9bc5a7c0cf2276d69e9f558c96fbd187f8e3a     0 bin/vrad.exe
        1493144      2 3a9d91c22b02cd81c99fc82643b299f2126bd1a2     0 bin/vrad_dll.dll
@@ -191,7 +191,7 @@ Total bytes compressed : 416900064
        2177176      3 bc869eeaace8ca9261693ecc3ea46be14d24b779     0 bin/x64/dmxedit.exe
        3493902      4 fa3854a9c07fbe44f2a2de1333be4f096dad05bc     0 bin/x64/dxvk_d3d9.dll
        3498136      4 4d4da8c8572956ef8999a1eb10224fe212ee71d1     0 bin/x64/elementviewer.exe
-       5088920      5 38c7d28c5959ca96388bae582c2999e38510fbbf     0 bin/x64/engine.dll
+       5089432      5 cda56f09eca271ce0740bf32758b9fbf0a4ed5fc     0 bin/x64/engine.dll
        2705048      3 14eccf08c5245e122dbee6cd4fa9d5bece3be4c3     0 bin/x64/FileSystemOpenDialog.dll
         877208      1 8bcae7e9b729c1a7b24142e6a61a245509dd89ef     0 bin/x64/filesystem_stdio.dll
        2087576      2 4189404fe19ba11e6d47c7dfc347f34f95dcf8e3     0 bin/x64/GameUI.dll
@@ -257,7 +257,7 @@ Total bytes compressed : 416900064
        4610448      5 6e02ca508c3fcbd7972475e7b1530d0a2dfa12c3     0 bin/x64/video64.dll
         219800      1 806bc81cc770e25907a942b0dbc966679872499c     0 bin/x64/video_services.dll
         243864      1 515e74cb5233868b0351c47c6c4ce7d42eef839c     0 bin/x64/video_source2wrapper.dll
-       1276568      2 e5c1acf12326bd47925746eab8a0f66452845bf4     0 bin/x64/vphysics.dll
+       1276568      2 d28c4760a8bf1788d3e36508776148266d55a650     0 bin/x64/vphysics.dll
        1630872      2 998c757b9ea7a874d4c397b618fce3062b1ee210     0 bin/x64/vphysics_rubikon.dll
         847000      1 d2ab86f70e9fc0ce4322f5c39bef82812de6e349     0 bin/x64/vpk.exe
         206488      1 f9ee2abe1d587f69e0a3073a0560fd06ee2142d0     0 bin/x64/vrad.exe
@@ -277,10 +277,10 @@ Total bytes compressed : 416900064
              0      0 0000000000000000000000000000000000000000    40 tf
         165016      1 6858053a090b2eb997f7be7e46ebbe22c045a04f     0 tf.exe
              0      0 0000000000000000000000000000000000000000    40 tf/bin
-      14455960     14 a86a3d9fe305d29f85e763ddc58f355fc0d92e4b     0 tf/bin/client.dll
+      14455960     14 5adc72d4e02105fe76bc907e24754338ad964840     0 tf/bin/client.dll
       11518616     11 3cbea263af158a3dcc48708af858f0ddb9bbb251     0 tf/bin/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/bin/x64
-      18683544     18 1d1c0e2ff5414ffa86b33a32d6874bee07b5dfb4     0 tf/bin/x64/client.dll
+      18684056     18 c4b22c4ade11a9773a7862debb3cee8d3212f656     0 tf/bin/x64/client.dll
       15273112     15 2449f1b07fef55ef0cce3bdc5f5672c263c25721     0 tf/bin/x64/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm

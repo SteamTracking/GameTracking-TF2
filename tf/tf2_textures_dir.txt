@@ -8194,6 +8194,8 @@ materials/backpack/workshop/smissmas_ball.vtf CRC:00a3d0997a size:22104
 materials/backpack/workshop/smissmas_ball_large.vtf CRC:00b06ff778 size:349784
 materials/backpack/workshop/smissmas_festivizers.vtf CRC:0092b3e161 size:22104
 materials/backpack/workshop/smissmas_festivizers_large.vtf CRC:00aab13113 size:349784
+materials/backpack/workshop/tf2.vtf CRC:00d1ba596d size:22104
+materials/backpack/workshop/tf2_large.vtf CRC:000c0a5131 size:349784
 materials/backpack/workshop/weapons/c_models/c_acr_hookblade/c_acr_hookblade.vtf CRC:00548dea6f size:22104
 materials/backpack/workshop/weapons/c_models/c_acr_hookblade/c_acr_hookblade_large.vtf CRC:00d1af9815 size:349784
 materials/backpack/workshop/weapons/c_models/c_amputator/c_amputator.vtf CRC:00385efa15 size:22104

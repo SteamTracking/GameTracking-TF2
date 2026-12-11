@@ -64892,6 +64892,96 @@
 			"prefab"	"iron_curtain"
 			"item_name"	"#TF_Iron_Curtain2026"
 		}
+		"1207"
+		{
+			"name"	"MvM Coastrock"
+			"first_sale_date"	"2026/11/27"
+			"item_class"        "no_entity"
+			"item_name"	"#TF_dec26_MvM_Coastrock"
+			"image_inventory"	"backpack/workshop/tf2"
+			"image_inventory_size_w"		"128"
+			"image_inventory_size_h"		"82"
+			"attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"	"cannot_trade"
+					"value"				"1"
+				}
+			}
+		}
+		"1208"
+		{
+			"name"	"MvM Sequoia Trees"
+			"first_sale_date"	"2026/11/27"
+			"item_class"        "no_entity"
+			"item_name"	"#TF_dec26_MvM_SequoiaTrees"
+			"image_inventory"	"backpack/workshop/tf2"
+			"image_inventory_size_w"		"128"
+			"image_inventory_size_h"		"82"
+			"attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"	"cannot_trade"
+					"value"				"1"
+				}
+			}
+		}
+		"1209"
+		{
+			"name"	"MvM Maple Trees"
+			"first_sale_date"	"2026/11/27"
+			"item_class"        "no_entity"
+			"item_name"	"#TF_dec26_MvM_MapleTrees"
+			"image_inventory"	"backpack/workshop/tf2"
+			"image_inventory_size_w"		"128"
+			"image_inventory_size_h"		"82"
+			"attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"	"cannot_trade"
+					"value"				"1"
+				}
+			}
+		}
+		"1210"
+		{
+			"name"	"MvM Combat Tank"
+			"first_sale_date"	"2026/11/27"
+			"item_class"        "no_entity"
+			"item_name"	"#TF_dec26_MvM_CombatTank"
+			"image_inventory"	"backpack/workshop/tf2"
+			"image_inventory_size_w"		"128"
+			"image_inventory_size_h"		"82"
+			"attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"	"cannot_trade"
+					"value"				"1"
+				}
+			}
+		}
+		"1211"
+		{
+			"name"	"MvM More Tanks"
+			"first_sale_date"	"2026/11/27"
+			"item_class"        "no_entity"
+			"item_name"	"#TF_dec26_MvM_MoreTanks"
+			"image_inventory"	"backpack/workshop/tf2"
+			"image_inventory_size_w"		"128"
+			"image_inventory_size_h"		"82"
+			"attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"	"cannot_trade"
+					"value"				"1"
+				}
+			}
+		}
 
 
 
@@ -120148,14 +120238,6 @@
 			"item_name"		"#TF_dec26_captain_kringle"
 			"item_description"		"#TF_dec26_captain_kringle_Desc"
 			"equip_region"		"hat"
-			"visuals"
-			{
-				"player_bodygroups"
-				{
-					"hat"		"1"
-					"headphones"		"1"
-				}
-			}
 			"image_inventory"		"backpack/workshop/player/items/all_class/dec26_captain_kringle/dec26_captain_kringle"
 			"capabilities"
 			{
@@ -120180,6 +120262,11 @@
 			}
 			"visuals"
 			{
+				"player_bodygroups"
+				{
+					"hat"		"1"
+					"headphones"		"1"
+				}
 				"styles"
 				{
 					"0"
@@ -120423,13 +120510,6 @@
 			"item_description"		"#TF_dec26_lumberslacks_Desc"
 			"item_type_name"		"#TF_Wearable_Pants"
 			"equip_region"		"pants"
-			"visuals"
-			{
-				"player_bodygroups"
-				{
-					"bullets"		"1"
-				}
-			}
 			"image_inventory"		"backpack/workshop/player/items/heavy/dec26_lumberslacks/dec26_lumberslacks"
 			"capabilities"
 			{
@@ -120451,6 +120531,10 @@
 						"skin_red"		"0"
 						"skin_blu"		"1"
 						"name"		"#TF_style0"
+						"additional_hidden_bodygroups"
+						{
+							"bullets"		"1"
+						}
 					}
 					"1"
 					{
@@ -120458,6 +120542,10 @@
 						"skin_red"		"0"
 						"skin_blu"		"1"
 						"name"		"#TF_style1"
+						"additional_hidden_bodygroups"
+						{
+							"bullets"		"1"
+						}
 					}
 					"2"
 					{
@@ -120562,13 +120650,6 @@
 			"item_description"		"#TF_dec26_knights_oath_Desc"
 			"item_type_name"		"#TF_Wearable_Armor"
 			"equip_region"		"shirt"
-			"visuals"
-			{
-				"player_bodygroups"
-				{
-					"grenades"		"1"
-				}
-			}
 			"image_inventory"		"backpack/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath"
 			"capabilities"
 			{
@@ -120582,6 +120663,10 @@
 			}
 			"visuals"
 			{
+				"player_bodygroups"
+				{
+					"grenades"		"1"
+				}
 				"styles"
 				{
 					"0"
@@ -120682,14 +120767,6 @@
 			"item_description"		"#TF_dec26_gridiron_gunner_Desc"
 			"item_type_name"		"#TF_Wearable_Helmet"
 			"equip_region"		"hat"
-			"visuals"
-			{
-				"player_bodygroups"
-				{
-					"hat"		"1"
-					"headphones"		"1"
-				}
-			}
 			"image_inventory"		"backpack/workshop/player/items/scout/dec26_gridiron_gunner/dec26_gridiron_gunner"
 			"capabilities"
 			{
@@ -120703,6 +120780,11 @@
 			}
 			"visuals"
 			{
+				"player_bodygroups"
+				{
+					"hat"		"1"
+					"headphones"		"1"
+				}
 				"styles"
 				{
 					"0"
@@ -120733,13 +120815,6 @@
 			"item_type_name"		"#TF_Wearable_Armor"
 			"equip_region"		"shirt"
 			"propername"		"1"
-			"visuals"
-			{
-				"player_bodygroups"
-				{
-					"dogtags"		"1"
-				}
-			}
 			"image_inventory"		"backpack/workshop/player/items/scout/dec26_super_baller/dec26_super_baller"
 			"capabilities"
 			{
@@ -120753,6 +120828,10 @@
 			}
 			"visuals"
 			{
+				"player_bodygroups"
+				{
+					"dogtags"		"1"
+				}
 				"styles"
 				{
 					"0"

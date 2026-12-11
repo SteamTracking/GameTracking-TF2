@@ -1,10 +1,10 @@
 Content Manifest for Depot 232253 
 
-Manifest ID / date     : 4957575921689056916 / 12/10/2026 22:14:22 
+Manifest ID / date     : 4304067152696434629 / 12/11/2026 22:53:38 
 Total number of files  : 105 
 Total number of chunks : 486 
-Total bytes on disk    : 469983575 
-Total bytes compressed : 338674160 
+Total bytes on disk    : 469983623 
+Total bytes compressed : 338677360 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -22,7 +22,7 @@ Total bytes compressed : 338674160
         478192      1 66b0d0bb57081b5de69c689e9ef9cba042170c00     0 bin/linux64/bugreporter_filequeue.so
         397016      1 b06c11432403bf32dd2eec4518d4524a4e6a76b8     0 bin/linux64/bugreporter_public.so
         745632      1 2d32c5e6c16f074cfa771d3c293dcada5ea47605     0 bin/linux64/datacache.so
-      10835888     11 c46f5efa3e5bffbce02a4a9b95b0b1bd08db7019     0 bin/linux64/engine.so
+      10835888     11 f6a53fe41910e6b644c66a8af16ac9a981cdb3ec     0 bin/linux64/engine.so
        3777224      4 8e7962b33b89f1553a606768d72eed26e0c9eb4c     0 bin/linux64/filesystem_stdio.so
        7457920      8 48c51e334438ae49ce540494d83b4b30e839453c     0 bin/linux64/GameUI.so
         240064      1 26acf0b6b6d2b919ea15381628337f2df38ae8b6     0 bin/linux64/inputsystem.so
@@ -70,7 +70,7 @@ Total bytes compressed : 338674160
        3366232      4 b392442457702ce8d4c7985da0676d80ae7444df     0 bin/linux64/vguimatsurface.so
         387648      1 fbcf12c8d21f8e68e7c1670d16f4e1d1459e83cf     0 bin/linux64/video_services.so
        1823968      2 e5e00e7067c68c7e08d728bc95c17ed6969bf81a     0 bin/linux64/video_source2wrapper.so
-       1936152      2 723e58c66faac09971bd5dd4f63b255d56febfc2     0 bin/linux64/vphysics.so
+       1936200      2 ae4ed9c45e5739cec1e5ceaecf6f822972246840     0 bin/linux64/vphysics.so
        3145648      3 7cece5f9e10247d8a606099ccaf58128702a373d     0 bin/linux64/vphysics_rubikon.so
         896264      1 85854474637f7dec5cf27be8e576b759bee90857     0 bin/linux64/vscript.so
         791032      1 f78ad5dda2ae50a9870bb07a41adf301d57a584f     0 bin/linux64/vtex_dll.so
@@ -83,7 +83,7 @@ Total bytes compressed : 338674160
        1323798      2 dcb306efc9faf450af6604a844b3d7460daf9ae5     0 hl2/media/valve.webm
              0      0 0000000000000000000000000000000000000000    40 tf
           3056      1 21e06ca61ba7babef6a4b6bc37826626043fe713    20 tf.sh
-      49351544     48 66f659b62ffda6efd092aa05d9e67d597adefb67     0 tf/bin/linux64/client.so
+      49351544     48 84474319daf27cf291b5c34f67fea4979840e519     0 tf/bin/linux64/client.so
       30547456     30 4685c32ab8ddae379e1baa52fd19989119c7e5bb     0 tf/bin/linux64/server.so
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
