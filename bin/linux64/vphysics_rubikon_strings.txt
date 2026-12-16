@@ -254,7 +254,6 @@ $tI<br>VEngineCvar004
 -+xX0123456789abcdefABCDEF
 -----------------\nObject: %s\n
 -0123456789
-.eB333
 /data/src/public/tier1/UtlSortVector.h
 /data/src/thirdparty/rubikon/externals/taskflow/taskflow/core/../observer/../core/nonblocking_notifier.hpp
 /data/src/thirdparty/rubikon/externals/taskflow/taskflow/core/../observer/../core/semaphore.hpp
@@ -291,6 +290,7 @@ $tI<br>VEngineCvar004
 12RnWheelJoint
 13RnMeshContact
 13RnPulleyJoint
+13RnSphereShape
 14CBaseAppSystemI8IPhysicsE
 14ConCommandBase
 14IPhysicsObject
@@ -309,6 +309,7 @@ $tI<br>VEngineCvar004
 16CDefaultAccessor
 16CDllDemandLoader
 16RnPrismaticJoint
+16RnSphericalJoint
 16VRnPhysicsObject
 16VRnPhysicsSpring
 17CVRnTrackedObject
@@ -371,6 +372,7 @@ $tI<br>VEngineCvar004
 27VRnPhysicsVehicleController
 28IPhysicsSurfacePropsInternal
 32CVPhysPtrUtlVectorSaveRestoreOps
+333333
 37VRnPlayerControllerListenerAttachment
 40.0
 4fff>fff>fff>fff>
@@ -393,15 +395,13 @@ $tI<br>VEngineCvar004
 <img src="
 <no file>
 <pre>
-=11RnMeshShape
-=16RnSphericalJoint
 ==Observer 
 >fff?
 >fff?fff?
 ?24IPhysicsFrictionSnapshot
-@<a href=
+@A11RnMeshShape
+@P@<a href=
 @``match
-A13RnSphereShape
 A24IPhysicsShadowController
 AKST
 ASCII
@@ -466,6 +466,7 @@ Disabled
 DoNewAssertDialog
 Draw the hull as a mesh as well as its edges. 1 = depth tested, 2 = drawn on top of everything.
 Dumps the constants used by Rubikon
+Duplicate attribute name %s encountered!\n
 Dynamics\n
 ENABLE_PATHMATCH
 ERROR Memory corruption: CDmxElement::UnpackIntoStructure float buffer overrun!\n
@@ -573,7 +574,6 @@ Materials
 Max distance (inches) the player is moved by the post-step depenetration in one step.
 Max passes of the player's post-step depenetration.
 Max(us)
-MbP?
 Min(us)
 Monday
 N10__cxxabiv115__forced_unwindE
@@ -829,6 +829,7 @@ Total
 Total committed memory: %d\n
 Total used memory:      %d\n
 Total(us)
+TraceCollide: Sweeping a mesh collide is unsupported, only its hulls will be swept.\n
 Triangles
 Tried to rename from "%s" to "%s", but "%s" already exists!\n
 Truncated collision data at solid %d. Skipping...\n
@@ -1160,8 +1161,6 @@ can't release the semaphore more than its maximum value:
 cannot create shim for unknown locale::facet
 cannot create std::deque larger than max_size()
 cannot create std::vector larger than max_size()
-cbrtf
-cbrtf@GLIBC_2.2.5
 char
 char16_t
 char32_t
@@ -1249,7 +1248,6 @@ engine
 engineRPM
 errorTolerance
 executor must define at least one worker
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 ext=
@@ -1270,6 +1268,8 @@ fileno@GLIBC_2.2.5
 float
 float_array
 fluid
+fmodf
+fmodf@GLIBC_2.2.5
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
 forceLimit
@@ -1845,6 +1845,7 @@ vphysics_save_cvehiclecontroller_t
 vphysics_save_motioncontroller_t
 vphysics_save_shadowcontrolparams_t
 vrn_ccd
+vrn_collision_events_all
 vrn_constraint_motor_fudge
 vrn_constraint_ragdoll_friction_fudge
 vrn_constraint_ragdoll_hinge_friction_fudge
@@ -2006,4 +2007,3 @@ zmin
 {lambda
 {parm#
 {unnamed type#
-}?Duplicate attribute name %s encountered!\n

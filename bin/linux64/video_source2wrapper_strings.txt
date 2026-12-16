@@ -826,7 +826,6 @@ dlsym@GLIBC_2.2.5
 double
 dynamic_cast
 ersatz
-exp@GLIBC_2.29
 false
 fchmod
 fchmod@GLIBC_2.2.5
@@ -939,6 +938,7 @@ operator
 operator"" 
 poll
 poll@GLIBC_2.2.5
+pow@GLIBC_2.29
 print
 pthread_cond_broadcast
 pthread_cond_broadcast@GLIBC_2.3.2

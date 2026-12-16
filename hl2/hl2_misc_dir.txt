@@ -1268,6 +1268,7 @@ materials/dev/engine_post.vmt CRC:0028213f7e size:452
 materials/dev/example_model_material.vmt CRC:00711d1912 size:205
 materials/dev/floattoscreen_combine.vmt CRC:00958e5cdc size:283
 materials/dev/floattoscreen_combine_autoexpose.vmt CRC:00d7d26a21 size:285
+materials/dev/glow_color.vmt CRC:004f6e1c9b size:98
 materials/dev/graygrid.vmt CRC:0073459296 size:128
 materials/dev/hdrselectrange.vmt CRC:00f2cbaaf0 size:90
 materials/dev/lumcompare.vmt CRC:002a2a7b2b size:182

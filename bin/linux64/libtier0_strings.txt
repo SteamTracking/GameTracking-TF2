@@ -81,7 +81,7 @@
 9CVCRTrace
 9IMemAlloc
 9IVCRTrace
-@MemAllocOOMError: %u bytes\n
+?MemAllocOOMError: %u bytes\n
 ASSERT: %s:%i: %s\n
 Always Ignore
 ApproximateProcessMemoryUsage
@@ -239,6 +239,7 @@ DF32_
 DF32x
 DF64_
 DF64x
+Dec 15 202617:57:20
 DeclareCurrentThreadIsMainThread
 DecodeBinaryFromString
 DefaultSpewFunc
@@ -308,7 +309,6 @@ LogV
 Lowered '%s' -> '%s'\n
 MainThrd
 Matched '%s' -> '%s'\n
-MbP?true
 MemAllocOOMError
 MemAllocScratch
 MemFreeScratch
@@ -337,7 +337,6 @@ NetMsg
 NetWarning
 Networking
 No samples\n
-Nov 21 202619:56:52
 Occlusion
 Other_Model_Rendering
 Out of memory or address space.  Texture quality setting may be too high.\n
@@ -500,6 +499,7 @@ VoidFnPtrLookup_Tier0
 WarningV
 WatchDog! Server took too long to process (probably infinite loop).\n
 World Rendering
+Y@true
 Your application is compiled with Telemetry.h
 ZeroMemory
 [ func+child   func ]     Count\n
@@ -507,7 +507,6 @@ ZeroMemory
 [1;31m%s
 [1;32m:%i:
 [1;33mASSERT:
-[38;2;%d;%d;%dm%s
 [abi:
 [friend]
 \nTesting %d threads:\n

@@ -125,7 +125,6 @@
  ( def. "%s" )
  (%.1fx)\n
  0 # infinity not used\n
- AMatrix: %s\n
  DUP
  DUPLICATEridge\n
  MERGE
@@ -394,7 +393,7 @@ $tI<br>VEngineCvar004
 ../ivp_utility/ivu_vhash.cxx
 ./rbox D4
 .EXE
-.G33s?fff?
+.Gfff?33s?
 .exe
 /data/src/ivp/ivp_utility/ivu_linear.hxx
 /dev/random
@@ -533,6 +532,7 @@ $tI<br>VEngineCvar004
 20IVP_3D_Solver_PF_NPF
 20IVP_3D_Solver_S_VALS
 20IVP_Actuator_Rot_Mot
+20IVP_Constraint_Local
 20IVP_Controller_Golem
 20IVP_Controller_VHash
 20IVP_Listener_Phantom
@@ -586,6 +586,7 @@ $tI<br>VEngineCvar004
 23IVP_U_Active_Test_Range
 23hk_Breakable_Constraint
 23hk_Prismatic_Constraint
+23hk_Rigid_Body_Binary_EF
 24CLiquidSurfaceDescriptor
 24CPhysicsMotionController
 24IPhysicsFrictionSnapshot
@@ -636,6 +637,7 @@ $tI<br>VEngineCvar004
 31IVP_3D_Solver_VEC_PARALLEL_AREA
 31IVP_Standard_Gravity_Controller
 32CVPhysPtrUtlVectorSaveRestoreOps
+333333
 33IVP_Collision_Callback_Table_Hash
 34CPhysics_Car_System_Raycast_Wheels
 35IVP_Collision_Filter_Exclusive_Pair
@@ -664,7 +666,6 @@ $tI<br>VEngineCvar004
 <pre>
 =../ivp_intern/ivp_object.cxx
 =Degenerate Triangle\n
-=hinge
 ><a href=
 ? p%d
 ?%s\tTetra_Edge: Bits %X %X %X\n
@@ -672,11 +673,11 @@ $tI<br>VEngineCvar004
 ?../ivp_collision/ivp_mindist_recursive.cxx
 ?/data/src/ivp/ivp_physics/ivp_time_event.hxx
 ?17IVP_Listener_Hull
-?20IVP_Constraint_Local
 ?20IVP_Ray_Hit_Listener
 ?333333
 ?@\nAt %02d:%02d:%02d & %2.5g CPU secs, qhull has created %d facets and merged %d.\n The current hull contains %d facets and %d vertices.  Last point was p%d\n
 ?Virtual mesh!\n
+?qh_basevertices: found %d vertices\n
 @../ivp_intern/ivp_ball.cxx
 @20IVP_Collision_Filter
 @sys
@@ -747,6 +748,7 @@ DevMsg(char const*, ...)
 Disabled
 Distance [%d] - [%d] : %f\n
 Distance-roundoff
+DuplicateAndScale: failed to build a scaled collide\n
 ERRONEOUS
 ERRONEOUS and NEIGHBORING FACETS to output\n
 ERROR in read Matrix
@@ -814,7 +816,6 @@ IVP Failed at %s %d\n
 Inertia: %.2f, %.2f, %.2f (inv %.3f, %.3f, %.3f)\n
 IntVal
 JArray
-L?23hk_Rigid_Body_Binary_EF
 LIST # %s | %s\n
 Last point added to hull was p%d.
 Limit[%g, %g](
@@ -831,6 +832,7 @@ MERGING CYCLE
 Mass: %.1f (inv %.3f)\n
 Material: %s : density(%.1f), thickness(%.2f), friction(%.2f), elasticity(%.2f)\n
 Matrix:
+Matrix: %s\n
 MbP?
 Mbp?
 N10__cxxabiv115__forced_unwindE
@@ -994,7 +996,6 @@ Warning
 Warning: two straights are closer than eps, but no collision by normal test
 When computing the Delaunay triangulation:\n  - use 'Qz' to add a point at-infinity.  This reduces precision problems.\n
 Width-outside
-Y@qh_backnormal: zero diagonal at column %d.\n
 You are changing a maxforce define of a constraint which does not exist.
 You are changing a maxtorque define of a constraint which does not exist.
 You are changing the fixing point of a constraint which does not exist.
@@ -1256,8 +1257,6 @@ bulletimpact
 byte
 calc_line_representation: no orig_surface specified!\n
 callbacks
-cbrtf
-cbrtf@GLIBC_2.2.5
 center point
 center:
 centrums frozen due to a wide merge
@@ -1408,6 +1407,8 @@ finite@GLIBC_2.2.5
 flipped facet
 flipped facets
 float
+fmodf
+fmodf@GLIBC_2.2.5
 for facets and their normals, neighbor and vertex sets
 for input points and outside and coplanar sets
 for ridges and their vertex sets
@@ -1440,7 +1441,6 @@ getcwd
 getcwd@GLIBC_2.2.5
 getentropy
 getentropy@GLIBC_2.25
-gfffff
 glibcxx.eh_pool
 global constructors keyed to 
 global destructors keyed to 
@@ -1454,6 +1454,7 @@ hasShadowController
 hasTouchedDynamic
 hash %d f%d 
 hidden alias for 
+hinge
 hingeAxis
 horizon facets merged into new facets
 horsepower
@@ -1716,7 +1717,7 @@ qh_appendfacet: append f%d to facet_list\n
 qh_appendvertex: append v%d to vertex_list\n
 qh_attachnewfacets: attach horizon facets to new facets\n
 qh_attachnewfacets: delete interior ridges\n
-qh_basevertices: found %d vertices\n
+qh_backnormal: zero diagonal at column %d.\n
 qh_buildhull: completed the hull construction\n
 qh_buildhull: start build hull\n
 qh_buildhull: stop point or cone P%d in initial hull\n
@@ -2256,6 +2257,8 @@ springDampingCompression
 springconstant
 springdamping
 springdampingcompression
+sqrt
+sqrt@GLIBC_2.2.5
 sqrtf
 sqrtf@GLIBC_2.2.5
 stabilizerConstant
@@ -2526,8 +2529,6 @@ xmin
 yfriction
 ymax
 ymin
-zD333@
-zDk\v^
 zero diagonal on back substitution
 zero divisors during back substitute
 zero divisors during gaussian elimination

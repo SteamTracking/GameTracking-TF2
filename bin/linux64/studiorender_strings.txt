@@ -262,9 +262,9 @@ $treeswaystrength
 24CGlintTextureRegenerator
 27IKeyValuesDumpContextAsText
 29CKeyValuesDumpContextAsDevMsg
+333333
 4debug/modelstats
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 7IConVar
 8CFmtStrNILi256ELb0EE
@@ -568,8 +568,6 @@ bool __gnu_cxx::__is_null_pointer<char const>(char const*)
 bool __gnu_cxx::__is_null_pointer<char>(char*)
 boolean
 byte
-cbrtf
-cbrtf@GLIBC_2.2.5
 char
 char16_t
 char32_t
@@ -608,6 +606,8 @@ exp@GLIBC_2.29
 false
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fputc
 fputc@GLIBC_2.2.5
 fputs
@@ -746,6 +746,8 @@ sizeof
 sizeof...
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 static_cast
 std::allocator
 std::bad_alloc

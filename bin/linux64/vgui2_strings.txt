@@ -285,7 +285,6 @@ $tI<br>VEngineCvar004
 >[unknown]
 ? game
 ?color
-?tiled
 ?vgui/%s
 Alien Swarm
 Appid based mounting is not supported on non-engine DLL projects.
@@ -543,7 +542,6 @@ MDLCache004
 MatSystemSurface008
 Matched '%s' -> '%s'\n
 MaterialSystemHardwareConfig012
-MbP?
 MemoryBitmap
 Menu.ArmedBgColor
 Menu.ArmedTextColor
@@ -976,7 +974,6 @@ eEKEY_E
 execlp
 execlp@GLIBC_2.2.5
 executable_path
-exp@GLIBC_2.29
 fFKEY_F
 false
 false 
@@ -1114,6 +1111,7 @@ operator""
 outline
 pPKEY_P
 paintfirst
+pow@GLIBC_2.29
 proportional_scalar
 pthread_cond_broadcast
 pthread_cond_broadcast@GLIBC_2.3.2
@@ -1275,6 +1273,7 @@ this
 this 
 throw
 throw 
+tiled
 tolower
 tolower@GLIBC_2.2.5
 toupper

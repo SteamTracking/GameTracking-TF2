@@ -235,10 +235,10 @@ $include
 23IConCommandBaseAccessor
 27IKeyValuesDumpContextAsText
 29CKeyValuesDumpContextAsDevMsg
+333333
 4CZip
 4IZip
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 7IConVar
 8CBSPPack
@@ -249,7 +249,6 @@ $include
 <img src="
 <pre>
 ><a href=
-?333333
 Adding directory to pakfile [ %s ]\n
 Adding file to pakfile [ %s ]\n
 Alien Swarm
@@ -738,8 +737,6 @@ boolean
 brushsides
 byte
 can't open %s\n
-cbrtf
-cbrtf@GLIBC_2.2.5
 centralDirectorySize
 char
 char16_t
@@ -833,7 +830,6 @@ dworldlight_t
 dynamic_cast
 entdata
 executable_path
-exp@GLIBC_2.29
 exponent
 externalFileAttribs
 extraFieldLength
@@ -867,6 +863,8 @@ flFadeDistMinSq
 flags
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
 fprintf
@@ -1194,6 +1192,8 @@ solidCount
 sound
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 startOfCentralDirOffset
 startPosition
 static props

@@ -499,7 +499,6 @@ dlopen
 dlopen@GLIBC_2.2.5
 dlsym
 dlsym@GLIBC_2.2.5
-exp@GLIBC_2.29
 free
 free@GLIBC_2.2.5
 g_pMemAlloc
@@ -551,6 +550,7 @@ menu_right
 menu_select
 menu_toggle_function
 menu_up
+pow@GLIBC_2.29
 pthread_cond_broadcast
 pthread_cond_broadcast@GLIBC_2.3.2
 pthread_cond_wait

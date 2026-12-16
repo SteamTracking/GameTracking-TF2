@@ -521,7 +521,6 @@ dlsym
 dlsym@GLIBC_2.2.5
 double
 dynamic_cast
-exp@GLIBC_2.29
 faceposer_file
 false
 female
@@ -606,6 +605,7 @@ operator
 operator"" 
 pitch
 play_to_owner_only
+pow@GLIBC_2.29
 precache_file
 preload_file
 pthread_cond_broadcast

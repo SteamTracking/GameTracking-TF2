@@ -315,7 +315,6 @@ $znearer
 -r_emulate_gl
 -threads
 -vulkan
-.eB game
 .hdr
 .hdr.vtf
 /data/src/public/tier0/tslist.h
@@ -536,7 +535,6 @@ $znearer
 4CJob
 4fff>fff>fff>fff>
 5IMesh
-5a\v6C
 6CMorph
 6ConVar
 6IMorph
@@ -560,6 +558,7 @@ $znearer
 <UNDEFINED>
 <img src="
 <pre>
+> game
 ><a href=
 >=DX90
 >=DX90_20b
@@ -567,7 +566,7 @@ $znearer
 >DX90
 ?333333
 ?shader_error
-@10IShaderDLL
+@CTexture::GetTextureHandle(): nFrame is < 0!\n
 A custom HDR cubemap "%s": cannot be found on disk.\nThis really should have a HDR version, trying a fall back to a non-HDR version.\n
 ABGR8888
 ARGB8888
@@ -719,7 +718,6 @@ DrawScreenSpaceRectangle
 DummyMaterialVar
 DummyTexture
 Dynamic_Light_Rendering
-ECTexture::GetTextureHandle(): nFrame is < 0!\n
 ERROR[%s]: All variable definitions must be simple strings, '%s' was a full subtree.\n
 ERROR[%s]: Couldn't find template named '%s'.\n
 ERROR[%s]: Couldn't find variable named $%s that was requested to be substituted.\n
@@ -851,6 +849,7 @@ MaterialSystem: Out of memory in render data!\n
 MaterialSystemHardwareConfig012
 MaterialSystem_Interface_t::AllocateLightmap: lightmap (%dx%d) too big to fit in page (%dx%d)\n
 MaterialSystem_Interface_t::UpdateLightmap lightmapPageID=%d out of range\n
+MbP?
 Memory leak: mempool blocks left in memory: %d\n
 MigrateShaderAPITextures
 Morph :\n
@@ -1004,7 +1003,7 @@ Unaccounted
 UncacheUnusedMaterials
 Unknown material %s\n
 UnlitGeneric
-UnserializeEx
+UnserializeExInternal
 UpdatePostAsync
 Usage: mat_reloadmaterial material_name_substring\n   or  mat_reloadmaterial substring1*substring2*...*substringN\n
 Using shader api: %s\n
@@ -1155,6 +1154,7 @@ _txnal_cow_string_c_str(void const*)
 _txnal_logic_error_get_msg(void*)
 _txnal_runtime_error_get_msg(void*)
 _txnal_sso_string_c_str(void const*)
+a\v6C
 abort
 abort@GLIBC_2.2.5
 acosf
@@ -1203,8 +1203,8 @@ bool __gnu_cxx::__is_null_pointer<char>(char*)
 boolean
 bumpScale
 byte
-cbrtf
-cbrtf@GLIBC_2.2.5
+ceilf
+ceilf@GLIBC_2.2.5
 char
 char16_t
 char32_t
@@ -1283,9 +1283,6 @@ episodic
 error loading %s\n
 error parsing vector element in ParseVectorFromKeyValueString\n
 evaluate?
-exp2
-exp2@GLIBC_2.29
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 false
@@ -1294,6 +1291,8 @@ flip_u
 flip_v
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fputc
 fputc@GLIBC_2.2.5
 fputs
@@ -1623,6 +1622,8 @@ replace
 replace_proxy_IMaterialProxy003
 replay_screenshotresolution
 rotation
+roundf
+roundf@GLIBC_2.2.5
 scale_uv
 script
 secure_getenv
@@ -1643,6 +1644,8 @@ snd_spatialize_roundrobin
 spec
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 startFrame
 static_cast
 std::allocator
@@ -1772,6 +1775,7 @@ unsigned int
 unsigned long
 unsigned long long
 unsigned short
+v@10IShaderDLL
 version
 virtual thunk to 
 vmt_patch

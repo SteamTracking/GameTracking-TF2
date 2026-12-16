@@ -350,9 +350,6 @@
 #GameUI_TestSpeakersWarning_Info
 #GameUI_TestSpeakersWarning_OkButton
 #GameUI_TestSpeakersWarning_Title
-#GameUI_ThirdPartyAudio_Title
-#GameUI_ThirdPartyTechCredits
-#GameUI_ThirdPartyVideo_Title
 #GameUI_Translucent
 #GameUI_Trilinear
 #GameUI_UnmuteIngameVoice
@@ -477,6 +474,7 @@ $WIN32
 $WINDOWS
 $X360
 $frame
+$tI<br>VEngineCvar004
 %%%s%%
 %%.%if%s
 %.0f%%
@@ -858,12 +856,9 @@ $frame
 333333
 333?
 34CCreateMultiplayerGameGameplayPage
-36COptionsSubAudioThirdPartyCreditsDlg
-36COptionsSubVideoThirdPartyCreditsDlg
 40CProportionalIntWithScreenspacePropertyX
 40CProportionalIntWithScreenspacePropertyY
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 7CGameUI
 7Dragger
@@ -885,13 +880,12 @@ $frame
 <unknown>
 =autohide_scrollbar
 >CCvarSlider
->CSessionBrowserDialog
 >[unknown]
-?<a href=
 ?CursorExited
 ?N4vgui6IImageE
 @%c%s\n
-@CrosshairImagePanelBase
+@CSessionBrowserDialog
+@P@<a href=
 ABGR8888
 ALIGN_TYPE is wrong, please fix
 ARGB8888
@@ -1092,7 +1086,6 @@ CONTEXT_SCENARIO
 COptionsDialog
 COptionsItem
 COptionsSubAudio
-COptionsSubAudioThirdPartyCreditsDlg
 COptionsSubDifficulty
 COptionsSubGame
 COptionsSubKeyboard
@@ -1102,7 +1095,6 @@ COptionsSubMultiplayer
 COptionsSubPortal
 COptionsSubVideo
 COptionsSubVideoAdvancedDlg
-COptionsSubVideoThirdPartyCreditsDlg
 COptionsSubVoice
 CPU Player
 CPanelKeyBindingMapDictionary::m_PanelKeyBindingMapPool
@@ -1294,6 +1286,7 @@ CrosshairColorComboBox
 CrosshairDotCheckbox
 CrosshairDynamicCheckbox
 CrosshairImagePanelAdvanced
+CrosshairImagePanelBase
 CrosshairImagePanelCS
 CrosshairImagePanelSimple
 CrosshairLabel
@@ -1848,6 +1841,7 @@ MatchmakingMenuItemDescriptionColor
 MatchmakingMenuItemTitleColor
 MaterialSystemHardwareConfig012
 Maximum supported image dimension is %u pixels
+MbP?
 Memory leak: mempool blocks left in memory: %d\n
 Menu.ArmedBgColor
 Menu.BgColor
@@ -2072,8 +2066,6 @@ OpenRankingsDialog
 OpenSaveGameDialog
 OpenServerBrowser
 OpenSystemLinkDialog
-OpenThirdPartySoundCreditsDialog
-OpenThirdPartyVideoCreditsDialog
 OpenWelcomeDialog
 Opened temporary file %s
 Option
@@ -2403,7 +2395,6 @@ ShowOnHUD
 ShowSessionOptionsDialog
 ShowSignInUI
 ShowSigninUI
-ShowThirdPartyAudioCredits
 Shows a dialog displaying the most recent benchmark results.
 ShutdownRequest
 ShutdownValvePlatform
@@ -2516,6 +2507,7 @@ Texture3
 Texture4
 TextureDetail
 Thickness Slider
+ThirdPartySoundCredits
 ThirdPartyVideoCredits
 This is a standard dialog
 This is a warning dialog
@@ -2574,7 +2566,7 @@ Unmatched %s\n
 UnpinnedCornerOffsetX
 UnpinnedCornerOffsetY
 Unrecognized component IDs %d %d %d, assuming YCbCr
-UnserializeEx
+UnserializeExInternal
 Unsupported JPEG data precision %d
 Unsupported JPEG process: SOF type 0x%02x
 Unsupported color conversion request
@@ -2750,6 +2742,7 @@ _end
 _setjmp
 _setjmp@GLIBC_2.2.5
 _widescreen
+a\v6C
 abort@GLIBC_2.2.5
 access
 access@GLIBC_2.2.5
@@ -2841,8 +2834,6 @@ calloc
 calloc@GLIBC_2.2.5
 cancel
 cancelselect
-cbrtf
-cbrtf@GLIBC_2.2.5
 cc_subtitles
 cellcolor
 center
@@ -3022,7 +3013,6 @@ error loading %s\n
 es_419
 es_ES
 exec userconfig.cfg\nhost_writeconfig\n
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 fallback_dir
@@ -3045,6 +3035,8 @@ filterinfo
 finnish
 firecommand
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fontbutton
 fonttext
 footer_buttongap
@@ -3530,11 +3522,9 @@ resource/BonusMapsDialog.res
 resource/CommentaryItem.res
 resource/LoadCommentaryDialog.res
 resource/LoadGameDialog.res
-resource/OptionsSubAudioThirdPartyDlg.res
 resource/OptionsSubKeyboardAdvancedDlg.res
 resource/OptionsSubVideoAdvancedDlg.res
 resource/OptionsSubVideoGammaDlg.res
-resource/OptionsSubVideoThirdPartyDlg.res
 resource/SaveBeforeQuitDialog.res
 resource/SaveGamePanel.res
 resource/UI/MessageDialog.res
@@ -3556,6 +3546,8 @@ rmdir@GLIBC_2.2.5
 ro_RO
 romanian
 rotation
+roundf
+roundf@GLIBC_2.2.5
 ru_RU
 runevent
 runeventchild
@@ -3629,6 +3621,10 @@ spanish
 speakers
 sprintf
 sprintf@GLIBC_2.2.5
+sqrt
+sqrt@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 src_corner_height
 src_corner_width
 startFrame
@@ -3883,7 +3879,6 @@ www.
 xload %s
 xsave %s
 yoffset
-zD<br>VEngineCvar004
 zh_CN
 zh_TW
 zlib error

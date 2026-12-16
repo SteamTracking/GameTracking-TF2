@@ -318,8 +318,8 @@ $X360
 27IKeyValuesDumpContextAsText
 29CKeyValuesDumpContextAsDevMsg
 330 compatibility
+333333
 4fff>fff>fff>fff>
-5a\v6C
 5gl_nullqueries
 6ConVar
 7IConVar
@@ -332,7 +332,6 @@ $X360
 <pre>
 ><a href=
 >DLOPEN Error:%s\n
-?Could not find required OpenGL entry point '%s'!\n
 APPLICATION
 ATIRadeon
 ATIRadeon8500
@@ -365,6 +364,7 @@ Compile of "%s" Failed:\n%s\n
 ConColorMsg(Color const&, char const*, ...)
 ConMsg(char const*, ...)
 ConVarRef %s doesn't point to an existing ConVar\n
+Could not find required OpenGL entry point '%s'!\n
 Could not write to program cache file!\n
 CreateInterface
 CreateTex
@@ -2914,6 +2914,7 @@ Lowered '%s' -> '%s'\n
 MEDIUM
 Matched '%s' -> '%s'\n
 MaterialSystemHardwareConfig012
+MbP?
 Mesa3DFX
 Missing basic required OpenGL functionality.
 Must define GL_BATCH_PERF_ANALYSIS to use this feature
@@ -3237,8 +3238,6 @@ bool __gnu_cxx::__is_null_pointer<char>(char*)
 boolean
 byte
 byte count mismatch from GLMGenTexels
-cbrtf
-cbrtf@GLIBC_2.2.5
 centroid varying vec4 oT%d
 centroid varying vec4 oT%d;\n
 char
@@ -3289,7 +3288,6 @@ dynamic_cast
 else\n
 engine_post
 exp( 
-exp@GLIBC_2.29
 eye_refract_ps
 eyes_flashlight_ps
 fail
@@ -3303,6 +3301,8 @@ flashlight_vs
 float
 float( 
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
 for( int i=0; i < %s; i++ )\n
@@ -3706,8 +3706,6 @@ min(
 mix( 
 mkdir@GLIBC_2.2.5
 mkfifo@GLIBC_2.2.5
-modf
-modf@GLIBC_2.2.5
 mount@GLIBC_2.2.5
 mt19937
 multiblend_combined_ps
@@ -3805,6 +3803,8 @@ sizeof
 sizeof...
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 static_cast
 std::allocator
 std::bad_alloc

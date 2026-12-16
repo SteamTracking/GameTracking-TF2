@@ -1,10 +1,10 @@
 Content Manifest for Depot 232253 
 
-Manifest ID / date     : 4304067152696434629 / 12/11/2026 22:53:38 
+Manifest ID / date     : 2239682967704886972 / 12/16/2026 01:31:04 
 Total number of files  : 105 
-Total number of chunks : 486 
-Total bytes on disk    : 469983623 
-Total bytes compressed : 338677360 
+Total number of chunks : 485 
+Total bytes on disk    : 469251903 
+Total bytes compressed : 338582000 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -18,15 +18,15 @@ Total bytes compressed : 338677360
         310041      1 5611a2a611491ee7985e784b54579c7a8cf191c0     0 bin/dxsupport_sp.cfg
              0      0 0000000000000000000000000000000000000000    40 bin/filters
           5128      1 1fd24709fe086ca04d8c22cdad898cf7b2fa62cf     0 bin/filters/dispfilters.txt
-        811728      1 7a71600afcb1294ffa52847800638382a2c3905d     0 bin/linux64/bsppack.so
-        478192      1 66b0d0bb57081b5de69c689e9ef9cba042170c00     0 bin/linux64/bugreporter_filequeue.so
-        397016      1 b06c11432403bf32dd2eec4518d4524a4e6a76b8     0 bin/linux64/bugreporter_public.so
-        745632      1 2d32c5e6c16f074cfa771d3c293dcada5ea47605     0 bin/linux64/datacache.so
-      10835888     11 f6a53fe41910e6b644c66a8af16ac9a981cdb3ec     0 bin/linux64/engine.so
-       3777224      4 8e7962b33b89f1553a606768d72eed26e0c9eb4c     0 bin/linux64/filesystem_stdio.so
-       7457920      8 48c51e334438ae49ce540494d83b4b30e839453c     0 bin/linux64/GameUI.so
-        240064      1 26acf0b6b6d2b919ea15381628337f2df38ae8b6     0 bin/linux64/inputsystem.so
-        364568      1 f92ec9f1d820c9dbe41c6b61d43b73717dfa645c     0 bin/linux64/launcher.so
+        815824      1 ac0c9c25a28886d0bd23262d6efb8bf5680690c4     0 bin/linux64/bsppack.so
+        478192      1 1e24143d067caa23b5dc051a35d7f8c6f8898645     0 bin/linux64/bugreporter_filequeue.so
+        397016      1 21864f513c33ce127a7e75a64745d0bb456582c1     0 bin/linux64/bugreporter_public.so
+        753824      1 457230ee8e6a2d1cd8c02c2ca30cf15687d2d848     0 bin/linux64/datacache.so
+      10839904     11 456010bc755e4a850e3256e370e20f94756db9b3     0 bin/linux64/engine.so
+       3777184      4 5e6a12a4b3cd9bdd57e38870143f14553dddaafc     0 bin/linux64/filesystem_stdio.so
+       7384280      8 40e478d1103be67846de743057c3f12477d1f74d     0 bin/linux64/GameUI.so
+        240064      1 0b4a6b2a8c5e3ecca83ee9207943ec1782cd1349     0 bin/linux64/inputsystem.so
+        364512      1 f8dd2077ab0ff1b3a2cc7a4d25efe4f429b910f3     0 bin/linux64/launcher.so
        3678112      4 b92582c593ef08a6330085188f6b54ad57a91cf8     0 bin/linux64/libavcodec.so
        3678216      4 68f95c77a3ab19b380f142ab7e6ccb543af9d37c     0 bin/linux64/libavcodec.so.58
         888744      1 838b84810eee5e3ff9613c40a66560dfe3a968af     0 bin/linux64/libavformat.so
@@ -45,35 +45,35 @@ Total bytes compressed : 338677360
        1666272      2 d4abc08afba666606cf1abde6f97db2bea26ecde     0 bin/linux64/libharfbuzz.so
        1666272      2 d4abc08afba666606cf1abde6f97db2bea26ecde     0 bin/linux64/libharfbuzz.so.0
        1666272      2 d4abc08afba666606cf1abde6f97db2bea26ecde     0 bin/linux64/libharfbuzz.so.0.61010.0
-        371024      1 b521a4281c7897f77c595096c0c22970c9d13b3f     0 bin/linux64/libmimalloc.so
+        371024      1 60b52b3961a7282e23025741fcaeba9fd849d9f4     0 bin/linux64/libmimalloc.so
         421001      1 95dcd3f3e03c0674e6604968a645c1d83d3caba9     0 bin/linux64/libsteam_api.so
         555352      1 aa7dfe6bf69d2aafe6fe8f9c3885e671db0b763a     0 bin/linux64/libswscale.so
         555448      1 a1191c624317a97fbf634aa13990bc12abd45179     0 bin/linux64/libswscale.so.5
-        455840      1 57d0226ad7cfb812a000dab513e46c74beffb862     0 bin/linux64/libtier0.so
-        956840      1 69abd7cd334ce3d7eb36464f56037353a8385d4a     0 bin/linux64/libtogl.so
+        455840      1 2e8b732d2ebfbbc6a3f01783695d0c8bd0a672f0     0 bin/linux64/libtier0.so
+        960920      1 4c42a44df86cfc948ed6a01aa7e1d5cb7931e7d1     0 bin/linux64/libtogl.so
        7032600      7 f892d251c04221fc7e54c32c379a368b8f041bee     0 bin/linux64/libvideo.so
        3205672      4 0fbd661454aa8292f58edcd6adc113749da83d53     0 bin/linux64/libvpx.so
        3205768      4 7ee108b86e414426587fcf8d64e037c7f3f78544     0 bin/linux64/libvpx.so.6
-        560880      1 5dbcf3593730cc10964ad2c6e8314efc7dfaf286     0 bin/linux64/libvstdlib.so
-       1737696      2 0db815af542cd497f2b4e7f7aa069a16444bf03d     0 bin/linux64/materialsystem.so
-       1583120      2 6e75ddb538e35465766f71f8912063a322c02f8a     0 bin/linux64/replay.so
-        391640      1 e06771ee5b53b959aad6daa1f35a6ff3f3e2eaee     0 bin/linux64/scenefilecache.so
-       4025160      4 bce3061e1a4519bb4a3d75626a14adcf878b0bd4     0 bin/linux64/ServerBrowser.so
-       1253808      2 61f7c4517fb25ce229b176e713e997558dd15716     0 bin/linux64/shaderapidx9.so
-        395592      1 4616f33d66f3c30875038d1535e09bdfc74eb6db     0 bin/linux64/shaderapiempty.so
-       1205024      2 f8e0109e28df2ad5253bdc7249f3409af4c96f89     0 bin/linux64/shaderapivk.so
-        487704      1 c4ccff44419a2e813b9fac9674899daed46a3221     0 bin/linux64/soundemittersystem.so
-       1209328      2 533156810754c704c6387d2d8359d01a9f9aa6ef     0 bin/linux64/stdshader_dx9.so
-       1082840      2 e54621bc177ca0e7e5065fc0ff6c9957ebe21a54     0 bin/linux64/studiorender.so
-        379072      1 004e531189372074840fd56c98aa865cdd14125c     0 bin/linux64/vaudio_minimp3.so
-        650520      1 a71f34314790606f26793d7943bc359f1ad2eab3     0 bin/linux64/vgui2.so
-       3366232      4 b392442457702ce8d4c7985da0676d80ae7444df     0 bin/linux64/vguimatsurface.so
-        387648      1 fbcf12c8d21f8e68e7c1670d16f4e1d1459e83cf     0 bin/linux64/video_services.so
-       1823968      2 e5e00e7067c68c7e08d728bc95c17ed6969bf81a     0 bin/linux64/video_source2wrapper.so
-       1936200      2 ae4ed9c45e5739cec1e5ceaecf6f822972246840     0 bin/linux64/vphysics.so
-       3145648      3 7cece5f9e10247d8a606099ccaf58128702a373d     0 bin/linux64/vphysics_rubikon.so
-        896264      1 85854474637f7dec5cf27be8e576b759bee90857     0 bin/linux64/vscript.so
-        791032      1 f78ad5dda2ae50a9870bb07a41adf301d57a584f     0 bin/linux64/vtex_dll.so
+        565088      1 55dfc4e858314f3d498441b08f90c6bf906b46db     0 bin/linux64/libvstdlib.so
+       1733648      2 b6fdcdfc0e5b742e6cbf0eb3dec0dadd8d5fe6aa     0 bin/linux64/materialsystem.so
+       1579096      2 a1571b04d3ff2a4d70f9a6952e29fce13abaf194     0 bin/linux64/replay.so
+        391640      1 59752e8dffc14527c7a4b3f37a43ae18f287bf47     0 bin/linux64/scenefilecache.so
+       4025232      4 cf2c7ab3b1c4a39bd0d494d34dce47db643f90a7     0 bin/linux64/ServerBrowser.so
+       1249712      2 3b7f5d318788b431ad28da7555805b7fa7540b6b     0 bin/linux64/shaderapidx9.so
+        395592      1 d2a8998088c6355ea0a5455cb8884294ce785137     0 bin/linux64/shaderapiempty.so
+       1196872      2 fa3f0c2327ea09e15f749bdc65d4d8faf36135e7     0 bin/linux64/shaderapivk.so
+        487704      1 4c252c3be56efb3a128b8fb0b8fb963763b587fa     0 bin/linux64/soundemittersystem.so
+       1209328      2 70fbb660d1bae617bbe17bbcb59beacc9baec1fa     0 bin/linux64/stdshader_dx9.so
+       1091104      2 6ebaddde61b9de4d9e05504d0db822470c6a0bea     0 bin/linux64/studiorender.so
+        379072      1 25e88f28cb11925753a28c7c12cc34e79f33ebdc     0 bin/linux64/vaudio_minimp3.so
+        650520      1 8d77736cbec14940fa5860fa44ddd5eeb3ba302e     0 bin/linux64/vgui2.so
+       3362256      4 c088dc1ccc8ff5d62455e42e5e5758321778dfb4     0 bin/linux64/vguimatsurface.so
+        387648      1 8a5d9d5be677bac5922fb852163d1c37691d54c7     0 bin/linux64/video_services.so
+       1823968      2 6b140ccbf4e6355b365534d8b78b62e4ad54b186     0 bin/linux64/video_source2wrapper.so
+       1948560      2 bf0fbc319cf43420d05c654228c02797c642e5bb     0 bin/linux64/vphysics.so
+       3170184      4 3a61b81600efdd722b3c0eb53130099045ce5689     0 bin/linux64/vphysics_rubikon.so
+        900408      1 34f36a48562451b25385d3d742980b9329f0502b     0 bin/linux64/vscript.so
+        787016      1 66f153741554249aeda8fc09e057b7bd2d159cd2     0 bin/linux64/vtex_dll.so
            110      1 d80a8cec4676fdc0f5467b2d67adcdefe83979eb     0 bin/sdkenginetools.txt
              0      0 0000000000000000000000000000000000000000    40 bin/x64
            122      1 5cf74712aa221e766d35e18088f744ea721be6a6     0 bin/x64/sdkenginetools.txt
@@ -83,8 +83,8 @@ Total bytes compressed : 338677360
        1323798      2 dcb306efc9faf450af6604a844b3d7460daf9ae5     0 hl2/media/valve.webm
              0      0 0000000000000000000000000000000000000000    40 tf
           3056      1 21e06ca61ba7babef6a4b6bc37826626043fe713    20 tf.sh
-      49351544     48 84474319daf27cf291b5c34f67fea4979840e519     0 tf/bin/linux64/client.so
-      30547456     30 4685c32ab8ddae379e1baa52fd19989119c7e5bb     0 tf/bin/linux64/server.so
+      49001744     47 0ff77ff12170e0d687e85579bd307ce4b44795f3     0 tf/bin/linux64/client.so
+      30193480     29 cffcee3e32315cc8844ee5529330888207f2c5f5     0 tf/bin/linux64/server.so
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
        5687549      6 ba3df06b936cc8d3eabea3a385c3c7990975c106     0 tf/media/cp_badlands.webm
@@ -112,4 +112,4 @@ Total bytes compressed : 338677360
        5757770      6 5dd1c280410e1856830aab5f5a0b6671eb7ee196     0 tf/media/tr_target_spy.webm
       13303046     13 0d647dc3e94859c622ee6759d006ce14f9b797b4     0 tf/media/vsh_intro.webm
       19025736     19 7308d4bf2fc541e0ac2161649c92d314b0b6fc67     0 tf/media/zi_intro.webm
-         16880      1 e7be350682da042e7a439bb1ea9a62e9c98ba226    20 tf_linux64
+         17016      1 5d83d74bca3b6b36737d1c5d28348feacb9ee967    20 tf_linux64

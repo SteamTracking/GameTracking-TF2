@@ -203,6 +203,7 @@ $X360
 %f: CUT\n
 %f: Compression succeeded.\n
 %f: Data validation successful.\n
+%f: Download failed - either data validation failed\n
 %f: Marking session for ditch!\n
 %f: NOT syncing because:\n
 %f: OnPlayerClassChanged()\n
@@ -589,7 +590,6 @@ $X360
 35CServerRecordingSessionBlockManager
 4CJob
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 7CMd5Job
 7CReplay
@@ -611,9 +611,8 @@ $X360
 <pre>
 ><a href=
 >[unknown]
-?333333
+>replay_%i
 ?replay\confirmquit.wav
-@%f: Download failed - either data validation failed\n
 @@#Replay_DL_Err_SI_Unknown
 @Validating
 A 'changelevel' or 'map' is required - recording will
@@ -1184,7 +1183,7 @@ Unlocking session %s\n
 Unmatched %s\n
 Unpause Replay rendering.
 Unrecognized component IDs %d %d %d, assuming YCbCr
-UnserializeEx
+UnserializeExInternal
 Unsupported JPEG data precision %d
 Unsupported JPEG process: SOF type 0x%02x
 Unsupported color conversion request
@@ -1337,6 +1336,7 @@ _txnal_cow_string_c_str(void const*)
 _txnal_logic_error_get_msg(void*)
 _txnal_runtime_error_get_msg(void*)
 _txnal_sso_string_c_str(void const*)
+a\v6C
 aa_enabled
 abort
 abort@GLIBC_2.2.5
@@ -1399,8 +1399,6 @@ byte
 bytes_downloaded
 calloc
 calloc@GLIBC_2.2.5
-cbrtf
-cbrtf@GLIBC_2.2.5
 char
 char16_t
 char32_t
@@ -1505,7 +1503,6 @@ encoding_quality
 end of file
 end of stream
 error loading %s\n
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 false
@@ -1526,6 +1523,8 @@ fileTypeString
 files
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fnFactory
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
@@ -1848,7 +1847,6 @@ replay\playoriginalreplay.wav
 replay\playperformance.wav
 replay\record_fail.wav
 replay\rendercomplete.wav
-replay_%i
 replay_%i_edit
 replay_add_fake_replays
 replay_block_dump_interval
@@ -1910,6 +1908,8 @@ replays.dmx
 replaysystem.cpp
 rmdir@GLIBC_2.2.5
 root
+roundf
+roundf@GLIBC_2.2.5
 rt+rld
 save_replay
 scale
@@ -1940,6 +1940,8 @@ source PNG not set
 spawn_tick
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 startFrame
 start_time
 static_cast

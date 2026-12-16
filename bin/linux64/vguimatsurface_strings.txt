@@ -63,6 +63,7 @@
 #base is NULL 
 #include
 #include is NULL 
+#var_
 #var_%s
 #vgui_TimeLeftMinuteSecond
 #vgui_TimeLeftMinuteSeconds
@@ -365,10 +366,11 @@ $vertexcolor
 29CKeyValuesDumpContextAsDevMsg
 3 - bottom-right
 3 - down & right
+333333
+333?333?
 40CProportionalIntWithScreenspacePropertyX
 40CProportionalIntWithScreenspacePropertyY
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 7Dragger
 7IConVar
@@ -385,6 +387,7 @@ $vertexcolor
 >[unknown]
 ?333333
 ?ComboBox
+?MenuBar
 ?N4vgui5ImageE
 ?vgui/cursors/arrow
 A magical prince
@@ -1000,6 +1003,7 @@ MatSystemTopPanel
 Matched '%s' -> '%s'\n
 MaterialSystemHardwareConfig012
 Maximum supported image dimension is %u pixels
+MbP?
 Memory leak: mempool blocks left in memory: %d\n
 MemoryBitmap
 Menu.ArmedBgColor
@@ -1008,7 +1012,6 @@ Menu.BgColor
 Menu.SeparatorColor
 Menu.TextColor
 Menu.TextInset
-MenuBar
 MenuBar.BgColor
 MenuBorder
 MenuClose
@@ -1388,7 +1391,7 @@ Unmatched %s\n
 UnpinnedCornerOffsetX
 UnpinnedCornerOffsetY
 Unrecognized component IDs %d %d %d, assuming YCbCr
-UnserializeEx
+UnserializeExInternal
 Unsupported JPEG data precision %d
 Unsupported JPEG process: SOF type 0x%02x
 Unsupported color conversion request
@@ -1626,8 +1629,6 @@ button_activation_type
 byte
 calloc
 calloc@GLIBC_2.2.5
-cbrtf
-cbrtf@GLIBC_2.2.5
 cellcolor
 center
 centerwrap
@@ -1730,7 +1731,6 @@ end of file
 end of stream
 english
 error loading %s\n
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 false
@@ -1750,6 +1750,8 @@ filtered
 firecommand
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fontconfig/fonts.conf
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
@@ -2105,6 +2107,8 @@ result
 rightText
 rmdir@GLIBC_2.2.5
 rotation
+roundf
+roundf@GLIBC_2.2.5
 runevent
 runeventchild
 scalable
@@ -2150,6 +2154,10 @@ southeast
 southwest
 sprintf
 sprintf@GLIBC_2.2.5
+sqrt
+sqrt@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 src_corner_height
 src_corner_width
 startFrame

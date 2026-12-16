@@ -21,7 +21,6 @@
 "ctrl"\t"1"\n
 "keycode"\t"%s"\n
 "shift"\t"1"\n
-#<smallcheckimage
 #FileOpenDialog_Cancel
 #FileOpenDialog_Col_Attributes
 #FileOpenDialog_Col_DateModified
@@ -450,7 +449,6 @@ $X360
 40CProportionalIntWithScreenspacePropertyX
 40CProportionalIntWithScreenspacePropertyY
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 7Dragger
 7IConVar
@@ -473,6 +471,7 @@ $X360
 ?ComboBox
 ?RunGameEngine005
 ?ServerContextMenu
+?smallcheckimage
 Accel
 ActivateItem
 ActiveGameName
@@ -1483,8 +1482,6 @@ bool
 brighttext
 broadcast
 button_activation_type
-cbrtf
-cbrtf@GLIBC_2.2.5
 cellcolor
 center
 centerwrap
@@ -1544,7 +1541,6 @@ droppable
 dulltext
 editable
 empty
-exp@GLIBC_2.29
 fg_image
 fgcolor
 fieldName
@@ -1556,6 +1552,8 @@ filtered
 filterinfo
 firecommand
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 frame_blGrip
 frame_bottomGrip
 frame_brGrip
@@ -1857,6 +1855,10 @@ south-west
 southeast
 southwest
 spectate
+sqrt
+sqrt@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 src_corner_height
 src_corner_width
 state

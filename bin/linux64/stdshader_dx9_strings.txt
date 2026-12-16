@@ -697,10 +697,10 @@ $texture2 texcoord transform
 2D map for warping specular
 2D rate to scroll $flowmap
 31CLightmappedGeneric_DX9_Context
+333333
 400.0
 4fff>fff>fff>fff>
 50.0
-5a\v6C
 6ConVar
 7IConVar
 7IShader
@@ -712,18 +712,15 @@ $texture2 texcoord transform
 <pre>
 =Core_DX90
 =ShadowBuild_DX9
-=bik_dx81
 >0123456789ABCDEF
 ><a href=
 >bIsModel
-?333333
 ?Cloud_dx9
-?Engine_Post_dx9
 ?MonitorScreen_DX9
 ?WindowImposter_DX90
+?bik_dx81
 ?floatcombine_autoexpose
 @333?
-@VortWarp_dx9
 @sky_dx6
 AA_ENABLE
 AA_QUALITY_MODE
@@ -733,8 +730,6 @@ ALPHACLIP
 AMBIENT_LIGHT
 ANIMBLEND
 APPROX_SRGB_ADAPTER
-ASky_HDR_DX9
-ASprite_DX9
 ATeeth_DX9
 Aftershock
 Aftershock_dx8
@@ -750,7 +745,6 @@ Animation Frame
 Animation Frame for $flashlight
 Apply tint by albedo (controlled by spec exponent texture
 BASEALPHAENVMAPMASK
-BEyes_dx9
 BICUBIC_LIGHTMAP
 BLURRY_REFRACT
 Base Texture Texcoord Transform
@@ -808,6 +802,7 @@ Core_dx80
 Cornea strength
 Cr Bink Texture
 CreateInterface
+Cweapon_sheen_pass_vs20
 DEBUG_LUXELS
 DECAL
 DEPTHBLEND not supported by bump mapped variations of vertexlitgeneric to avoid shader bloat. Either remove the bump map or convince a graphics programmer that it's worth it.\n
@@ -860,6 +855,7 @@ Enables cloak render in a second pass
 Enables weapon sheen render in a second pass
 End value for soft edges for distancealpha.
 Engine_Post
+Engine_Post_dx9
 Error
 Exponent for rim lights
 EyeGlint
@@ -870,6 +866,7 @@ Eyeball radius for ray casting
 Eyes
 Eyes_Overbright2
 Eyes_dx8
+Eyes_dx9
 FANCY_BLENDING
 FASTPATH
 FASTPATHENVMAPCONTRAST
@@ -948,7 +945,6 @@ IntroScreenSpaceEffect
 IsBoolSet( info.m_nSeparateDetailUVs, params )
 IsHDREnabled()
 JArray
-Kpyro_vision
 LIGHTING_PREVIEW
 LINEAR_INPUT
 LINEAR_OUTPUT
@@ -1205,10 +1201,12 @@ Shadow_DX8
 ShatteredGlass
 Silhouette color tint
 Sky_DX9
+Sky_HDR_DX9
 Special depth handling, intended for rendering bug workarounds for extremely close polygons
 Sprite
 SpriteCard_DX8
 Sprite_DX8
+Sprite_DX9
 Spritecard
 St10bad_typeid
 St11logic_error
@@ -1320,6 +1318,7 @@ VolumeClouds
 VolumeClouds_dx9
 VortWarp
 VortWarp_DX9
+VortWarp_dx9
 WARPINGIN
 WARPLIGHTING
 WATER_DX90
@@ -1619,8 +1618,6 @@ cable/cablenormalmap
 cable_ps20
 cable_ps20b
 cable_vs20
-cbrtf
-cbrtf@GLIBC_2.2.5
 center .5 .5 scale 1 1 rotate 0 translate 0 0
 center if the model in world space
 char
@@ -1744,7 +1741,6 @@ envmap frame number
 envmap mask
 envmap tint
 error with $spriteOrientation\n
-exp@GLIBC_2.29
 expansion bump map
 expansion wrinklemap
 eye_refract_ps20
@@ -1792,6 +1788,8 @@ floattoscreen_ps20
 floattoscreen_ps20b
 floattoscreen_vanilla
 flow map
+fmodf
+fmodf@GLIBC_2.2.5
 fogIndex
 fogType == MATERIAL_FOG_LINEAR_BELOW_FOG_Z
 fogType == MATERIAL_FOG_LINEAR_BELOW_FOG_Z && blendType != BT_BLENDADD && blendType != BT_BLEND && !bIsAlphaTested
@@ -2050,6 +2048,7 @@ pthread_mutex_unlock
 pthread_mutex_unlock@GLIBC_2.2.5
 pthread_once
 pyro_vignette_distortion
+pyro_vision
 pyro_vision_ps20
 pyro_vision_ps20b
 pyro_vision_ps30
@@ -2168,6 +2167,8 @@ sprite_vs20
 spritecard_ps20
 spritecard_ps20b
 spritecard_vs20
+sqrtf
+sqrtf@GLIBC_2.2.5
 start value for glow/shadow
 static_cast
 std::allocator
@@ -2375,7 +2376,6 @@ wcstombs@GLIBC_2.2.5
 weapon_sheen_pass_ps20
 weapon_sheen_pass_ps20b
 weapon_sheen_pass_ps30
-weapon_sheen_pass_vs20
 weapon_sheen_pass_vs30
 where to apply seamless mapping to the detail texture.
 whether or not to smoothly blend between animated frames

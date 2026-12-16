@@ -311,7 +311,6 @@ FileSystem_LoadSearchPaths: Invalid parameters specified.
 FmtStrVSNPrintf truncated to %d without QUIET_TRUNCATION specified!\n
 GAME
 GAMEBIN
-GCC: (SteamRT 10.3.0-3+steamrt3.1+bsrt3.1) 10.3.0
 GCC: (SteamRT 14.2.0-19~steamrt3.1+bsrt3.1) 14.2.0
 GLIBC_2.14
 GLIBC_2.2.5
@@ -628,7 +627,6 @@ download
 engine.lst
 engine.so
 executable_path
-exp@GLIBC_2.29
 falling back to legacy reslists system\n
 false
 false 
@@ -734,6 +732,7 @@ models
 mount@GLIBC_2.2.5
 open(%s) failed\n
 opendir@GLIBC_2.2.5
+pow@GLIBC_2.29
 pthread_cond_broadcast
 pthread_cond_broadcast@GLIBC_2.3.2
 pthread_cond_wait

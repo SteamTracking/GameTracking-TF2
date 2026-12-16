@@ -271,10 +271,10 @@ $X360
 23IConCommandBaseAccessor
 27IKeyValuesDumpContextAsText
 29CKeyValuesDumpContextAsDevMsg
+333333
 4fff>fff>fff>fff>
 5CVTex
 5IVTex
-5a\v6C
 6ConVar
 7IConVar
 8CFmtStrNILi256ELb0EE
@@ -285,7 +285,6 @@ $X360
 <pre>
 ><a href=
 >DLOPEN Error:%s\n
-?333333
 ABGR8888
 ARGB8888
 ATI1N
@@ -521,7 +520,7 @@ Unable to find %s. Solutions:\n\n1. Read https://developer.valvesoftware.com/wik
 Unable to read file %s!\n
 Unable to read file %s\n
 Unmatched %s\n
-UnserializeEx
+UnserializeExInternal
 Unsupported PSD color mode!\n
 Usage: vtex [-outdir dir] [-quiet] [-nopause] [-mkdir] [-shader ShaderName] [-vmtparam Param Value] tex1.txt tex2.txt . . .\n-quiet            : don't print anything out, don't pause for input\n-warningsaserrors : treat warnings as errors\n-nopause          : don't pause for input\n-nomkdir          : don't create destination folder if it doesn't exist\n-vmtparam         : adds parameter and value to the .vmt file\n-outdir <dir>     : write output to the specified dir regardless of source filename and vproject\n-deducepath       : deduce path of sources by target file names\n-quickconvert     : use with "-nop4 -dontusegamedir -quickconvert" to upgrade old .vmt files\n-crcvalidate      : validate .vmt against the sources\n-crcforce         : generate a new .vmt even if sources crc matches\n\teg: -vmtparam $ignorez 1 -vmtparam $translucent 1\nNote that you can use wildcards and that you can also chain them\ne.g. materialsrc/monster1/*.tga materialsrc/monster2/*.tga\n
 VBAllocTracker001
@@ -701,8 +700,6 @@ border
 bumpScale
 bumpscale
 byte
-cbrtf
-cbrtf@GLIBC_2.2.5
 char
 char16_t
 char32_t
@@ -754,7 +751,6 @@ dynamic_cast
 endframe
 error loading %s\n
 executable_path
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 false
@@ -766,6 +762,8 @@ filesystem_stdio
 flags
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
 fprintf
@@ -956,6 +954,8 @@ rename@GLIBC_2.2.5
 rendertarget
 resource
 rmdir@GLIBC_2.2.5
+roundf
+roundf@GLIBC_2.2.5
 scandir@GLIBC_2.2.5
 script
 scripts
@@ -986,6 +986,8 @@ spheremap_y
 spheremap_z
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 srgb
 ssbump
 startFrame

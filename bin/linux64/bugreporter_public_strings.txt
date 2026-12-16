@@ -390,7 +390,6 @@ dlsym
 dlsym@GLIBC_2.2.5
 double
 dynamic_cast
-exp@GLIBC_2.29
 false
 float
 fputc
@@ -472,6 +471,7 @@ obj_size
 operator
 operator 
 operator"" 
+pow@GLIBC_2.29
 pthread_cond_broadcast
 pthread_cond_broadcast@GLIBC_2.3.2
 pthread_cond_wait
@@ -650,7 +650,6 @@ wcsncpy
 wcsncpy@GLIBC_2.2.5
 wcstombs
 wcstombs@GLIBC_2.2.5
-zD<br>
 {default arg#
 {lambda
 {parm#

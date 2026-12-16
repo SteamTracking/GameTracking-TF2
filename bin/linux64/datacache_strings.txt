@@ -372,6 +372,23 @@ MaterialReplacementListHeader_t
 MaterialSystemHardwareConfig012
 Memory leak: mempool blocks left in memory: %d\n
 MeshHeader_t
+Model %s has invalid attachments!\n
+Model %s has invalid bone %d on attachment %d!\n
+Model %s has invalid bone %d on hitbox %d in set %d!\n
+Model %s has invalid bone %d on ik chain %d!\n
+Model %s has invalid bone controller %d!\n
+Model %s has invalid bone controllers!\n
+Model %s has invalid bone count %d!\n
+Model %s has invalid chain %d on ik autoplay lock %d!\n
+Model %s has invalid flex controllers!\n
+Model %s has invalid flex count %d!\n
+Model %s has invalid hitbox sets!\n
+Model %s has invalid hitboxes in set %d!\n
+Model %s has invalid ik autoplay locks!\n
+Model %s has invalid ik chain count %d!\n
+Model %s has invalid links on ik chain %d!\n
+Model %s has invalid parent %d on bone %d!\n
+Model %s has invalid pose parameter count %d!\n
 Model %s has mismatched .vvd + .vtx files!\n
 Model %s not a .MDL format file!\n
 Model %s not found and %s couldn't be loaded
@@ -693,7 +710,6 @@ entryphase
 event
 eventsindexed
 exitphase
-exp@GLIBC_2.29
 eyeballindex
 eyeposition
 fadeintime
@@ -1030,6 +1046,7 @@ posindex
 posscale
 posscaleindex
 posttransform
+pow@GLIBC_2.29
 pretransform
 procindex
 proctype

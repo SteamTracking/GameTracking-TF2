@@ -2078,7 +2078,6 @@ double
 dynamic_cast
 echo !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"\n
 echo ERROR: must set fs_target=targetpath (ie. "set fs_target=u:\destdir")!\n
-exp@GLIBC_2.29
 externalFileAttribs
 extraFieldLength
 failed to read %d bytes\n

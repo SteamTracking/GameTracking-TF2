@@ -844,7 +844,6 @@ $vertexcolor
 (bogus value %d)
 (class %s): Out-of-range value (%f / %f) in SendPropFloat '%s', clamping.\n
 (gain %1.3f : dist ft %1.1f) 
-(knN
 (missing)
 (missing), 
 (no name)
@@ -1125,6 +1124,7 @@ $vertexcolor
 .sys
 .tgz
 .vbs
+.vcs
 .vdm
 .vmf file
 .vpk/
@@ -2153,6 +2153,7 @@ $vertexcolor
 16CVEngineServer22
 16CVProfGraphPanel
 16CWorldRenderList
+16IChangeFrameList
 16IClientStatsTime
 16ICommandCallback
 16IDataCacheClient
@@ -2401,7 +2402,6 @@ $vertexcolor
 1897
 1898
 1899
-18:51:37
 18CAsyncWavDataCache
 18CAudioMixerWaveMP3
 18CAudioOutputStream
@@ -2547,6 +2547,7 @@ $vertexcolor
 1997
 1998
 1999
+19:20:11
 19CAreaPortalsUIPanel
 19CAudioSourceMemWave
 19CBudgetHistoryPanel
@@ -2873,7 +2874,6 @@ $vertexcolor
 <no file>
 <null>
 <pre>
-<s_OverlayMutex
 <shouldn't see this>
 <slot:userid:"name">\n
 = %i bits (%i bytes)\n
@@ -2894,19 +2894,18 @@ $vertexcolor
 ?Need to rebuild map to get bumped lighting on material %s\n
 ?ServerUploadGameStats001
 ?[%8.3f] hitch on %s:%s:%d:%d\n
+?audio/private/snd_mix.cpp
 ?bench_start
 ?cl_soundscape_flush
-?disp_interface.cpp
 ?engine_no_focus_sleep
 ?fff?
-?gf0Bgf0B
 ?materials/
 ?sv_shutdown canceled.\n
-@<a href=<br>VProcessUtils001
+@333?
 @Decal textures
-@UUUUUU
+@P@<a href=<br>VProcessUtils001
+@snd_surround_speaker_pan_radial_weight
 A Source engine game is required to run mods\n
-A333?
 AABBTree_Ray
 AASamples
 ABGR8888
@@ -2958,7 +2957,6 @@ Adjust LOD of the last viewed texture +1 to inc resolution, -1 to dec resolution
 Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d
 After this many seconds without a message from a client, the client is dropped
 After this many seconds without receiving a packet from the server, the client will disconnect itself
-Agl_lightmap.cpp
 Alias a command.
 Alias name is too long\n
 Alien Swarm
@@ -3044,7 +3042,7 @@ Available settings:\n
 Average framerate: %.2f\n
 Average the next N frames.
 Avg Calls   + Time + NoChild
-B16IChangeFrameList
+B(knN
 BASE_PATH
 BFound %d matching games\n
 BGR565
@@ -4152,7 +4150,7 @@ Debug test scripts.
 DebugMenu
 DebugOptions
 DebugTextureInfo001
-Dec  7 2026
+Dec 15 2026
 Decal static props test
 Decal_Init()
 Decal_Shutdown()
@@ -6783,6 +6781,7 @@ Server logging data to file %s\n
 Server logging disabled.\n
 Server logging enabled.\n
 Server name     : %s\n
+Server network tables differ from the client's.\n
 Server password for entry into multiplayer games
 Server replay init failed
 Server requested disconnect
@@ -6875,7 +6874,6 @@ Setup file '%s' doesn't exist in subdirectory '%s'.\nCheck your -game parameter 
 SetupArrayProps_R: array prop '%s' is at index zero.
 SetupClientSendTableHierarchy: missing SendTable '%s' (referenced by '%s').\n
 SetupClientSendTableHierarchy: missing table name for prop '%s'.
-SetupClientSendTableHierarchy: server marked '%s/%s' collapsible but the client RecvProp is not.\n
 Severity not set!\n
 Shader_BuildDynamicLightmaps
 Shader_DrawChains
@@ -7315,6 +7313,7 @@ The server is using sv_pure 0.  (Enforcing consistency for select files only)\n
 The server is using sv_pure 1.  (Custom pure server rules.)\n
 The server is using sv_pure 2.  (Fully pure)\n
 The server operator has added you to the banned list.\n
+The server's network tables differ from your game's. Make sure your game is up to date.\n
 This Steam account does not own this game. \nPlease login to the correct Steam account
 This Steam account is being used in another location\n
 This can be used to force the value of cl_predict for connected clients (only while they are connected).\n   -1 = let clients set cl_predict to anything\n    0 = force cl_predict to 0\n    1 = force cl_predict to 1
@@ -7537,7 +7536,7 @@ UnpinnedCornerOffsetY
 Unrecognized LZMA data\n
 Unrecognized component IDs %d %d %d, assuming YCbCr
 UnserializeDMX: Unable to open file "%s"\n
-UnserializeEx
+UnserializeExInternal
 UnserializeKeyValue:: not supported\n
 UnserializeLeafList
 UnserializeModelDict
@@ -8014,7 +8013,6 @@ ZoomStayout
 \nConsole History (reversed)\n\n
 \nCurrent server edicts:\n
 \nCurrent sv_pure value is %d.\n
-\nF%u
 \nHost_Error: %s\n\n
 \nHunk Memory Used:\n
 \nPaged Pool\nprev PP PAGES: used: %lu, free %lu\nfinal PP PAGES: used: %lu, free %lu\n
@@ -8048,7 +8046,6 @@ ZoomStayout
 \t4:\tFILESYSTEM_WARNING_REPORTALLACCESSES_READ\n
 \t5:\tFILESYSTEM_WARNING_REPORTALLACCESSES_READWRITE\n
 \t6:\tFILESYSTEM_WARNING_REPORTALLACCESSES_ASYNC\n
-^Ghit surface has no samples\n
 _%i%s
 _CL_ParsePacketEntities
 _ExitOnFatalAssert
@@ -8282,7 +8279,6 @@ attributes
 audio/private/audio_stream.cpp
 audio/private/snd_dev_common.cpp
 audio/private/snd_dma.cpp
-audio/private/snd_mix.cpp
 audio/private/snd_mp3_source.h
 audio/private/snd_wave_data.cpp
 audio/private/snd_wave_mixer.cpp
@@ -8408,8 +8404,6 @@ cachefile_%s
 calloc
 calloc@GLIBC_2.2.5
 cancelselect
-cbrtf
-cbrtf@GLIBC_2.2.5
 cdll_engine_int.cpp
 cellcolor
 centerwrap
@@ -8636,7 +8630,6 @@ d1_town_03
 d1_trainstation_01
 d1_trainstation_02
 d1_trainstation_03
-d?snd_surround_speaker_pan_radial_weight
 dB drop: %1.4f \n
 da_DK
 danish
@@ -8752,6 +8745,7 @@ disabledfgcolor2_override
 disconnect;
 disconnect\n
 disp_dynamic
+disp_interface.cpp
 displaystring
 divide = %2.5f \n
 dl_iterate_phdr
@@ -8881,9 +8875,6 @@ exec valve.rc\n
 exec: couldn't exec %s\n
 execing %s\n
 executable_path
-exp2f
-exp2f@GLIBC_2.27
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 explorer.exe
@@ -9115,6 +9106,7 @@ getsockname
 getsockname@GLIBC_2.2.5
 getsockopt
 getsockopt@GLIBC_2.2.5
+gl_lightmap.cpp
 gl_rsurf.cpp
 gl_warp.cpp
 gotoframe
@@ -9142,6 +9134,7 @@ help:  no cvar or command named %s\n
 highlight selected
 history label
 hit material "%s"\n
+hit surface has no samples\n
 hl1mp
 hl2.exe
 hl2://%s
@@ -10271,12 +10264,8 @@ room_type
 room_type %i\n
 root
 rotation
-rpt_client_enable
-rpt_connect
-rpt_download_log
-rpt_password
-rpt_screenshot
-rpt_server_enable
+roundf
+roundf@GLIBC_2.2.5
 rpt_vprof_time
 rsa_public_key
 rt+rld
@@ -10290,6 +10279,7 @@ s_CommandBufferMutex
 s_MsgData.entityMsg.m_DataOut
 s_MsgData.userMsg.m_DataOut
 s_NetChannels
+s_OverlayMutex
 s_PendingSockets
 sample_lighting usage: lightprobe <base file name> [cubemap dimension]\n
 sampleposition

@@ -170,7 +170,6 @@
 *ZN4SQVM47FindAllClosuresForFunctionBySourceAndLineNumberER8sqvectorI11SQObjectPtrEPKcxE11CHackerator
 ++CCUNG
 ++CCUNG%s: __pos (which is %zu) > __size (which is %zu)
-++CCUNGN9__gnu_cxx20recursive_init_errorE
 , or } expected
 ,%03d
 -sqdbg_superverbose
@@ -211,7 +210,6 @@
 23IConCommandBaseAccessor
 4SQVM
 4fff>fff>fff>fff>
-5a\v6C
 6ConVar
 6SQBlob
 7IConVar
@@ -320,6 +318,7 @@ LengthSqr
 MakeNamespace
 N10__cxxabiv115__forced_unwindE
 N10__cxxabiv119__foreign_exceptionE
+N9__gnu_cxx20recursive_init_errorE
 N9__gnu_cxx24__concurrence_lock_errorE
 N9__gnu_cxx26__concurrence_unlock_errorE
 NATIVECLOSURE
@@ -633,8 +632,6 @@ case
 castf2i
 casti2f
 catch
-cbrtf
-cbrtf@GLIBC_2.2.5
 ceil
 char
 char16_t
@@ -709,7 +706,6 @@ error parsing remove breakpoint
 error parsing remove watch
 error parsing the string
 escape
-exp@GLIBC_2.29
 expected '%c'
 expected '%s'
 expected ')'
@@ -732,6 +728,10 @@ float
 float expected for the specified format
 floor
 flush
+fmod
+fmod@GLIBC_2.2.5
+fmodf
+fmodf@GLIBC_2.2.5
 foreach
 found func %s -> %p\n
 fputc
@@ -1047,6 +1047,8 @@ split
 sprintf
 sprintf@GLIBC_2.2.5
 sqrt
+sqrtf
+sqrtf@GLIBC_2.2.5
 srand
 srand@GLIBC_2.2.5
 stack overflow, cannot resize stack while in a metamethod

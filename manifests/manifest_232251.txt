@@ -1,37 +1,37 @@
 Content Manifest for Depot 232251 
 
-Manifest ID / date     : 8702716862905135084 / 12/11/2026 22:53:22 
+Manifest ID / date     : 8964826635153812585 / 12/16/2026 01:30:51 
 Total number of files  : 302 
 Total number of chunks : 759 
-Total bytes on disk    : 607448509 
-Total bytes compressed : 416900576 
+Total bytes on disk    : 607143357 
+Total bytes compressed : 416894080 
 
 
           Size Chunks File SHA                                 Flags Name
              0      0 0000000000000000000000000000000000000000    40 bin
-        930456      1 5560a94cadff15bffd64d9a2980461519e3480c2     0 bin/AdminServer.dll
+        930456      1 64255ccc736c01880684c6bf23cb35e9b8b7511a     0 bin/AdminServer.dll
         345338      1 315e64dbc0c5469df9c4e80e955097e66e25bbec     0 bin/base.fgd
         233760      1 d51ab5d0d3e6566275ed7b57524e32e5d2ffc84f     0 bin/binkw32.dll
-        385688      1 35a9011ad102cf2508eb09b616758dbbdd341288     0 bin/bsppack.dll
-        410264      1 3185068af5a827c61b920dce487b3286411ed761     0 bin/bspzip.exe
-        200344      1 f480b01d7b6cb136d01136ef69724b0210a41eb3     0 bin/bugreporter.dll
-        225944      1 42ab403834ab3892dfeab5b1ae2a84d64ca8100f     0 bin/bugreporter_filequeue.dll
-        177304      1 f84bb94f4218b22b5fc6a67f1c4b2b6c4ad7e774     0 bin/bugreporter_public.dll
-        253592      1 951016164604af959d867458cb2943a2347e9fe8     0 bin/captioncompiler.exe
+        385176      1 264a98134d3f4566ddcdf503f2fe4577500af286     0 bin/bsppack.dll
+        409752      1 498f047155bebba738ca600f194549126093b065     0 bin/bspzip.exe
+        200344      1 fdebbe482d92fa95b4eb67775b1b137d9eb78929     0 bin/bugreporter.dll
+        225944      1 d34ef5cdeba53ede45ac0b8b92ba356b655bee87     0 bin/bugreporter_filequeue.dll
+        177304      1 036238ec11aa7e3672cda620e5d0baa18c144c9b     0 bin/bugreporter_public.dll
+        253592      1 c5d766cfc832766f281c055660fe5c2f287f1218     0 bin/captioncompiler.exe
            244      1 cee520816b5e5ec72c4a5f4c8fc85915c76222c5     0 bin/check_sdk_env.bat
          21063      1 21a3bec4365df8aefa96ec20a03b5dce49a6d303     0 bin/CmdSeq.wc
-        297624      1 a94ea0b957460af5e6a18a045df06a49cb427fee     0 bin/datacache.dll
+        300184      1 7d04d0b049292a8ff450518ef329cbd8a12a0117     0 bin/datacache.dll
        1040384      1 eed9c674fba7caf6ea2ec1dd45dfdb981bd65e3e     0 bin/datamodel.dll
         102400      1 79a20deacff599531e313eacff7564dadcb2445d     0 bin/demoinfo.exe
         712704      1 96d17dded640b85596433b9e667211647fff3a81     0 bin/dmserializers.dll
-        591000      1 03d5f95a3c8ee18e6491b6f54f310b4f75448ad1     0 bin/dmxconvert.exe
-       1614488      2 702536a5b512755315a40409fb5be355ba348998     0 bin/dmxedit.exe
+        591512      1 a6ad3bedda1ae1c94a810d1ed750894a4257aeb4     0 bin/dmxconvert.exe
+       1614488      2 ad88e8a0621304579fd6303c41e956c42e606d7b     0 bin/dmxedit.exe
        3870734      4 41ede31d6f33ef943a18e3320766d68844bfd231     0 bin/dxvk_d3d9.dll
-       3074712      3 ad1417f219a9c8080ed86ae6fb54b6d1af14215d     0 bin/elementviewer.exe
-       4328088      5 cd2ed0231084caab1e3ff2fd19b7a2983feefb01     0 bin/engine.dll
+       3074200      3 6fcbbc0068881a1531a82ab406c0f003b9fa92ed     0 bin/elementviewer.exe
+       4328600      5 39f7bc1aca961a0ed5eb508ae67b1b1afc18367d     0 bin/engine.dll
            278      1 380df65a9307733539dda25f494153ae9400bd75     0 bin/Faceposer.bat
-       2122392      3 595e3f6e362d702a6cac8eabb307cc0edac06301     0 bin/FileSystemOpenDialog.dll
-        695960      1 5bf1179ea9f9687313eec95714a1f4ccd329219b     0 bin/FileSystem_Stdio.dll
+       2122392      3 b427645aa5c7de9ea40df97d7e5328ed2f17d674     0 bin/FileSystemOpenDialog.dll
+        695960      1 29c4e9660d096991120814aa52c36567089ed0c9     0 bin/FileSystem_Stdio.dll
           3126      1 cab5db6f5e545e474ddb1393f0039d35e414e91e     0 bin/filters/add1x1.ico
           3126      1 2b4fa33231fd2335b33b7b234c7d192a7283a40d     0 bin/filters/add3x3.ico
           3126      1 a95973a60895aa2bb46bcdf4552977a74a4709a4     0 bin/filters/add5x5.ico
@@ -46,24 +46,24 @@ Total bytes compressed : 416900576
            630      1 386bc0c44df62895c881da0929f24d39c5a7ef9e     0 bin/filters/raiseto1x1.ico
           3126      1 ff7dab6fd2f9d65bf7d100e835b7840c52847a76     0 bin/filters/raiseto5x5.ico
           3126      1 6f54ae3d3f454a5c8fb5cca77ed7a65068ea05e2     0 bin/filters/smooth3x3.ico
-       2075288      2 5436c3f382b3f3d62f5821b1c59056120fab039c     0 bin/GameUI.dll
-        282264      1 fd300d5274d9051a3b2c0ac2a4ccabfb32cd4fd2     0 bin/glview.exe
+       2075288      2 fe8ce9cc6007dcc315c968fbf7a42eb8ca632c99     0 bin/GameUI.dll
+        281752      1 9e0a00536727b63e40d6ca52a0bbb977b838c83f     0 bin/glview.exe
         207606      1 ecf24829bda72017509024d7682ef4450978dbb2     0 bin/halflife2.fgd
            266      1 9557808134ea182e800517f722311a7dbda68aad     0 bin/Hammer.bat
-        225944      1 70f68476dbbb54c1a733433befa55f15e4cd13cb     0 bin/hammer.exe
-       5862552      6 ee9b41a67a0c53fbeee313b65a094b936e930c90     0 bin/hammer_dll.dll
-        273560      1 dfea68624e49e963cce6d18019a0eb22d5b97349     0 bin/haptics.dll
-        787608      1 6c34eb56a4be4c51189de44a46a3d61ea7460c08     0 bin/height2normal.exe
+        225944      1 47e1cdeb97a91efe907d5c18c7e9b4a4444d97a9     0 bin/hammer.exe
+       5863064      6 1fadca2a1813d4770410f62982a7da717c90e343     0 bin/hammer_dll.dll
+        273560      1 eca17ddc596cca55e2deb59cda0c789cc5bf7734     0 bin/haptics.dll
+        786584      1 cd44cbec192a54d483ee055412793a7c84f2b044     0 bin/height2normal.exe
          29926      1 a735b29513f36bb290603fa411069088e4cb476f     0 bin/height2normal.ico
-        798872      1 ce74837682269ced31d13cdeca3f051a1ce78d67     0 bin/height2ssbump.exe
-       1673880      2 9087abb9f5b87886c311defea52f990a8f5d8b0e     0 bin/hlfaceposer.exe
+        798360      1 991cf53dee53a0f2f0238d0a40201ea63f1f5768     0 bin/height2ssbump.exe
+       1673368      2 3621890d361ed81fa9f79015a825c2411e4ffee3     0 bin/hlfaceposer.exe
            267      1 ee2bc51ebc79f02dd35412b36b3157fac4a7a505     0 bin/HLMV.bat
-        567960      1 df233a373b50c56fa2108fb6b5613304681261f8     0 bin/hlmv.exe
+        567448      1 58d9d0246a7943e50f46978ae851652276c3afbd     0 bin/hlmv.exe
        9955112     10 63e1df7559eda81c8c0869f7f2144f553f94dd03     0 bin/icudt.dll
       10899456     12 96ac598192327ac271eb499b43f3fda37bf58be8     0 bin/icudt42.dll
-        217752      1 3f0ab59b6e176d4682a225cb0e9c4763bda5354f     0 bin/inputsystem.dll
-       2033816      2 1a77af194f17e34ce7d5f7050015b1b01281cba9     0 bin/itemtest.com
-        237208      1 f97777c14fa7cdcd52bad8b3a8553d4c478b6295     0 bin/launcher.dll
+        217752      1 519674809c862ea61ab2e4ac5ccfc3a55ff8760f     0 bin/inputsystem.dll
+       2034840      2 6da88561e9ef42b337db947814b6b12c730bc71e     0 bin/itemtest.com
+        237208      1 856e7fbb4824751cc415459e263bf49a571a120e     0 bin/launcher.dll
         323584      1 2a8159c57d0fcce2c71c3125aa90583c3276b85b     0 bin/libcurl.dll
        7382912      8 a0ab635a20431b1792eb4547693c87b636621f4c     0 bin/libfbxsdk.dll
         801215      1 cdad1cdc088f8212185a36afeba392634f8bf1c7     0 bin/libfontconfig-1.dll
@@ -71,11 +71,11 @@ Total bytes compressed : 416900576
        2185677      3 3d08d87e19da0a71b6c7e92e2b6f70ad385cdf86     0 bin/libharfbuzz-0.dll
          81920      1 405cd7839dd839679af5b97228e9b136397c114f     0 bin/libsasl.dll
        2447781      3 d0e6eec0522cd99b1241c51afe1b95436fe4adc3     0 bin/libxml2-2.dll
-       1499800      2 162bf97ebc0f1316ae0d791f0246ef2718eabc8d     0 bin/MakeScenesImage.exe
-       1309848      2 44804abfa778ea867bdc7fdf16db31b104ec49bd     0 bin/MaterialSystem.dll
-        178840      1 79f17524dcae6356cfa414da8d372e1157b30e9c     0 bin/mdllib.dll
-        799384      1 38758b10844b4bd01f3488c18dce74975ca3817a     0 bin/mksheet.exe
-        328344      1 91514f948f32994caf74fa52bba042056c894850     0 bin/motionmapper.exe
+       1500824      2 42ddf39f32ffab39263d63777a06c132e65916f0     0 bin/MakeScenesImage.exe
+       1310360      2 1a5b21241fb58aef62d2b577c90d5b004fd5b734     0 bin/MaterialSystem.dll
+        178840      1 69d5450da916729545c660fc81ec2f5ed6134c4d     0 bin/mdllib.dll
+        798872      1 c6728faf7967e822eb6181d33f09e8a20a575534     0 bin/mksheet.exe
+        327832      1 4784bae590b19c1b60ea8986ca0d9b781593364f     0 bin/motionmapper.exe
            759      1 73a2f39f504fcb27a004b078544f58323fa84733     0 bin/motionmappertemplates/default.mmt
           1142      1 1ec876164c5502535e53e12160c6f5e09bd3e815     0 bin/motionmappertemplates/rootLock.mmt
           1356      1 38554033ebbef624c6585036be9c9804fe6a130d     0 bin/motionmappertemplates/template1.mmt
@@ -97,113 +97,113 @@ Total bytes compressed : 416900576
          19744      1 46b2df8a9556e4332b1ed2c3bc267258dde2b046     0 bin/msssrs.flt
         160032      1 0979d8be180494832e357bf96a6cc8ea0ab420ef     0 bin/mssvoice.asi
         348160      1 d5502a1d00787d68f548ddeebbde1eca5e2b38ca     0 bin/msvcr71.dll
-        118936      1 fc848ab1ada603d5143f3a1047242632d5a70021     0 bin/mysql_wrapper.dll
-        782488      1 186c1fff3f3985494cc2bd152a301eba731f8d92     0 bin/normal2ssbump.exe
+        118936      1 e61e2fbb6374f53ee1fd10e7ffe2e28a66704e11     0 bin/mysql_wrapper.dll
+        781976      1 9e754ac449ac121b2b8f3f56cf94db9fa46d49c6     0 bin/normal2ssbump.exe
          65312      1 12893fbec342151321532d6af7ce564a79d5a594     0 bin/openvr_api.dll
-        693912      1 74626429f845bd75a93e3014ca10bfa7e89be9a2     0 bin/pfm2tgas.exe
+        693400      1 19e0108aca749faec3648e56956fce108ceea9c5     0 bin/pfm2tgas.exe
              0      0 0000000000000000000000000000000000000000    40 bin/phonemeextractors
         471040      1 2fc94466e52a9b979feee8549d1db3ecd737c91a     0 bin/phonemeextractors/ims_helper.dll
-        202392      1 b35835027a32bedb5967157cbbdc64e3a8188a4c     0 bin/phonemeextractors/phonemeextractor.dll
-        202904      1 208631ba1cb4f6c3f783cc367461c526a9a5c720     0 bin/phonemeextractors/phonemeextractor_ims.dll
-       3106968      3 dfa87a0bfd0bf4d981c6c4a85738920d5cf4a917     0 bin/qc_eyes.exe
-        964760      1 d6edd735a50f4eb032ab356bce5d2a1f3c7c58a8     0 bin/replay.dll
-        170648      1 e893dd4a4446118062bb3afa15d87ea45681c04b     0 bin/scenefilecache.dll
+        202392      1 287c8271be7d167c402977c5c71a1883115bc2e0     0 bin/phonemeextractors/phonemeextractor.dll
+        202904      1 86a98c6834dfb2ac5887fd235437f5e0e9fd17fc     0 bin/phonemeextractors/phonemeextractor_ims.dll
+       3106968      3 bcc368d00a102b3ebdc128b0d6f4225cae3935bf     0 bin/qc_eyes.exe
+        964760      1 fa2e1256fbe7631cef4800cc74cc880bed8dbf1f     0 bin/replay.dll
+        170648      1 fa8c642e0288fa30d3494d524341221d7e82f689     0 bin/scenefilecache.dll
            110      1 d80a8cec4676fdc0f5467b2d67adcdefe83979eb     0 bin/sdkenginetools.txt
         781600      1 299e597a800b8181de8d7805bb63c0d1c15b3537     0 bin/SDL2.dll
-        983704      1 645b3a8dbe4d1977232ff5aae5dba56d305506b7     0 bin/ServerBrowser.dll
-        214168      1 d7f0b528a5c58328045639e9ec1d97f0c8ce9131     0 bin/serverplugin_empty.dll
+        983704      1 7b7ac3a42c05429f5db7d86c21f651ea5b91df61     0 bin/ServerBrowser.dll
+        213144      1 8ab063ba075cff62997ab6d6d398c0ae77be2371     0 bin/serverplugin_empty.dll
            588      1 b2a14fadef9f3f8dcad8c05a4c87f1c4d99673a4     0 bin/set_sdk_env.bat
-       1016984      1 42a2150acd8fd2037414d4b7ab4792780c561910     0 bin/shaderapidx9.dll
-        124568      1 a74dfa2ae9a8105e285f24a87b522ee99a0ca1e9     0 bin/shaderapiempty.dll
-       1013400      1 cf2b2746e08c931e8727513bcfcccf343421c470     0 bin/shaderapivk.dll
-        162968      1 fe729b825be477f376fb6854dc00127310c973d9     0 bin/shadercompile.exe
-        489112      1 005843b58fd64334ada8b5b9c29901300d8d37cb     0 bin/shadercompile_dll.dll
+       1016472      1 15a6dfe546f3bd36f066411efa6dfe50fda6ce3e     0 bin/shaderapidx9.dll
+        124568      1 08f1ee1dcad6e45033948383f069972c53b20b9e     0 bin/shaderapiempty.dll
+       1012888      1 ecbc2863eca351982e39f9bcfed5b33722878d45     0 bin/shaderapivk.dll
+        162968      1 284a1912aa4fb425876503dd6a0705e4869c5615     0 bin/shadercompile.exe
+        489112      1 04f11a796f85a3b59c600d85fe35bec2b32880e0     0 bin/shadercompile_dll.dll
         622592      1 95646090d2674956b9d3ccdceb1bff7906d8640f     0 bin/sixense.dll
         294912      1 abc69f8e8b5f65ea3ae712440ed1d8df2e0c92f8     0 bin/sixense_utils.dll
-        213656      1 dce2b661d8ce221c3e31f78fe5cbd95f6dd413f6     0 bin/SoundEmitterSystem.dll
-        226968      1 379c2be3e51ebf4157fb1594a773fa6c266ca240     0 bin/soundsystem.dll
+        213656      1 0733c47d994318ab466ca74f0c702a24769f53b7     0 bin/SoundEmitterSystem.dll
+        225432      1 2f404cf0cb5d3c4dbcf35a95933680e3ed49a927     0 bin/soundsystem.dll
         187200      1 5a0fcc44ce39e03bdcde1c30b95c8c75da89cea1     0 bin/sourcevr.dll
-        229016      1 b912f6806f210cfc665f7b06cbfe09f6059b5046     0 bin/splitskybox.exe
-        222360      1 10ee106e4862b6b2706e010754f2a2f042451484     0 bin/stdshader_dbg.dll
-        300184      1 26fc96fbb9944587d27a3f6f998894af8a64f344     0 bin/stdshader_dx6.dll
-        232088      1 b3f6a73a5173a42c23b414a57cf90f1930c0d539     0 bin/stdshader_dx7.dll
-        418968      1 e1b471c8bdbeacda956a38e2e0fd16c1caea6c95     0 bin/stdshader_dx8.dll
-        642712      1 51dbc7c69315eb6af0b62fb0e14ec1c056d5e9c3     0 bin/stdshader_dx9.dll
+        229016      1 9a258f924773c694cd82deb41507e240a3e1172d     0 bin/splitskybox.exe
+        221848      1 b304b6a691ec56e5a0a9acbf297eab37721f7799     0 bin/stdshader_dbg.dll
+        299672      1 15365630d64a2fc7ece656d73b4cbb462545117b     0 bin/stdshader_dx6.dll
+        231576      1 580464427fc44b229495322fa9c690824eae1822     0 bin/stdshader_dx7.dll
+        418456      1 723afe885a66c6d6072201eaaf464842cc61bbb2     0 bin/stdshader_dx8.dll
+        641688      1 fa9e308d725fc80b381db7d00e5f0491f938069f     0 bin/stdshader_dx9.dll
         513216      1 e29e3d33d5e39823b4e85397d8a5abdf36c91e0b     0 bin/steamerrorreporter.exe
        2777472      3 c797e71a16b391c0fc0ed0050ce20f0b53de1f78     0 bin/steamnetworkingsockets.dll
         266600      1 16ed4d83b41a490a1143f5b055b1934639dcb455     0 bin/steam_api.dll
-       1725080      2 9ffab44edd98738d68cc2effca213dc37611e40a     0 bin/studiomdl.exe
-        561304      1 225ce2b83f41b311d68d9e327ee382403f305308     0 bin/StudioRender.dll
+       1724568      2 defd479d9b8c9cd2ef4c9d007819085fccdbade0     0 bin/studiomdl.exe
+        560792      1 73432304f09309c53f9d79552da0507d3d2f38f6     0 bin/StudioRender.dll
          75264      1 6e9f2caac35139b6809a039c2ca97e60c99de1ff     0 bin/telemetry32.dll
-        407192      1 8a6bc722f03bf9817a4884397d24c57b15d7439a     0 bin/texturecompile_dll.dll
+        407192      1 9d7edde737bcc352f3f75048b92e91a612592c56     0 bin/texturecompile_dll.dll
         125503      1 811efaab912d17195209fdb2269f1d3bb553da07     0 bin/tf.fgd
-        332952      1 d05018ded550cdc8cb455d829529fbd3465147c6     0 bin/tier0.dll
+        332952      1 f73b1f1389735a26d6f6d125f5214c692e8b46ad     0 bin/tier0.dll
              0      0 0000000000000000000000000000000000000000    40 bin/tools
-       1472152      2 f730afc2d854d36794374f71ea5e24b34723db6c     0 bin/tools/commedit.dll
-       3586200      4 b43e916802994e5c5ce8d10ccc997f1ff353cc72     0 bin/tools/pet.dll
-       3177624      4 1696e67512325228f7f9dbb1b508856d1e0ecc97     0 bin/tools/vmt.dll
+       1472152      2 2de1718071b5bc2b108e655ac5ee32ebd91c7fc4     0 bin/tools/commedit.dll
+       3586712      4 a967e54f41beecaf3f1bec8e32c78c81cc4f55ad     0 bin/tools/pet.dll
+       3177112      4 b131d1f9d55e0e6f7bb495621bd39cf48b2110f8     0 bin/tools/vmt.dll
              0      0 0000000000000000000000000000000000000000    40 bin/tools/x64
-       3639448      4 a4448a31e32abce36b90b602128feccb6d27f423     0 bin/tools/x64/actbusy.dll
-       2001560      2 e8ff65dbecabddc171c5a17ab1b8c10e75c85910     0 bin/tools/x64/commedit.dll
-       1770136      2 cad58a00f181bd74ea6c2d01207dda3ac19508d7     0 bin/tools/x64/gameevents.dll
-       4137624      4 876578188057e1cb6f373bbd5c9f6967f3534a73     0 bin/tools/x64/pet.dll
-       1753240      2 362209cacd56daf19dc18a6246bf5989191c1776     0 bin/tools/x64/sampletool.dll
-       1931928      2 6fce25dfae6bf8ed6e6018d7fa58e5fa892813d5     0 bin/tools/x64/vcdblock.dll
-       3644056      4 ce299f234062450db0f2c65d6700922978889ff6     0 bin/tools/x64/vmt.dll
-        117400      1 7c8d01533572b1b3e0235861dba6394bb7258fcc     0 bin/unicode.dll
+       3637912      4 21594ed12071a05f6c21034e87744977ab8e9836     0 bin/tools/x64/actbusy.dll
+       2002072      2 ecee0c68e1aba8bc1c6257b43e82a6b7ccfabe2d     0 bin/tools/x64/commedit.dll
+       1770136      2 a563c58f64b251058956680140f4fc4c85a7ae3e     0 bin/tools/x64/gameevents.dll
+       4136600      4 40a75b25742a06129f6bb11bde9ec33735be96df     0 bin/tools/x64/pet.dll
+       1753752      2 475f351da5221658e0f71bc17542086e7786c6d1     0 bin/tools/x64/sampletool.dll
+       1932440      2 9a0a57d9c765f994754db6f282bcdcaa26a07b49     0 bin/tools/x64/vcdblock.dll
+       3640984      4 0be5e99f069d37a184bca13d79f1ee0cf2b5e5c0     0 bin/tools/x64/vmt.dll
+        117400      1 b2db2719d44b2ba8af2279fc3ffda98fabc10ed3     0 bin/unicode.dll
         245408      1 d8d88ea7083aee9c40f6fdc6c56451a018d21a83     0 bin/unicows.dll
-         94360      1 825a2744e7b141fdf5109f334ec977e66f353ccd     0 bin/unitlib.dll
+         94360      1 6a4bb34a09226e3877564feab4caecba77d274f5     0 bin/unitlib.dll
         125440      1 1f3060e0299b9c594c465bbbe56c823f38298ac6     0 bin/valvedeviceapi.dll
-        204440      1 42061fca11abe31227bc20702fd193aa516d1a8f     0 bin/vaudio_celt.dll
+        204440      1 1efc27a29f4a8ddd9b8f97c2b49ff038a9f71242     0 bin/vaudio_celt.dll
         120640      1 1edede1bf1a3fc9be37d40f231ab0e2469d3faba     0 bin/vaudio_miles.dll
-        137880      1 503b984cec60b948c2b067125f652a5bbf3a8145     0 bin/vaudio_minimp3.dll
-        318104      1 b9a5ee25e353fd5366bb9db6bb20ae5f3dc797a3     0 bin/vaudio_speex.dll
-       1336984      2 28e2fe395a711300fd8c0ac9b6bf3a7d6f90b051     0 bin/vbsp.exe
-        365720      1 40020be26f9deca252f58018ef3d6d7d1ed7079b     0 bin/vbspinfo.exe
-        929432      1 0850ff989691387799e348ca985f3fae602dcefe     0 bin/vgui2.dll
-       1414296      2 75fd3da2275a79a66846d9f849a1f1c03e66349a     0 bin/vguimatsurface.dll
-        192152      1 c3d8a2860bcefb10952eb275d341ee0049608496     0 bin/video_bink.dll
+        137880      1 bcfdce7e2ac36ee5227390bca79bd6f062610041     0 bin/vaudio_minimp3.dll
+        318104      1 35f716222908c7212d8642b0adae438da76146d2     0 bin/vaudio_speex.dll
+       1337496      2 d70b6e94f87beec5ec9e6d1a6479b074995609a4     0 bin/vbsp.exe
+        365208      1 57537828630547a40683fc11ad8f1287d41a74c9     0 bin/vbspinfo.exe
+        929432      1 28ef914fee367ffa38d1264ebaabea508cc32f64     0 bin/vgui2.dll
+       1414296      2 7a715c7dbbede9615bf037d6f892969977a475c8     0 bin/vguimatsurface.dll
+        192152      1 a88437348151c13bbe7fe7b21a7790cf82ebb02f     0 bin/video_bink.dll
         193688      1 108162da672ddca9ffecbeab8b7003568b0e03f8     0 bin/video_quicktime.dll
-        173720      1 1588b79fa141b055fc04a4b93c9e0bddbaafdfba     0 bin/video_services.dll
-        979096      1 f3aac15f6916fba3852054bec4dfdc94b2a08cf5     0 bin/vphysics.dll
-        695960      1 87936dfc28dc4dd7bdb8736e8a42ae6c4798e8e7     0 bin/vpk.exe
-        163480      1 b7e9bc5a7c0cf2276d69e9f558c96fbd187f8e3a     0 bin/vrad.exe
-       1493144      2 3a9d91c22b02cd81c99fc82643b299f2126bd1a2     0 bin/vrad_dll.dll
-        468632      1 5417792c1dcd587753a79b3201e8c62accc659a2     0 bin/vscript.dll
-        243864      1 90cc9c151d18ade25c9ebb3b588694a85a0e9d91     0 bin/vstdlib.dll
+        173720      1 b73e4a9c8956645fc4cc4459cd3e8277fd6cef76     0 bin/video_services.dll
+        980120      1 e2e53f59b5eb041c33d6da46dac46f8f07fbd10b     0 bin/vphysics.dll
+        695448      1 d324f3428642be1387f6b96576b1d8164c175926     0 bin/vpk.exe
+        163480      1 56732e2887a361275da0eb76dff15c5a59d09948     0 bin/vrad.exe
+       1493656      2 d0ca19020c40f4a3046d8f15575f9c1abefda89d     0 bin/vrad_dll.dll
+        468632      1 55da3baf776b85561ee308e352f76a2c100acd82     0 bin/vscript.dll
+        243864      1 d4aa454cdbc3e07fe9ef30ab882d3629679aaa55     0 bin/vstdlib.dll
            240      1 317e895099903e6cb2fc4ceda0ab5a6fb4ce4e0b     0 bin/vtex.bat
         368640      1 9aa2c712acfe23c857abda02d4563a6d458bd01e     0 bin/vtex.dll
-        152728      1 90c0df564c261da7e8e880cf996154592902444b     0 bin/vtex.exe
+        152728      1 28b85e588b0ef1e4b0cd4c9f7a13d899c1264f3a     0 bin/vtex.exe
          29926      1 9631ffdfb1508420c51800a605bade7a2413beb3     0 bin/vtex.ico
-        906392      1 5a1dc8d54c90caa55a43591b218912a5a24304ef     0 bin/vtex_dll.dll
-        800920      1 7e73b405d148b79bf599f5426fa314508e2aeb73     0 bin/vtf2tga.exe
-        152728      1 dde83a8dcbdff333305959791fa3aad9430afc58     0 bin/vvis.exe
-        596632      1 daa2cdae0bc41f8b081fcefbb4b7fe5d1c372069     0 bin/vvis_dll.dll
+        906904      1 9f9ac4539e5f144954f95bbe168c14c1dbe8eb0b     0 bin/vtex_dll.dll
+        801432      1 895aaa4eea589648299a5615f997d55844dd34ac     0 bin/vtf2tga.exe
+        152728      1 48dba23d13fb48d3931a0cea70d227eec2f132e3     0 bin/vvis.exe
+        596120      1 90543b5241be95d509aa98f3474dd0030a5c0f3b     0 bin/vvis_dll.dll
              0      0 0000000000000000000000000000000000000000    40 bin/x64
-        467608      1 350d30e10508f33269742a544833a1d27ccd9353     0 bin/x64/bsppack.dll
-        507544      1 121973aa24fa350b3289598bf456b84c8f847036     0 bin/x64/bspzip.exe
-        286360      1 629db5a89992348f4f30352b2eaf9ad6df6dd122     0 bin/x64/bugreporter_filequeue.dll
-        226456      1 505ad1ff4f9a92ffbe2794fac73d127964cf4215     0 bin/x64/bugreporter_public.dll
-        320664      1 97a0610d19457251cbbe3ac68105f250931a8032     0 bin/x64/captioncompiler.exe
-        393368      1 34b96e518a8050ea61da646f0e7318ea5c510219     0 bin/x64/datacache.dll
-       1628312      2 708880ccad4abd22608f77df4059b8be20c7438f     0 bin/x64/dedicated.dll
-        783512      1 4f6346508eef662447f6cfc45504314c7e8e9153     0 bin/x64/dmxconvert.exe
-       2177176      3 bc869eeaace8ca9261693ecc3ea46be14d24b779     0 bin/x64/dmxedit.exe
+        467608      1 6d1e860cd803b5acd8a1e9b0ca482fe59adbb5e8     0 bin/x64/bsppack.dll
+        507544      1 ec5338c13b344d3461c0f31a3a3b6aa20eb9a1de     0 bin/x64/bspzip.exe
+        286360      1 beced1470b8f2da2073f194542736a901ac72f32     0 bin/x64/bugreporter_filequeue.dll
+        226456      1 6406a787e6171f081d19ac89a58a5eb7475a305a     0 bin/x64/bugreporter_public.dll
+        320664      1 9efec3b0a1a938966057ec1243d24239fa53bfdf     0 bin/x64/captioncompiler.exe
+        395928      1 3da248b68cbca21759b5be6a12e18b35a9cb05f8     0 bin/x64/datacache.dll
+       1628312      2 bb4a9fd490cb861cf54cdaea79c3b0902f011e41     0 bin/x64/dedicated.dll
+        784024      1 1830eeb8b9d3fd6ecaa030159eaac9910cf81ecb     0 bin/x64/dmxconvert.exe
+       2178200      3 c92ebaba920354297f21bfb13fabff5e7aaef0d1     0 bin/x64/dmxedit.exe
        3493902      4 fa3854a9c07fbe44f2a2de1333be4f096dad05bc     0 bin/x64/dxvk_d3d9.dll
-       3498136      4 4d4da8c8572956ef8999a1eb10224fe212ee71d1     0 bin/x64/elementviewer.exe
-       5089432      5 cda56f09eca271ce0740bf32758b9fbf0a4ed5fc     0 bin/x64/engine.dll
-       2705048      3 14eccf08c5245e122dbee6cd4fa9d5bece3be4c3     0 bin/x64/FileSystemOpenDialog.dll
-        877208      1 8bcae7e9b729c1a7b24142e6a61a245509dd89ef     0 bin/x64/filesystem_stdio.dll
-       2087576      2 4189404fe19ba11e6d47c7dfc347f34f95dcf8e3     0 bin/x64/GameUI.dll
-        335000      1 24a23d434dbf471f8c4e6bee568583a82c96628c     0 bin/x64/glview.exe
-        294552      1 9c1f503d6e6453c73f57cb352b10c1ebbcf28d4d     0 bin/x64/hammer.exe
-       6695064      7 3637265c8b951af4704861c1d1c74b18c6a59ba9     0 bin/x64/hammer_dll.dll
-        339096      1 b5eb63aeba00dd790cd9a3f8c97541b3b1f01cb5     0 bin/x64/height2normal.exe
-        351896      1 0b0530ac8a4a489c48ae0275b15742335aef1374     0 bin/x64/height2ssbump.exe
-       2196120      3 097d663fddb20758109e0b747c401600325bda02     0 bin/x64/hlfaceposer.exe
-        714392      1 2f767f9caf7ae5c9c657c794469753191cea2929     0 bin/x64/hlmv.exe
-        252568      1 70ce9bd1bcaed6ae0e8225f97e44e11cf9484d2e     0 bin/x64/inputsystem.dll
-        304280      1 009505ea1b43d133dab390360d584f0643ff4284     0 bin/x64/launcher.dll
+       3495576      4 fd7cdf9266f444a0f1ff8ae646030fc114579601     0 bin/x64/elementviewer.exe
+       5089944      5 d0479d7ded1314d081ebf638f4dd0de3ba0b911e     0 bin/x64/engine.dll
+       2705048      3 7a10ed192e3f6f1fa93d44f0585484391a8d573a     0 bin/x64/FileSystemOpenDialog.dll
+        877208      1 7774a86c3a5e790ed5d81ac11954ccd1f555db93     0 bin/x64/filesystem_stdio.dll
+       2077848      2 27a00a5c3b7c7c6b44affb199c48e87b6a05bd17     0 bin/x64/GameUI.dll
+        335000      1 ab3201bf6c5cb9db559b491c921b1846e14ebc63     0 bin/x64/glview.exe
+        294552      1 8627517314a0ced72755ff0ad075aeb164870225     0 bin/x64/hammer.exe
+       6697112      7 a0a1589b434086385e6abd458c893d96a183bf40     0 bin/x64/hammer_dll.dll
+        339096      1 2dfc1aad63644473e6340e2c280b3075293ae2c4     0 bin/x64/height2normal.exe
+        351896      1 c96ae00a8f84d6261d37713ad741e59c3fdc7a26     0 bin/x64/height2ssbump.exe
+       2196632      3 ae4791b5cfbc1983f634c8cfc5dfcfe0e40a186e     0 bin/x64/hlfaceposer.exe
+        714904      1 ca1759f389e309259306ecf3e1dcd8010a9868cb     0 bin/x64/hlmv.exe
+        252568      1 7fde100a861d85f22f79c346669825ea217b61b9     0 bin/x64/inputsystem.dll
+        304280      1 40e7c9595b917c3df28dd3dbaa53ef201770bec7     0 bin/x64/launcher.dll
        6627176      7 49b2ad8a4e67451776d9c4e62c7aaf62a51e9735     0 bin/x64/libavcodec-58.dll
        1847656      2 612200abbd317ae2c2173e52248cb5bcdcf6a9a1     0 bin/x64/libavformat-58.dll
         756584      1 8949c887bd27fe265d1b4df08eb2d86cc74695a5     0 bin/x64/libavresample-4.dll
@@ -214,74 +214,74 @@ Total bytes compressed : 416900576
        2092948      2 3d35c61d3856e1c21cdc528c483312d12047c10c     0 bin/x64/libharfbuzz-0.dll
        1283432      2 9867b4ab6b1a430242eae51aa2b1700a1ace4a2e     0 bin/x64/libswscale-5.dll
        2423793      3 4219e70c2cbe041f21a7adaead1f765bc289973b     0 bin/x64/libxml2-2.dll
-       1305752      2 9316d9335f9bc4e5449aabd0f9dc4ffc4cb5876a     0 bin/x64/MakeScenesImage.exe
-       1032344      1 75e3d9a679e06f1502ae88330da5e2579bf5c934     0 bin/x64/materialsystem.dll
-        227480      1 951a096fe8b0530c6d298a2095bd2ba0ac2e430c     0 bin/x64/mdllib.dll
-        350872      1 236699d36b85b387de89a50d67e9028c7b6bec05     0 bin/x64/mksheet.exe
-        395416      1 bbce70367c97b39960d91f3ab7f7082f9aa197c7     0 bin/x64/motionmapper.exe
+       1307288      2 b61b2f816bac45d24764c4b5ff547ab5005c1ce0     0 bin/x64/MakeScenesImage.exe
+       1033368      1 8c50766b5f93a410e37cd425fe3ec846b025881f     0 bin/x64/materialsystem.dll
+        227480      1 ed5a22ddf44c7623140b1f7053dce83da89f7194     0 bin/x64/mdllib.dll
+        350872      1 c26eab6f841eab38440e5d2814eb7ea552ffa152     0 bin/x64/mksheet.exe
+        395416      1 b7c59d01c2146c7f4fb38797bc31563acfda5cc0     0 bin/x64/motionmapper.exe
         226912      1 562c1e7e4d79f1b5fe572f792548fd3616d2c27f     0 bin/x64/networksystem.dll
-        330904      1 70f395b3a2e5f60f5ecbf556f83a84edbfc872e5     0 bin/x64/normal2ssbump.exe
-       8087704      8 bd62b43d3e40a42f3a5fdef3f8637d136efec697     0 bin/x64/p4lib.dll
-        240792      1 4028b865f963fc93f95ce9b183199a4a4151b054     0 bin/x64/pfm2tgas.exe
-       3694744      4 dda91c6069457d8bd9ab890ee94e7dd0cf4fcb74     0 bin/x64/qc_eyes.exe
-        199832      1 61584a9a6bfe57a094e7e565ee2ac910ac7f69c9     0 bin/x64/remoteshadercompile.exe
-        607384      1 e806ad06b8a21ca2866894b11179aaf07546876d     0 bin/x64/replay.dll
-        214168      1 1c069203908f24b06bb6e03bcf2c46521407acd4     0 bin/x64/scenefilecache.dll
+        330904      1 a8519d79f778f431da6f8b0094dcb55cbba765fd     0 bin/x64/normal2ssbump.exe
+       8087704      8 c32bdc6bd589a1e9c430cbf0a8d7319b4c952de6     0 bin/x64/p4lib.dll
+        240792      1 af6400f4a54c2d29b9de94339577a395d8aabc7b     0 bin/x64/pfm2tgas.exe
+       3694744      4 5ce843dc72fff118a5e17c152bd4f3bd11761987     0 bin/x64/qc_eyes.exe
+        199832      1 5cb4214d54cb2a2c7f6ee440ba819f7f01658716     0 bin/x64/remoteshadercompile.exe
+        607384      1 5691ee7d9423c4c744aa5a3c8fae4c1064ecfa68     0 bin/x64/replay.dll
+        214168      1 b45428043221d52de00c80ee0e96ebbb3d56c487     0 bin/x64/scenefilecache.dll
        2500096      3 fd645add0a7117463b88d10b74c3ea250faebbcc     0 bin/x64/SDL2.dll
-       1303192      2 e81e3eba2f9beb65112f1e84352e4522c47fd25d     0 bin/x64/ServerBrowser.dll
-        247960      1 eb3926bb1d10fbcf5d56533a46c97d085b43e76c     0 bin/x64/serverplugin_empty.dll
-        675480      1 d7feb3158a7a03b010eadd0002684072b89e3b68     0 bin/x64/shaderapidx9.dll
-        165528      1 6dce89e87fbb790f18d5921d2b16cb5adb29e01e     0 bin/x64/shaderapiempty.dll
-        660632      1 deb5e28c44296d5e74c9dd83aa7dfeb5431615ba     0 bin/x64/shaderapivk.dll
-        222360      1 96ed84f5c1983c0b58963fd4465eb19a66a1f8de     0 bin/x64/simdtest.exe
-        273560      1 7d6908d172d01d4ca131b3f27ae4afdac15af4f2     0 bin/x64/soundemittersystem.dll
-        267928      1 ef059653b41f49a4324961baed8507b83222d084     0 bin/x64/soundsystem.dll
-        290456      1 c77109a213d9d07d2a96eb50413bfc3097eb00e1     0 bin/x64/splitskybox.exe
-        262296      1 a57aa34aa9351346a41156f84537412270c87575     0 bin/x64/stdshader_dbg.dll
-        370840      1 621e8195bdb48bbc4b7cad63cb6a71ab55da3091     0 bin/x64/stdshader_dx6.dll
-        275608      1 00803f959211fc997e21bfbf15b7f8922b0317f6     0 bin/x64/stdshader_dx7.dll
-        533144      1 6749a1064773212dd7b2e5fdd4d7f85ad58a2dd0     0 bin/x64/stdshader_dx8.dll
-        802968      1 557f876cf403976748a2580c3ce9866a8b05b8ff     0 bin/x64/stdshader_dx9.dll
+       1303192      2 98afcfd686826d0c9980c6a4b0f669e3540179d6     0 bin/x64/ServerBrowser.dll
+        247960      1 781d5cf6154ef56fdf85559a48d8ad6612333040     0 bin/x64/serverplugin_empty.dll
+        675992      1 2ee3fbbc8e97eb8bb39218c2e7850445d595dc16     0 bin/x64/shaderapidx9.dll
+        165528      1 890f45b13bb24876458ae474bd85a485ef044e81     0 bin/x64/shaderapiempty.dll
+        660632      1 9dae99f8dfb10e351402164444d0ce1c1d2a5466     0 bin/x64/shaderapivk.dll
+        222360      1 763f0b15cbf4b0c55675d64ae592988b67f9faae     0 bin/x64/simdtest.exe
+        273560      1 5344bb99cf5bc773e1b460ffd661ce92f6ebc9d1     0 bin/x64/soundemittersystem.dll
+        267928      1 bf195bbeffde57fbaa08726d731fcd2130a48128     0 bin/x64/soundsystem.dll
+        290456      1 202571ffef5044c271cabf3d2a9e77854cc7164c     0 bin/x64/splitskybox.exe
+        262296      1 943b55c56eea23d77e87874fee3f5a8e2a08da75     0 bin/x64/stdshader_dbg.dll
+        370840      1 868a9ad5e75ecc7ecd8ba6cbedc450bd9417df3c     0 bin/x64/stdshader_dx6.dll
+        275608      1 e2275c4ef219766ff567fb1731caebf8dbbbe78a     0 bin/x64/stdshader_dx7.dll
+        533144      1 96a5b3ae72bca8f08a50530b881064b3079a9fbd     0 bin/x64/stdshader_dx8.dll
+        802968      1 bfa54a40802e5d59983123ad2c64e3432b52674d     0 bin/x64/stdshader_dx9.dll
         298856      1 40d0ae44e090db49b2309fb152fbd3e11124a376     0 bin/x64/steam_api64.dll
-       2288792      3 5239e2eb2927238b951e83c17ee58f8c1987e10e     0 bin/x64/studiomdl.exe
-        646296      1 668decdc4484253ebe3d7735c5bb3c121b2700ff     0 bin/x64/studiorender.dll
-        416920      1 894ac06672a60dd2207ef09ed1d54b9b0b04e41e     0 bin/x64/tier0.dll
-        153240      1 e23e17046f82be3af64a1c579a6d230d90c948dc     0 bin/x64/unicode.dll
-        124568      1 e88ca877e0cc0fddcaf39ed25f1495de22cfcc66     0 bin/x64/unitlib.dll
-        280728      1 0b51f9763dee01189b4ccc8dd24408ccc9a919b3     0 bin/x64/vaudio_celt.dll
-        180888      1 ddd3b1cd97d3dcd7ce5735c8b39eac6284446a1c     0 bin/x64/vaudio_minimp3.dll
-       1085080      2 c3b95d87ca2d609e10dde6ce1261f57805313245     0 bin/x64/vbsp.exe
-        445592      1 9b787873f243fa6ca5c795f68a94ce4ef9105e2f     0 bin/x64/vbspinfo.exe
-        542360      1 962a33c9299677e7785306dad0cbc4b51a4a3736     0 bin/x64/vgui2.dll
-       1198232      2 7f5e7cf2cd0987d11de31018acb1757c1b69aef6     0 bin/x64/vguimatsurface.dll
+       2289304      3 df2718c80d9f2b4da9b54a03ec573a3a08eb499d     0 bin/x64/studiomdl.exe
+        646296      1 a7779995da40801043cf0acad718ffdbbf2f6245     0 bin/x64/studiorender.dll
+        416920      1 7d32225405609d323f5443650885b72fa5e3933c     0 bin/x64/tier0.dll
+        153240      1 fc4ebdc26e1feb67567333a0ed1380c9355a8a18     0 bin/x64/unicode.dll
+        124568      1 ed5aff3f8c48d6070c3b5a0eee1dbcb6cec7eb83     0 bin/x64/unitlib.dll
+        280728      1 1146fd83a0e1e69696409cc3384d01f0a9f07c7d     0 bin/x64/vaudio_celt.dll
+        180888      1 017905e2517ffb4053c5bca5477220b17a3bf244     0 bin/x64/vaudio_minimp3.dll
+       1086104      2 9db22122387a8c2bd81dcb32a758d265bcb2107f     0 bin/x64/vbsp.exe
+        445592      1 122ebc051e24628087b9e6f6340f621789eec1cc     0 bin/x64/vbspinfo.exe
+        542360      1 8e0bc6aa15ae2e4357e733ff48b46a3470dc9dd8     0 bin/x64/vgui2.dll
+       1198232      2 b444feb74b5ed09c15a2a3877858a9ffe9e1a697     0 bin/x64/vguimatsurface.dll
        4610448      5 6e02ca508c3fcbd7972475e7b1530d0a2dfa12c3     0 bin/x64/video64.dll
-        219800      1 806bc81cc770e25907a942b0dbc966679872499c     0 bin/x64/video_services.dll
-        243864      1 515e74cb5233868b0351c47c6c4ce7d42eef839c     0 bin/x64/video_source2wrapper.dll
-       1276568      2 d28c4760a8bf1788d3e36508776148266d55a650     0 bin/x64/vphysics.dll
-       1630872      2 998c757b9ea7a874d4c397b618fce3062b1ee210     0 bin/x64/vphysics_rubikon.dll
-        847000      1 d2ab86f70e9fc0ce4322f5c39bef82812de6e349     0 bin/x64/vpk.exe
-        206488      1 f9ee2abe1d587f69e0a3073a0560fd06ee2142d0     0 bin/x64/vrad.exe
-       1059992      2 3ad1cb3e98078b22470f8e217d33f6457bc2bc47     0 bin/x64/vrad_dll.dll
-        607896      1 093225075645d99c30f70e00d98d566da8630029     0 bin/x64/vscript.dll
-        322712      1 cf96160b7f8ded3809cf8e684bb65f3f35e104d3     0 bin/x64/vstdlib.dll
-        194200      1 b224a0c6cff9c3281908e2619f9eeb93ebacc220     0 bin/x64/vtex.exe
-        495256      1 c06f90c7eb0dfddf9c74caeabdabdc3ea7550f6a     0 bin/x64/vtex_dll.dll
-        363160      1 385140e6c9f5648010dbf470aba4c596dc524af1     0 bin/x64/vtf2tga.exe
-        194200      1 be234a7ed0d9604ed40d30efeb74f2b54c3eadf9     0 bin/x64/vvis.exe
-        510616      1 747ae2b0e592812ee3fa0893af2ba0315720948e     0 bin/x64/vvis_dll.dll
+        219800      1 9cf5ed0fb039d17117062c711a4a18ac11118e69     0 bin/x64/video_services.dll
+        243864      1 8e8a8e7109732dd6f2029a46b7e9eeaa625d7bd0     0 bin/x64/video_source2wrapper.dll
+       1279640      2 58ae9abb6a4ceaf08acc8223cb1d185c9bd5b4b2     0 bin/x64/vphysics.dll
+       1646232      2 c8809e8d7ca40257542958d124d8a9e0c769000b     0 bin/x64/vphysics_rubikon.dll
+        847000      1 42bcbcc84fac9807efab2227348e1c09d2a58a2d     0 bin/x64/vpk.exe
+        206488      1 90bbb5216b554276ad92ff19484e66a149a4615f     0 bin/x64/vrad.exe
+       1060504      2 40e096f29bcd1b11a98bcd1b2969cfc1dd417331     0 bin/x64/vrad_dll.dll
+        607896      1 3d4d8fc729fc7bc14b84a18828ce0f7b6a4458a0     0 bin/x64/vscript.dll
+        322712      1 a9ce4db2fa6b3ad0330a1bbc0a8b16bc6b559fa4     0 bin/x64/vstdlib.dll
+        194200      1 4c9794b8587473d3ae304777aa5d689f48ec9fb9     0 bin/x64/vtex.exe
+        496280      1 00bc0d0ccaf16a24d3eb7b911187f5e4f4620e39     0 bin/x64/vtex_dll.dll
+        364184      1 6fb6134cec063f72fd403209ce18040ab2633665     0 bin/x64/vtf2tga.exe
+        194200      1 0804af04cc03b9fc4974c4aeb5f039401254aaa7     0 bin/x64/vvis.exe
+        510616      1 6dd8c346687d5ef49f739b12c440024e5ffc084f     0 bin/x64/vvis_dll.dll
          68888      1 78447c8fc4633b86d3cea374fb619fb53e9f9ad7     0 bin/xinput1_3.dll
              0      0 0000000000000000000000000000000000000000    40 hl2
              0      0 0000000000000000000000000000000000000000    40 hl2/media
       14672796     14 147516b55c21423be284cb3d7657260743ac42a2     0 hl2/media/valve.bik
        1323798      2 dcb306efc9faf450af6604a844b3d7460daf9ae5     0 hl2/media/valve.webm
              0      0 0000000000000000000000000000000000000000    40 tf
-        165016      1 6858053a090b2eb997f7be7e46ebbe22c045a04f     0 tf.exe
+        165016      1 e2d6f165d996b0438490853dd683abc2b3805841     0 tf.exe
              0      0 0000000000000000000000000000000000000000    40 tf/bin
-      14455960     14 5adc72d4e02105fe76bc907e24754338ad964840     0 tf/bin/client.dll
-      11518616     11 3cbea263af158a3dcc48708af858f0ddb9bbb251     0 tf/bin/server.dll
+      14378136     14 b6714e274f211b31a0008e7cfc538a59e82419ea     0 tf/bin/client.dll
+      11435672     11 d2cf9d18e8736bbb27e2d334791d127fbddfa780     0 tf/bin/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/bin/x64
-      18684056     18 c4b22c4ade11a9773a7862debb3cee8d3212f656     0 tf/bin/x64/client.dll
-      15273112     15 2449f1b07fef55ef0cce3bdc5f5672c263c25721     0 tf/bin/x64/server.dll
+      18609304     18 9691f8c9768c7352ca999618a4d62f8c2c320814     0 tf/bin/x64/client.dll
+      15192728     15 bc951802a6000bd2013b596ce3055b8f997212fb     0 tf/bin/x64/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
        5687549      6 ba3df06b936cc8d3eabea3a385c3c7990975c106     0 tf/media/cp_badlands.webm
@@ -309,4 +309,4 @@ Total bytes compressed : 416900576
        5757770      6 5dd1c280410e1856830aab5f5a0b6671eb7ee196     0 tf/media/tr_target_spy.webm
       13303046     13 0d647dc3e94859c622ee6759d006ce14f9b797b4     0 tf/media/vsh_intro.webm
       19025736     19 7308d4bf2fc541e0ac2161649c92d314b0b6fc67     0 tf/media/zi_intro.webm
-        180888      1 916cd5f27e155be2166f387667887f3acabeb405     0 tf_win64.exe
+        180888      1 789d7a88ae6557eaa94f46408c72bbb581023dc3     0 tf_win64.exe

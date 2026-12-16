@@ -43,6 +43,7 @@ $POSIX
 $WIN32
 $WINDOWS
 $X360
+$tI17IShaderDynamicAPI
 %%.%if%s
 %02x
 %A %b %d
@@ -301,7 +302,6 @@ $X360
 32 bit buffer (hack)
 333?
 4fff>fff>fff>fff>
-517IShaderDynamicAPI
 5IMesh
 6ConVar
 7CSDLMgr
@@ -320,7 +320,6 @@ $X360
 <pre>
 ><a href=
 >DLOPEN Error:%s\n
-?333333
 @CVShaderUtil001
 ABGR8888
 ALPHA %s CUBEMAP %s MIPCUBEMAP %s SQUAREONLY %s\n
@@ -579,6 +578,7 @@ If set, attempt to keep a persistent buffer for the LZMA decoder dictionary. Thi
 If this value is not -1, the material system will limit the amount of texture memory it uses in a frame. Useful for identifying performance cliffs. The value is in kilobytes.
 InputSystemVersion001
 Intel
+Invalid LZMA shader block\n
 JArray
 KeyValues Error: %s in file %s\n
 KeyValues.cpp
@@ -739,6 +739,9 @@ Shader %s is the wrong version %d, expecting %d\n
 Shader '%s' - All dynamic combos skipped. This is bad!\n
 Shader '%s' - Couldn't load combo %d of shader (dyn=%d)\n
 Shader API Driver Info:\n\nDriver : %s Version : %lld\n
+Shader block too large (%u)\n
+Shader combo index %d out of range\n
+Shader combo size %u exceeds block\n
 Shader specifying too-thin vertex format, should be at least %d bytes! (Suppressing furthur warnings)\n
 ShaderAPIDX8::CreateD3DTexture: D3DERR_INVALIDCALL\n
 ShaderAPIDX8::CreateD3DTexture: D3DERR_OUTOFVIDEOMEMORY\n
@@ -987,8 +990,6 @@ bool __gnu_cxx::__is_null_pointer<char const>(char const*)
 bool __gnu_cxx::__is_null_pointer<char>(char*)
 boolean
 byte
-cbrtf
-cbrtf@GLIBC_2.2.5
 ccs_create_convars_from_hwconfig
 char
 char16_t
@@ -1034,7 +1035,6 @@ dxsupport_override.cfg
 dynamic_cast
 dynamicib.h
 error loading %s\n
-exp@GLIBC_2.29
 expf
 expf@GLIBC_2.27
 failed to create shader\n
@@ -1051,6 +1051,8 @@ fgets@GLIBC_2.2.5
 final config:\n%s\n
 float
 float( %f )
+fmodf
+fmodf@GLIBC_2.2.5
 fopen64@GLIBC_2.2.5
 fopen@GLIBC_2.2.5
 fprintf
@@ -1383,6 +1385,8 @@ rename@GLIBC_2.2.5
 render/DrawIndexedPrimitive
 render/numPrimitives
 rmdir@GLIBC_2.2.5
+roundf
+roundf@GLIBC_2.2.5
 scandir@GLIBC_2.2.5
 script
 sdl_displayindex
@@ -1407,6 +1411,8 @@ sizeof
 sizeof...
 sprintf
 sprintf@GLIBC_2.2.5
+sqrtf
+sqrtf@GLIBC_2.2.5
 static_cast
 std::allocator
 std::bad_alloc
