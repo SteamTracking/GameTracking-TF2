@@ -145,7 +145,6 @@
  (unknown)
  ** DEFAULT DEVICE **
  - %s (%i)\n
- - 64 Bit
  - PARTIAL
  @Completed SourceTV demo "%s", recording time %.1f\n
  ALLREADY
@@ -4280,7 +4279,6 @@ Device_SpatializeChannel
 DialogVariables
 Didn't expect more than one scan
 DirTree
-Direct3D 9
 Directional
 Directory copy (%s)\n
 DirectoryCopy....\n
@@ -5965,7 +5963,6 @@ Open all portals
 OpenButton
 OpenColumnChoiceMenu
 OpenContextMenu
-OpenGL
 Opened sv_lan port %d\n
 Opened temporary file %s
 Opens initial menu screen and loads the background bsp, but only if no other level is being loaded, and we're not in developer mode.
@@ -7802,7 +7799,6 @@ Voice_Spatialize changing voice tweak entity from %d to %d\n
 Vox:  No caption for '%s'\n
 Vox: caption '%s'\n
 Vox: captionstream '%s'\n
-Vulkan
 WARNING! NET_CloseSocket: %s\n
 WARNING:  CL_FlushEntityPacket, %s
 WARNING:  Connection Problem

@@ -1,10 +1,10 @@
 Content Manifest for Depot 232251 
 
-Manifest ID / date     : 8964826635153812585 / 12/16/2026 01:30:51 
+Manifest ID / date     : 6771829385196807288 / 12/23/2026 17:22:01 
 Total number of files  : 302 
 Total number of chunks : 759 
-Total bytes on disk    : 607143357 
-Total bytes compressed : 416894080 
+Total bytes on disk    : 607162813 
+Total bytes compressed : 416904672 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -28,7 +28,7 @@ Total bytes compressed : 416894080
        1614488      2 ad88e8a0621304579fd6303c41e956c42e606d7b     0 bin/dmxedit.exe
        3870734      4 41ede31d6f33ef943a18e3320766d68844bfd231     0 bin/dxvk_d3d9.dll
        3074200      3 6fcbbc0068881a1531a82ab406c0f003b9fa92ed     0 bin/elementviewer.exe
-       4328600      5 39f7bc1aca961a0ed5eb508ae67b1b1afc18367d     0 bin/engine.dll
+       4328600      5 8cd090fac813bcda6a5f681aa1b98b13cb99f9d5     0 bin/engine.dll
            278      1 380df65a9307733539dda25f494153ae9400bd75     0 bin/Faceposer.bat
        2122392      3 b427645aa5c7de9ea40df97d7e5328ed2f17d674     0 bin/FileSystemOpenDialog.dll
         695960      1 29c4e9660d096991120814aa52c36567089ed0c9     0 bin/FileSystem_Stdio.dll
@@ -191,7 +191,7 @@ Total bytes compressed : 416894080
        2178200      3 c92ebaba920354297f21bfb13fabff5e7aaef0d1     0 bin/x64/dmxedit.exe
        3493902      4 fa3854a9c07fbe44f2a2de1333be4f096dad05bc     0 bin/x64/dxvk_d3d9.dll
        3495576      4 fd7cdf9266f444a0f1ff8ae646030fc114579601     0 bin/x64/elementviewer.exe
-       5089944      5 d0479d7ded1314d081ebf638f4dd0de3ba0b911e     0 bin/x64/engine.dll
+       5089944      5 441cd6ffb78c13221c0e46ca960161908a799c13     0 bin/x64/engine.dll
        2705048      3 7a10ed192e3f6f1fa93d44f0585484391a8d573a     0 bin/x64/FileSystemOpenDialog.dll
         877208      1 7774a86c3a5e790ed5d81ac11954ccd1f555db93     0 bin/x64/filesystem_stdio.dll
        2077848      2 27a00a5c3b7c7c6b44affb199c48e87b6a05bd17     0 bin/x64/GameUI.dll
@@ -277,11 +277,11 @@ Total bytes compressed : 416894080
              0      0 0000000000000000000000000000000000000000    40 tf
         165016      1 e2d6f165d996b0438490853dd683abc2b3805841     0 tf.exe
              0      0 0000000000000000000000000000000000000000    40 tf/bin
-      14378136     14 b6714e274f211b31a0008e7cfc538a59e82419ea     0 tf/bin/client.dll
-      11435672     11 d2cf9d18e8736bbb27e2d334791d127fbddfa780     0 tf/bin/server.dll
+      14381208     14 7fffaa8026f951827e499de2f9b9ac2b6daa04a6     0 tf/bin/client.dll
+      11439256     11 4281581d87a779507d7704bb163d89dff33d65d1     0 tf/bin/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/bin/x64
-      18609304     18 9691f8c9768c7352ca999618a4d62f8c2c320814     0 tf/bin/x64/client.dll
-      15192728     15 bc951802a6000bd2013b596ce3055b8f997212fb     0 tf/bin/x64/server.dll
+      18615960     18 8c37297fe0aab8f13d07d25a55c1a93d9262a6be     0 tf/bin/x64/client.dll
+      15198872     15 8d00b5dbd441d5664933a32efdfd1fbf3321c714     0 tf/bin/x64/server.dll
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
        5687549      6 ba3df06b936cc8d3eabea3a385c3c7990975c106     0 tf/media/cp_badlands.webm

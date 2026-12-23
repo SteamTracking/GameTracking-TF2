@@ -1233,6 +1233,7 @@ $var3
 %s,%s,%s,%s,victimclass:%s
 %s,Kill,,0,-1
 %s,damageammo:%s
+%s.%s
 %s.%s 
 %s.360%s
 %s.FootstepLeft
@@ -1736,6 +1737,7 @@ $var3
 .360
 .AIN File will *NOT* be updated. User Override.\n\n
 .AIN File will be updated\n\n
+.Hard
 .PLACEHOLDER_VALUE
 .dummy
 .foo = value".
@@ -14918,6 +14920,8 @@ Launch target: %s
 LaunchRockets
 Lava Pit
 Layer %s: Weight: %.2f, Cycle: %.2f
+Layer02
+Layer03
 Laying sticky bombs!
 Lazarus
 Lead
@@ -23309,6 +23313,7 @@ deadflag
 deadmodel
 deadringer_cheat_death
 death_flags
+debris_fade
 debug - disable trace query cache
 debug/debugempty
 debug_materialmodifycontrol
@@ -24519,6 +24524,7 @@ hand_scale
 handle_dummy
 handle_train_movement
 hap_HasDevice
+hardness
 hardware
 hardware%d
 has_slots
@@ -30646,6 +30652,7 @@ nb_update_framelimit
 nb_update_frequency
 nb_update_maxslide
 nb_warp_selected_here
+near_fade
 nearest
 nearz
 neck_trans
@@ -30999,6 +31006,7 @@ physics_constraints
 physics_debug_entity
 physics_entity_solver
 physics_highlight_active
+physics_impact_layers
 physics_main.cpp
 physics_npc_solver
 physics_prop_ragdoll
@@ -31879,6 +31887,7 @@ scripts/items/mvm_upgrades.txt
 scripts/mvm_level_sound_tweaks.txt
 scripts/mvm_level_sounds.txt
 scripts/objects.txt
+scripts/physics_impact_layers.txt
 scripts/playerclass_%s
 scripts/playerclasses/civilian
 scripts/playerclasses/demoman
@@ -32215,7 +32224,9 @@ speed_boost_on_hit
 speed_boost_on_hit_enemy
 speed_boost_on_kill
 speed_buff_ally
+speed_curve_max
 speed_forward_modifier
+speed_input_max
 speed_max
 speedfactor
 spell_batball_blue

@@ -1,10 +1,10 @@
 Content Manifest for Depot 232253 
 
-Manifest ID / date     : 2239682967704886972 / 12/16/2026 01:31:04 
+Manifest ID / date     : 3632054768722776843 / 12/23/2026 17:22:17 
 Total number of files  : 105 
 Total number of chunks : 485 
-Total bytes on disk    : 469251903 
-Total bytes compressed : 338582000 
+Total bytes on disk    : 469264191 
+Total bytes compressed : 338588176 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -22,7 +22,7 @@ Total bytes compressed : 338582000
         478192      1 1e24143d067caa23b5dc051a35d7f8c6f8898645     0 bin/linux64/bugreporter_filequeue.so
         397016      1 21864f513c33ce127a7e75a64745d0bb456582c1     0 bin/linux64/bugreporter_public.so
         753824      1 457230ee8e6a2d1cd8c02c2ca30cf15687d2d848     0 bin/linux64/datacache.so
-      10839904     11 456010bc755e4a850e3256e370e20f94756db9b3     0 bin/linux64/engine.so
+      10839904     11 7e6499ebc99ab3afbfe35af20cc6d1816da302e2     0 bin/linux64/engine.so
        3777184      4 5e6a12a4b3cd9bdd57e38870143f14553dddaafc     0 bin/linux64/filesystem_stdio.so
        7384280      8 40e478d1103be67846de743057c3f12477d1f74d     0 bin/linux64/GameUI.so
         240064      1 0b4a6b2a8c5e3ecca83ee9207943ec1782cd1349     0 bin/linux64/inputsystem.so
@@ -83,8 +83,8 @@ Total bytes compressed : 338582000
        1323798      2 dcb306efc9faf450af6604a844b3d7460daf9ae5     0 hl2/media/valve.webm
              0      0 0000000000000000000000000000000000000000    40 tf
           3056      1 21e06ca61ba7babef6a4b6bc37826626043fe713    20 tf.sh
-      49001744     47 0ff77ff12170e0d687e85579bd307ce4b44795f3     0 tf/bin/linux64/client.so
-      30193480     29 cffcee3e32315cc8844ee5529330888207f2c5f5     0 tf/bin/linux64/server.so
+      49005840     47 326713e352c9c0354a114f632262f2c46079c58c     0 tf/bin/linux64/client.so
+      30201672     29 88f703a997b2c6adc403ccccf7138d55c293758b     0 tf/bin/linux64/server.so
              0      0 0000000000000000000000000000000000000000    40 tf/media
        6085011      6 05fbc73e04bf74a4f426da4a16058ff3da406c9b     0 tf/media/arena_intro.webm
        5687549      6 ba3df06b936cc8d3eabea3a385c3c7990975c106     0 tf/media/cp_badlands.webm

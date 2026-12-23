@@ -3318,6 +3318,7 @@ $world_mins
 ..\HUD\death_wheel_whammy
 ..\vgui\maps\menu_thumb_%s
 .360
+.Hard
 .PLACEHOLDER_VALUE
 .dummy
 .foo = value".
@@ -13967,6 +13968,7 @@ DeGroot Keep
 Deaccel
 DeadState
 DeathsLabel
+Debris
 Debug view texture scale
 Debug! Draw crit values above the ammo count.
 DebugFixed
@@ -16116,6 +16118,8 @@ Laughter
 Launches the Steam Controller binding panel UI
 Lava Pit
 Layer %s: Weight: %.2f, Cycle: %.2f
+Layer02
+Layer03
 Lazarus
 Ldebug/showz
 LeaderIcon
@@ -24789,6 +24793,7 @@ dead_ypos
 deadflag
 death_tick
 death_width
+debris_fade
 debug building damage
 debug/debugcamerarendertarget
 debug/debugempty
@@ -26032,6 +26037,7 @@ halloween_souls_pack
 halloween_voice_modulation
 halloween_zapper
 handle
+hardness
 hardware
 has team color paintkit
 has_detailed_icon
@@ -30307,6 +30313,7 @@ nav_close
 nav_progress
 nav_to
 nb_shadow_dist
+near_fade
 negative_flip_dir
 nemesis_width
 nemesisname
@@ -30767,6 +30774,7 @@ phys_swap
 physdamagescale
 physgun_interactions
 physics.cpp
+physics_impact_layers
 physicsmode
 pick_image
 pickup_particle
@@ -32275,6 +32283,7 @@ scripts/mod_textures
 scripts/mvm_level_sound_tweaks.txt
 scripts/mvm_level_sounds.txt
 scripts/objects.txt
+scripts/physics_impact_layers.txt
 scripts/playerclass_%s
 scripts/playerclasses/civilian
 scripts/playerclasses/demoman
@@ -32744,8 +32753,10 @@ speech_taunt_all
 speech_taunt_blue
 speech_taunt_red
 speed_boost_trail
+speed_curve_max
 speed_in_local_coordinate_system_max
 speed_in_local_coordinate_system_min
+speed_input_max
 speed_random_exponent
 spell_batball_blue
 spell_batball_impact_blue
